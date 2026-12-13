@@ -3,37 +3,32 @@ import csv, math, pickle, random, re, unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
 
 BASE_DIR = Path(__file__).resolve().parent
-DEFAULT_CSV_PATH = BASE_DIR / "orders_dataset.csv"
-DEFAULT_MODEL_PATH = BASE_DIR / "models" / "priority_model.pkl"
+DEFAULT_CSV = BASE_DIR / "orders_dataset.csv"
+DEFAULT_PKL = BASE_DIR / "models" / "priority_model.pkl"
 LABELS = ["High", "Medium", "Low"]
-STOPWORDS = {
-    "va", "cua", "cho", "la", "cac", "nhung", "mot", "cai", "chiec", "bo",
-    "oi", "nha", "nhe", "a", "e", "em", "anh", "chi", "minh", "tui", "toi",
-    "shop", "voi", "tai", "o", "den", "tu", "nay", "do", "day", "thi",
-}
+STOPWORDS = {"va", "cua", "cho", "la", "cac", "nhung", "mot", "cai", "chiec", "bo", "oi", "nha", "nhe", "a", "e", "em", "anh", "chi", "minh", "tui", "toi", "shop", "voi", "tai", "o", "den", "tu", "nay", "do", "day", "thi"}
 
 def strip_accents(text: str) -> str:
     text = text.replace("đ", "d").replace("Đ", "D")
     return "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
 
-def extract_features(desc: str, cust: str = "") -> List[str]:
-    raw_desc, raw_cust = (desc or "").strip(), (cust or "").strip()
-    tokens: List[str] = []
-    if "!" in raw_desc:
-        tokens.append("__SIGNAL_EXCLAIM__")
-    if "???" in raw_desc:
-        tokens.append("__SIGNAL_QUESTION__")
-    if "vip" in strip_accents(raw_cust).lower():
-        tokens.append("__SIGNAL_CUSTOMER_VIP__")
-    words = [w for w in re.findall(r"[a-z0-9]+", strip_accents(raw_desc).lower()) if not w.isdigit() and len(w) >= 2]
+def extract_features(desc: str, cust: str = "") -> list:
+    raw_d, raw_c = (desc or "").strip(), (cust or "").strip()
+    tokens = []
+    if "!" in raw_d:
+        tokens.append("__EXCLAIM__")
+    if "???" in raw_d:
+        tokens.append("__QUESTION__")
+    if "vip" in strip_accents(raw_c).lower():
+        tokens.append("__VIP__")
+    words = [w for w in re.findall(r"[a-z0-9]+", strip_accents(raw_d).lower()) if not w.isdigit() and len(w) >= 2]
     tokens.extend(w for w in words if w not in STOPWORDS)
     tokens.extend(f"{words[i]}_{words[i + 1]}" for i in range(len(words) - 1))
     return tokens
 
-def normalize_priority_label(raw: str) -> str:
+def normalize_priority(raw: str) -> str:
     v = (raw or "").strip().lower()
     return "High" if v in ("high", "h") else "Medium" if v in ("medium", "med", "m") else "Low" if v in ("low", "l") else ""
 
@@ -41,115 +36,100 @@ class OrderPriorityModel:
     def __init__(self, alpha: float = 0.5):
         self.alpha = alpha
         self.labels = list(LABELS)
-        self.idf: Dict[str, float] = {}
-        self.class_log_priors: Dict[str, float] = {}
-        self.feature_log_probs: Dict[str, Dict[str, float]] = {}
-        self.default_log_probs: Dict[str, float] = {}
-        self.vocab: set = set()
-        self.metrics: Dict = {}
-        self.trained_at = ""
+        self.idf, self.priors, self.probs, self.defaults = {}, {}, {}, {}
+        self.vocab, self.metrics, self.trained_at = set(), {}, ""
         self.algorithm = "TF-IDF (Unigram + Bigram) + Multinomial Naive Bayes"
 
-    def fit(self, samples: List[Tuple[str, str, str]]) -> "OrderPriorityModel":
-        if not samples:
-            raise ValueError("Không có dữ liệu huấn luyện!")
-        doc_tokens, df, class_counts = [], Counter(), Counter()
-        for desc, cust, lbl in samples:
-            if lbl not in self.labels:
-                continue
-            toks = extract_features(desc, cust)
-            doc_tokens.append((toks, lbl))
-            class_counts[lbl] += 1
-            for t in set(toks):
-                df[t] += 1
+    def _tfidf_vec(self, tokens: list) -> dict:
+        tf = Counter(t for t in tokens if t in self.vocab)
+        vec = {t: (1.0 + math.log(c)) * self.idf[t] for t, c in tf.items()}
+        norm = math.sqrt(sum(v * v for v in vec.values())) or 1.0
+        return {t: v / norm for t, v in vec.items()}
 
-        total = sum(class_counts.values())
-        self.vocab = {t for t, c in df.items() if c >= 2} or set(df.keys())
+    def fit(self, samples: list) -> "OrderPriorityModel":
+        docs, df, counts = [], Counter(), Counter()
+        for desc, cust, lbl in samples:
+            if lbl in self.labels:
+                toks = extract_features(desc, cust)
+                docs.append((toks, lbl))
+                counts[lbl] += 1
+                df.update(set(toks))
+
+        total = sum(counts.values())
+        self.vocab = {t for t, c in df.items() if c >= 2} or set(df)
         self.idf = {t: math.log((total + 1) / (df[t] + 1)) + 1.0 for t in self.vocab}
 
         weights = {lbl: defaultdict(float) for lbl in self.labels}
         totals = {lbl: 0.0 for lbl in self.labels}
-        for toks, lbl in doc_tokens:
-            tf = Counter(t for t in toks if t in self.vocab)
-            if not tf:
-                continue
-            vec = {t: (1.0 + math.log(c)) * self.idf[t] for t, c in tf.items()}
-            norm = math.sqrt(sum(v * v for v in vec.values())) or 1.0
-            for t, val in vec.items():
-                w = val / norm
+        for toks, lbl in docs:
+            for t, w in self._tfidf_vec(toks).items():
                 weights[lbl][t] += w
                 totals[lbl] += w
 
         vsize = max(1, len(self.vocab))
         for lbl in self.labels:
-            self.class_log_priors[lbl] = math.log((class_counts[lbl] + 1.0) / (total + len(self.labels)))
+            self.priors[lbl] = math.log((counts[lbl] + 1.0) / (total + 3))
             denom = totals[lbl] + self.alpha * vsize
-            self.default_log_probs[lbl] = math.log(self.alpha / denom)
-            self.feature_log_probs[lbl] = {t: math.log((weights[lbl].get(t, 0.0) + self.alpha) / denom) for t in self.vocab}
+            self.defaults[lbl] = math.log(self.alpha / denom)
+            self.probs[lbl] = {t: math.log((weights[lbl].get(t, 0.0) + self.alpha) / denom) for t in self.vocab}
 
         self.trained_at = datetime.now(timezone.utc).isoformat()
         return self
 
-    def to_dict(self) -> Dict:
+    def to_dict(self) -> dict:
         return {
-            "alpha": self.alpha, "labels": self.labels, "idf": self.idf,
-            "class_log_priors": self.class_log_priors, "feature_log_probs": self.feature_log_probs,
-            "default_log_probs": self.default_log_probs, "vocab": list(self.vocab),
+            "alpha": self.alpha, "labels": self.labels, "idf": self.idf, "priors": self.priors,
+            "probs": self.probs, "defaults": self.defaults, "vocab": list(self.vocab),
             "metrics": self.metrics, "trained_at": self.trained_at, "algorithm": self.algorithm,
         }
 
     @classmethod
-    def from_dict(cls, d: Dict) -> "OrderPriorityModel":
-        m = cls(alpha=d.get("alpha", 0.5))
+    def from_dict(cls, d: dict) -> "OrderPriorityModel":
+        m = cls(d.get("alpha", 0.5))
         m.labels, m.idf = list(d["labels"]), dict(d["idf"])
-        m.class_log_priors = dict(d["class_log_priors"])
-        m.feature_log_probs = {k: dict(v) for k, v in d["feature_log_probs"].items()}
-        m.default_log_probs = dict(d["default_log_probs"])
+        m.priors = dict(d.get("priors") or d["class_log_priors"])
+        m.probs = {k: dict(v) for k, v in (d.get("probs") or d["feature_log_probs"]).items()}
+        m.defaults = dict(d.get("defaults") or d["default_log_probs"])
         m.vocab, m.metrics = set(d["vocab"]), dict(d.get("metrics", {}))
         m.trained_at, m.algorithm = d.get("trained_at", ""), d.get("algorithm", m.algorithm)
         return m
 
-    def _score(self, tokens: List[str]):
-        tf = Counter(t for t in tokens if t in self.vocab)
-        vec = {t: (1.0 + math.log(c)) * self.idf[t] for t, c in tf.items()}
-        norm = math.sqrt(sum(v * v for v in vec.values())) or 1.0
-        vec = {t: v / norm for t, v in vec.items()}
-
+    def _score(self, desc: str, cust: str = ""):
+        vec = self._tfidf_vec(extract_features(desc, cust))
         scores, contribs = {}, {lbl: [] for lbl in self.labels}
         for lbl in self.labels:
-            s = self.class_log_priors[lbl]
+            s = self.priors[lbl]
             others = [o for o in self.labels if o != lbl]
             for t, w in vec.items():
-                lp = self.feature_log_probs[lbl].get(t, self.default_log_probs[lbl])
+                lp = self.probs[lbl].get(t, self.defaults[lbl])
                 s += w * lp
-                avg_o = sum(self.feature_log_probs[o].get(t, self.default_log_probs[o]) for o in others) / len(others)
+                avg_o = sum(self.probs[o].get(t, self.defaults[o]) for o in others) / 2
                 if w * (lp - avg_o) > 0:
                     contribs[lbl].append((t, w * (lp - avg_o)))
             scores[lbl] = s
         return scores, contribs
 
     def predict_label(self, desc: str, cust: str = "") -> str:
-        scores, _ = self._score(extract_features(desc, cust))
+        scores, _ = self._score(desc, cust)
         return max(self.labels, key=scores.get)
 
-    def predict(self, desc: str, cust: str = "") -> Dict:
-        scores, contribs = self._score(extract_features(desc, cust))
+    def predict(self, desc: str, cust: str = "") -> dict:
+        scores, contribs = self._score(desc, cust)
         m_log = max(scores.values())
         exps = {lbl: math.exp(scores[lbl] - m_log) for lbl in self.labels}
-        s_exp = sum(exps.values()) or 1.0
-        probs = {lbl: round(exps[lbl] / s_exp * 100.0, 2) for lbl in self.labels}
-        pred = max(self.labels, key=probs.get)
-        conf = probs[pred]
+        total_e = sum(exps.values()) or 1.0
+        probs = {lbl: round(exps[lbl] / total_e * 100, 2) for lbl in self.labels}
+        pred, conf = max(probs.items(), key=lambda x: x[1])
 
-        pretty = {"__SIGNAL_EXCLAIM__": "dấu chấm than (!)", "__SIGNAL_QUESTION__": "mô tả mơ hồ (???)", "__SIGNAL_CUSTOMER_VIP__": "khách hàng VIP"}
+        pretty = {"__EXCLAIM__": "dấu chấm than (!)", "__QUESTION__": "mô tả mơ hồ (???)", "__VIP__": "khách hàng VIP"}
         kws = [pretty.get(t, t.replace("_", " ")) for t, _ in sorted(contribs[pred], key=lambda x: x[1], reverse=True)[:5]]
 
         if conf >= 75 and len((desc or "").strip()) >= 20:
-            rel, note = "Cao", "Mô tả chứa tín hiệu phân loại rõ ràng, độ tin cậy dự đoán cao."
+            rel, note = "Cao", "Mô tả chứa tín hiệu phân loại rõ ràng, độ tin cậy cao."
         elif conf >= 50:
-            rel, note = "Trung bình", "Dự đoán ở mức khá. Nên kiểm tra thêm ghi chú thời gian giao của khách."
+            rel, note = "Trung bình", "Dự đoán ở mức khá, nên kiểm tra thêm ghi chú giao hàng."
         else:
-            rel, note = "Thấp (Cần rà soát)", "Mô tả ngắn hoặc mơ hồ, nhân viên nên xác nhận lại với khách."
+            rel, note = "Thấp", "Mô tả ngắn hoặc mơ hồ, nhân viên nên xác nhận lại với khách."
 
         return {
             "predicted_priority": pred, "confidence": conf, "probabilities": probs,
@@ -158,35 +138,33 @@ class OrderPriorityModel:
             "suggested_status": "Processing" if pred == "High" else "Pending",
         }
 
-def build_recommendations(pri: str, conf: float, desc: str, cust: str = "") -> List[str]:
+def build_recommendations(pri: str, conf: float, desc: str, cust: str = "") -> list:
     norm = strip_accents(f"{desc} {cust}").lower()
     if pri == "High":
         recs = [
-            "Ưu tiên xử lý ngay trong vòng 30 phút và chuyển trạng thái sang Processing.",
-            "Bố trí giao hàng hỏa tốc / nội thành trong ngày để đảm bảo SLA cho khách.",
-            "Liên hệ xác nhận trực tiếp qua điện thoại vì đơn gắn với khách VIP hoặc sự kiện gấp."
-            if ("vip" in norm or "su kien" in norm)
-            else "Kiểm tra tồn kho ưu tiên và thông báo mã vận đơn sớm cho khách hàng.",
+            "Ưu tiên xử lý trong 30 phút và chuyển trạng thái sang Processing.",
+            "Bố trí giao hàng hỏa tốc trong ngày để đảm bảo tiến độ.",
+            "Gọi xác nhận trực tiếp vì đơn gắn với khách VIP / sự kiện gấp." if ("vip" in norm or "su kien" in norm) else "Kiểm tra tồn kho ưu tiên và báo mã vận đơn sớm.",
         ]
     elif pri == "Medium":
-        recs = ["Xử lý theo quy trình tiêu chuẩn trong ngày (SLA 4-8 giờ làm việc)."]
+        recs = ["Xử lý theo quy trình tiêu chuẩn trong ngày (4-8 giờ làm việc)."]
         if "goi truoc" in norm or "cod" in norm:
-            recs.append("Ghi chú shipper gọi điện hẹn trước 30 phút và chuẩn bị đối soát COD.")
+            recs.append("Ghi chú shipper gọi trước 30 phút và đối soát COD.")
         if "bao hanh" in norm or "cong ty" in norm:
-            recs.append("Kèm đầy đủ phiếu bảo hành và hóa đơn chứng từ công ty trước khi đóng gói.")
+            recs.append("Kèm phiếu bảo hành và chứng từ công ty khi đóng gói.")
         if len(recs) < 3:
-            recs.append("Sắp xếp giao theo tuyến vận chuyển định kỳ trong 1-2 ngày tới.")
+            recs.append("Sắp xếp giao theo tuyến định kỳ trong 1-2 ngày tới.")
     else:
         recs = [
-            "Có thể gom đơn theo lô / cuối tuần hoặc cuối tháng để tối ưu chi phí vận chuyển.",
-            "Giữ trạng thái Pending và lên lịch giao tiết kiệm khi tiện tuyến.",
-            "Gửi thông báo thời gian giao dự kiến để khách chủ động nhận hàng.",
+            "Có thể gom đơn theo lô / cuối tuần để tiết kiệm chi phí giao.",
+            "Giữ trạng thái Pending và lên lịch giao tiết kiệm.",
+            "Thông báo thời gian giao dự kiến để khách chủ động nhận hàng.",
         ]
     if conf < 55 or "???" in (desc or ""):
-        recs.append("Lưu ý: Mô tả đơn hàng còn thiếu chi tiết — gợi ý gọi/nhắn tin xác nhận nhu cầu thực tế.")
+        recs.append("Lưu ý: Mô tả còn thiếu chi tiết, nên nhắn/gọi xác nhận lại với khách.")
     return recs
 
-def evaluate_model(model: OrderPriorityModel, test_samples: List[Tuple[str, str, str]]) -> Dict:
+def evaluate_model(model: OrderPriorityModel, test_samples: list) -> dict:
     idx = {lbl: i for i, lbl in enumerate(LABELS)}
     mat = [[0] * 3 for _ in range(3)]
     correct = 0
@@ -212,35 +190,33 @@ def evaluate_model(model: OrderPriorityModel, test_samples: List[Tuple[str, str,
         "per_class": per_class, "confusion_matrix": {"labels": LABELS, "matrix": mat},
     }
 
-def load_samples_from_csv(csv_path: Path = DEFAULT_CSV_PATH) -> List[Tuple[str, str, str]]:
+def load_samples_from_csv(csv_path: Path = DEFAULT_CSV) -> list:
     out = []
     with open(csv_path, encoding="utf-8") as f:
         for row in csv.DictReader(f):
             desc = " ".join((row.get("product_description") or "").split())
             cust = " ".join((row.get("customer_name") or "").split())
-            pri = normalize_priority_label(row.get("priority") or "")
+            pri = normalize_priority(row.get("priority") or "")
             if len(desc) >= 4 and desc not in {"???", "..."} and pri in LABELS:
                 out.append((desc, cust, pri))
     return out
 
-def stratified_split(samples: List[Tuple[str, str, str]], test_ratio: float = 0.2, seed: int = 42):
-    rng, by_lbl = random.Random(seed), defaultdict(list)
+def train_and_save_model(samples=None, csv_path=DEFAULT_CSV, model_path=DEFAULT_PKL, source_name="orders_dataset.csv") -> OrderPriorityModel:
+    samples = samples if samples is not None else load_samples_from_csv(csv_path)
+    rng, by_lbl = random.Random(42), defaultdict(list)
     for item in samples:
         by_lbl[item[2]].append(item)
+
     train_s, test_s = [], []
     for lbl in LABELS:
         items = list(by_lbl[lbl])
         rng.shuffle(items)
-        k = max(1, int(len(items) * test_ratio))
+        k = max(1, int(len(items) * 0.2))
         test_s.extend(items[:k])
         train_s.extend(items[k:])
     rng.shuffle(train_s)
     rng.shuffle(test_s)
-    return train_s, test_s
 
-def train_and_save_model(samples=None, csv_path=DEFAULT_CSV_PATH, model_path=DEFAULT_MODEL_PATH, source_name="orders_dataset.csv") -> OrderPriorityModel:
-    samples = samples if samples is not None else load_samples_from_csv(csv_path)
-    train_s, test_s = stratified_split(samples)
     metrics = evaluate_model(OrderPriorityModel(0.5).fit(train_s), test_s)
     model = OrderPriorityModel(0.5).fit(samples)
     metrics.update({"train_size": len(train_s), "total_samples": len(samples), "vocab_size": len(model.vocab), "trained_at": model.trained_at, "data_source": source_name})
@@ -253,7 +229,7 @@ def train_and_save_model(samples=None, csv_path=DEFAULT_CSV_PATH, model_path=DEF
         pass
     return model
 
-def load_or_train_model(model_path: Path = DEFAULT_MODEL_PATH, csv_path: Path = DEFAULT_CSV_PATH) -> OrderPriorityModel:
+def load_or_train_model(model_path: Path = DEFAULT_PKL, csv_path: Path = DEFAULT_CSV) -> OrderPriorityModel:
     if model_path.exists():
         try:
             with open(model_path, "rb") as f:

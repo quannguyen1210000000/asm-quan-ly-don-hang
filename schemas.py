@@ -1,4 +1,4 @@
-# schemas.py - Validation dữ liệu vào bằng Pydantic v2
+# schemas.py - Kiểm tra dữ liệu đầu vào bằng Pydantic v2
 from enum import Enum
 from typing import Optional
 from pydantic import BaseModel, Field, field_validator
@@ -9,12 +9,13 @@ class PriorityEnum(str, Enum):
 class OrderStatusEnum(str, Enum):
     PENDING, PROCESSING, COMPLETED, CANCELLED = "Pending", "Processing", "Completed", "Cancelled"
 
-def _strip_required(v: str, min_len: int = 1, msg: str = "Không được để trống") -> str:
+def clean_text(v: str, min_len: int = 1) -> str:
     s = v.strip()
     if len(s) < min_len:
-        raise ValueError(msg)
+        raise ValueError("Giá trị không được để trống")
     return s
 
+# --- Đơn hàng ---
 class OrderCreate(BaseModel):
     customer_name: str = Field(..., min_length=2, max_length=150)
     product_description: str = Field(..., min_length=3, max_length=2000)
@@ -24,8 +25,8 @@ class OrderCreate(BaseModel):
 
     @field_validator("customer_name", "product_description")
     @classmethod
-    def check_text(cls, v: str) -> str:
-        return _strip_required(v)
+    def check_order(cls, v: str) -> str:
+        return clean_text(v)
 
 class OrderUpdate(BaseModel):
     customer_name: Optional[str] = Field(None, min_length=2, max_length=150)
@@ -33,11 +34,7 @@ class OrderUpdate(BaseModel):
     priority: Optional[PriorityEnum] = None
     status: Optional[OrderStatusEnum] = None
 
-    @field_validator("customer_name", "product_description")
-    @classmethod
-    def check_opt(cls, v: Optional[str]) -> Optional[str]:
-        return None if v is None else _strip_required(v)
-
+# --- Sản phẩm & Kho ---
 class ProductCreate(BaseModel):
     sku: str = Field(..., min_length=2, max_length=30)
     name: str = Field(..., min_length=2, max_length=150)
@@ -45,11 +42,6 @@ class ProductCreate(BaseModel):
     price: int = Field(0, ge=0)
     stock: int = Field(0, ge=0)
     min_stock: int = Field(10, ge=0)
-
-    @field_validator("sku", "name", "category")
-    @classmethod
-    def check_prod(cls, v: str) -> str:
-        return _strip_required(v, 2)
 
 class ProductUpdate(BaseModel):
     name: Optional[str] = Field(None, min_length=2, max_length=150)
@@ -59,8 +51,9 @@ class ProductUpdate(BaseModel):
     min_stock: Optional[int] = Field(None, ge=0)
 
 class StockAdjustRequest(BaseModel):
-    delta: int = Field(..., description="Số lượng nhập (>0) hoặc xuất (<0)")
+    delta: int
 
+# --- Email, Trợ lý & ML ---
 class EmailCreate(BaseModel):
     order_id: Optional[int] = None
     recipient_name: str = Field(..., min_length=2, max_length=150)
@@ -72,6 +65,11 @@ class EmailCreate(BaseModel):
 class AssistantRequest(BaseModel):
     question: str = Field(..., min_length=2, max_length=500)
 
+class PredictRequest(BaseModel):
+    product_description: str = Field(..., min_length=3, max_length=2000)
+    customer_name: Optional[str] = Field("", max_length=150)
+
+# --- Tài khoản ---
 class RegisterRequest(BaseModel):
     username: str = Field(..., min_length=3, max_length=50)
     email: str = Field(..., min_length=5, max_length=120)
@@ -94,11 +92,6 @@ class RegisterRequest(BaseModel):
             raise ValueError("Email không hợp lệ")
         return s
 
-    @field_validator("full_name")
-    @classmethod
-    def check_name(cls, v: str) -> str:
-        return _strip_required(v, 2, "Họ tên tối thiểu 2 ký tự")
-
 class LoginRequest(BaseModel):
     identifier: str = Field(..., min_length=2, max_length=120)
     password: str = Field(..., min_length=1, max_length=100)
@@ -110,12 +103,3 @@ class ResetPasswordRequest(BaseModel):
     identifier: str = Field(..., min_length=2, max_length=120)
     otp_code: str = Field(..., min_length=6, max_length=6)
     new_password: str = Field(..., min_length=6, max_length=100)
-
-class PredictRequest(BaseModel):
-    product_description: str = Field(..., min_length=3, max_length=2000)
-    customer_name: Optional[str] = Field("", max_length=150)
-
-    @field_validator("product_description")
-    @classmethod
-    def check_desc(cls, v: str) -> str:
-        return _strip_required(v, 3, "Mô tả sản phẩm tối thiểu 3 ký tự")
