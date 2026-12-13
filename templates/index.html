@@ -1,25 +1,21 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quản lý & Phân loại Đơn hàng</title>
+  <title>Order Management - Quản lý Đơn hàng</title>
   <link rel="stylesheet" href="/static/style.css" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 </head>
-
 <body>
 
-  <!-- Trang Dang nhap / Dang ky / Quen mat khau -->
+  <!-- Man hinh Dang nhap / Dang ky / Quen mat khau -->
   <div id="authPage" class="login-page">
     <div class="login-box">
       <div class="login-title" id="authTitle">Đăng nhập hệ thống</div>
-      <div class="login-sub" id="authSub">Quản lý và phân loại đơn hàng</div>
-
+      <div class="login-sub" id="authSub">Order Management - Quản lý đơn hàng</div>
       <div id="authAlert" class="alert hidden"></div>
 
-      <!-- Dang nhap -->
       <form id="loginForm" onsubmit="onLogin(event)">
         <div class="field">
           <label for="loginIdent">Tên đăng nhập hoặc Email</label>
@@ -30,85 +26,64 @@
           <input id="loginPass" type="password" placeholder="Nhập mật khẩu" required />
         </div>
         <button type="submit" class="btn btn-primary btn-full">Đăng nhập</button>
-
         <div class="demo-hint">
           <span>Tài khoản mẫu: <strong>admin</strong> / <strong>admin123</strong></span>
-          <button type="button" class="btn btn-light btn-sm" onclick="fillAdminDemo()">Điền nhanh</button>
+          <button type="button" class="btn btn-sm" onclick="fillAdminDemo()">Điền nhanh</button>
         </div>
-
         <div class="login-links">
           <button type="button" class="link-btn" onclick="showAuthMode('register')">Tạo tài khoản mới</button>
           <button type="button" class="link-btn" onclick="showAuthMode('forgot')">Quên mật khẩu?</button>
         </div>
       </form>
 
-      <!-- Dang ky -->
       <form id="registerForm" class="hidden" onsubmit="onRegister(event)">
-        <div class="field">
-          <label for="regFullName">Họ và tên</label>
-          <input id="regFullName" type="text" placeholder="Nguyễn Văn A" required minlength="2" />
-        </div>
-        <div class="field">
-          <label for="regUsername">Tên đăng nhập</label>
-          <input id="regUsername" type="text" placeholder="nguyenvana" required minlength="3" />
-        </div>
-        <div class="field">
-          <label for="regEmail">Email</label>
-          <input id="regEmail" type="email" placeholder="nguyenvana@gmail.com" required />
-        </div>
-        <div class="field">
-          <label for="regPass">Mật khẩu (ít nhất 6 ký tự)</label>
-          <input id="regPass" type="password" placeholder="Nhập mật khẩu" required minlength="6" />
-        </div>
+        <div class="field"><label for="regFullName">Họ và tên</label><input id="regFullName" type="text" required minlength="2" /></div>
+        <div class="field"><label for="regUsername">Tên đăng nhập</label><input id="regUsername" type="text" required minlength="3" /></div>
+        <div class="field"><label for="regEmail">Email</label><input id="regEmail" type="email" required /></div>
+        <div class="field"><label for="regPass">Mật khẩu (tối thiểu 6 ký tự)</label><input id="regPass" type="password" required minlength="6" /></div>
         <button type="submit" class="btn btn-green btn-full">Đăng ký</button>
-
-        <div class="login-links">
-          <button type="button" class="link-btn" onclick="showAuthMode('login')">Quay lại đăng nhập</button>
-        </div>
+        <div class="login-links"><button type="button" class="link-btn" onclick="showAuthMode('login')">Quay lại đăng nhập</button></div>
       </form>
 
-      <!-- Quen mat khau -->
       <div id="forgotSection" class="hidden">
         <form onsubmit="onForgotStep1(event)">
-          <div class="field">
-            <label for="forgotIdent">Tên đăng nhập hoặc Email</label>
-            <input id="forgotIdent" type="text" placeholder="admin hoặc admin@orderai.vn" required />
-          </div>
+          <div class="field"><label for="forgotIdent">Tên đăng nhập hoặc Email</label><input id="forgotIdent" type="text" required /></div>
           <button type="submit" class="btn btn-primary btn-full">Lấy mã OTP khôi phục</button>
         </form>
-
-        <form id="forgotStep2" class="hidden" onsubmit="onResetPassword(event)"
-          style="margin-top:14px; padding-top:14px; border-top:1px solid #e4e7ec;">
-          <div class="field">
-            <label for="resetOtp">Mã OTP (6 chữ số)</label>
-            <input id="resetOtp" type="text" maxlength="6" placeholder="Nhập 6 số OTP" required />
-          </div>
-          <div class="field">
-            <label for="resetNewPass">Mật khẩu mới</label>
-            <input id="resetNewPass" type="password" placeholder="Ít nhất 6 ký tự" required minlength="6" />
-          </div>
+        <form id="forgotStep2" class="hidden" onsubmit="onResetPassword(event)" style="margin-top:12px;padding-top:12px;border-top:1px solid #2e3442;">
+          <div class="field"><label for="resetOtp">Mã OTP (6 chữ số)</label><input id="resetOtp" type="text" maxlength="6" required /></div>
+          <div class="field"><label for="resetNewPass">Mật khẩu mới</label><input id="resetNewPass" type="password" required minlength="6" /></div>
           <button type="submit" class="btn btn-green btn-full">Đặt lại mật khẩu</button>
         </form>
-
-        <div class="login-links">
-          <button type="button" class="link-btn" onclick="showAuthMode('login')">Quay lại đăng nhập</button>
-        </div>
+        <div class="login-links"><button type="button" class="link-btn" onclick="showAuthMode('login')">Quay lại đăng nhập</button></div>
       </div>
     </div>
   </div>
 
-  <!-- Giao dien chinh sau khi dang nhap -->
+  <!-- Giao dien chinh Dark Mode -->
   <div id="dashboardPage" class="layout hidden">
     <aside class="sidebar">
       <div class="sidebar-top">
         <div class="site-name">
-          Quản lý Đơn hàng
+          Order Management
+          <small>QUẢN LÝ ĐƠN HÀNG</small>
         </div>
+
+        <div class="menu-group">KHÔNG GIAN LÀM VIỆC</div>
         <ul class="menu-list">
-          <li><button id="menuOverview" class="menu-item active" onclick="openTab('overview')">Tổng quan & Biểu
-              đồ</button></li>
-          <li><button id="menuOrders" class="menu-item" onclick="openTab('orders')">Danh sách đơn hàng</button></li>
-          <li><button id="menuMl" class="menu-item" onclick="openTab('ml')">Dự đoán & Đánh giá ML</button></li>
+          <li><button id="menuOverview" class="menu-item active" onclick="openTab('overview')">Tổng quan</button></li>
+          <li><button id="menuOrders" class="menu-item" onclick="openTab('orders')">Đơn hàng</button></li>
+          <li><button id="menuCustomers" class="menu-item" onclick="openTab('customers')">Khách hàng</button></li>
+          <li><button id="menuProducts" class="menu-item" onclick="openTab('products')">Sản phẩm</button></li>
+          <li><button id="menuWarehouse" class="menu-item" onclick="openTab('warehouse')">Kho hàng</button></li>
+        </ul>
+
+        <div class="menu-group">TRỢ LÝ AI</div>
+        <ul class="menu-list">
+          <li><button id="menuAssistant" class="menu-item" onclick="openTab('assistant')">Trợ lý kinh doanh</button></li>
+          <li><button id="menuPredict" class="menu-item" onclick="openTab('predict')">Dự đoán ưu tiên</button></li>
+          <li><button id="menuEval" class="menu-item" onclick="openTab('eval')">Đánh giá mô hình</button></li>
+          <li><button id="menuEmails" class="menu-item" onclick="openTab('emails')">Lịch sử email</button></li>
         </ul>
       </div>
 
@@ -118,109 +93,63 @@
           <small id="sideUserMeta">-</small>
         </div>
         <div class="sidebar-actions">
-          <a href="/docs" target="_blank" class="sidebar-link">Tài liệu API (/docs)</a>
+          <a href="/docs" target="_blank" class="sidebar-link">API Docs</a>
           <button type="button" class="sidebar-logout" onclick="doLogout(false)">Đăng xuất</button>
+        </div>
+        <div class="asm-foot">
+          <strong>ASM - Giai đoạn 2</strong>
+          FastAPI &amp; PostgreSQL
         </div>
       </div>
     </aside>
 
     <div class="main-content">
       <header class="topbar">
-        <h1 id="pageTitle">Tổng quan thống kê</h1>
-        <button type="button" class="btn btn-light btn-sm" onclick="loadStats(); loadOrders();">Tải lại dữ liệu</button>
+        <h1 id="pageTitle">Tổng quan</h1>
+        <button type="button" class="btn btn-sm" onclick="refreshCurrentTab()">Tải lại</button>
       </header>
 
       <div class="page-body">
 
-        <!-- Tab 1: Tong quan & Bieu do -->
+        <!-- 1. TONG QUAN -->
         <section id="tabOverview">
           <div class="stat-row">
-            <div class="stat-box">
-              <div class="stat-label">Tổng số đơn hàng</div>
-              <div class="stat-num" id="stTotal">0</div>
-              <div class="stat-note">Toàn bộ đơn trong DB</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-label">Ưu tiên cao (High)</div>
-              <div class="stat-num text-high" id="stHigh">0</div>
-              <div class="stat-note" id="stHighPct">0%</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-label">Trung bình (Medium)</div>
-              <div class="stat-num text-med" id="stMed">0</div>
-              <div class="stat-note">Xử lý trong ngày</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-label">Ưu tiên thấp (Low)</div>
-              <div class="stat-num text-low" id="stLow">0</div>
-              <div class="stat-note">Có thể gom đơn</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-label">Tỷ lệ hoàn thành</div>
-              <div class="stat-num" id="stDone">0%</div>
-              <div class="stat-note" id="stDoneCount">0 đơn</div>
-            </div>
+            <div class="stat-box"><div class="stat-label">Tổng đơn hàng</div><div class="stat-num" id="stTotal">0</div><div class="stat-note">Dữ liệu PostgreSQL</div></div>
+            <div class="stat-box"><div class="stat-label">Ưu tiên High</div><div class="stat-num text-high" id="stHigh">0</div><div class="stat-note" id="stHighPct">0%</div></div>
+            <div class="stat-box"><div class="stat-label">Ưu tiên Medium</div><div class="stat-num text-med" id="stMed">0</div><div class="stat-note">Xử lý trong ngày</div></div>
+            <div class="stat-box"><div class="stat-label">Ưu tiên Low</div><div class="stat-num text-low" id="stLow">0</div><div class="stat-note">Có thể gom đơn</div></div>
+            <div class="stat-box"><div class="stat-label">Hoàn thành</div><div class="stat-num" id="stDone">0%</div><div class="stat-note" id="stDoneCount">0 đơn</div></div>
           </div>
 
           <div class="two-col">
-            <div class="box">
-              <div class="box-head">
-                <h2>Tỷ lệ theo mức độ ưu tiên (Priority)</h2>
-              </div>
-              <div class="chart-wrap"><canvas id="chartPriority"></canvas></div>
-            </div>
-            <div class="box">
-              <div class="box-head">
-                <h2>Số lượng theo trạng thái (Status)</h2>
-              </div>
-              <div class="chart-wrap"><canvas id="chartStatus"></canvas></div>
-            </div>
+            <div class="box"><div class="box-head"><h2>Phân bố mức độ ưu tiên (Priority)</h2></div><div class="chart-wrap"><canvas id="chartPriority"></canvas></div></div>
+            <div class="box"><div class="box-head"><h2>Số lượng theo trạng thái (Status)</h2></div><div class="chart-wrap"><canvas id="chartStatus"></canvas></div></div>
           </div>
-
           <div class="two-col">
+            <div class="box"><div class="box-head"><h2>Đơn hàng theo tháng</h2></div><div class="chart-wrap"><canvas id="chartMonthly"></canvas></div></div>
             <div class="box">
-              <div class="box-head">
-                <h2>Số đơn hàng theo tháng</h2>
-              </div>
-              <div class="chart-wrap"><canvas id="chartMonthly"></canvas></div>
-            </div>
-            <div class="box">
-              <div class="box-head">
-                <h2>Top 5 khách hàng đặt nhiều nhất</h2>
-              </div>
+              <div class="box-head"><h2>Top 5 khách hàng đặt nhiều nhất</h2></div>
               <div class="table-wrap">
                 <table>
-                  <thead>
-                    <tr>
-                      <th style="width:60px;">Hạng</th>
-                      <th>Tên khách hàng</th>
-                      <th style="width:100px;">Số đơn</th>
-                    </tr>
-                  </thead>
-                  <tbody id="topCustomerTable">
-                    <tr>
-                      <td colspan="3" style="text-align:center;">Đang tải...</td>
-                    </tr>
-                  </tbody>
+                  <thead><tr><th style="width:55px;">Hạng</th><th>Tên khách hàng</th><th style="width:90px;">Số đơn</th></tr></thead>
+                  <tbody id="topCustomerTable"><tr><td colspan="3" style="text-align:center;">Đang tải...</td></tr></tbody>
                 </table>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- Tab 2: Quan ly & Loc don hang -->
+        <!-- 2. DON HANG -->
         <section id="tabOrders" class="hidden">
           <div class="box">
             <div class="box-head">
               <h2 id="orderFormTitle">Thêm đơn hàng mới</h2>
-              <span style="font-size:12.5px;color:#6b7280;">Để mặc định "Tự động (Model 1)" để hệ thống tự dự đoán
-                Priority</span>
+              <span class="muted">Để "Tự động (Model 1)" để hệ thống tự dự đoán Priority</span>
             </div>
             <form id="orderForm" onsubmit="onSaveOrder(event)">
               <input type="hidden" id="editId" />
               <div class="form-row">
-                <input id="inCustomer" type="text" placeholder="Tên khách hàng *" required minlength="2"
-                  style="flex:2;min-width:200px;" />
+                <input id="inCustomer" type="text" placeholder="Tên khách hàng *" required minlength="2" style="flex:2;min-width:200px;" />
                 <select id="inPriority" style="flex:1;min-width:170px;">
                   <option value="AUTO" selected>Tự động (Model 1)</option>
                   <option value="High">Priority: High</option>
@@ -235,11 +164,9 @@
                 </select>
               </div>
               <div class="form-row" style="margin-bottom:0;">
-                <textarea id="inDesc" rows="2" placeholder="Mô tả sản phẩm và yêu cầu giao hàng *" required
-                  minlength="3" style="flex:1;"></textarea>
+                <textarea id="inDesc" rows="2" placeholder="Mô tả sản phẩm và yêu cầu giao hàng *" required minlength="3" style="flex:1;"></textarea>
                 <button type="submit" class="btn btn-primary">Lưu đơn</button>
-                <button type="button" id="btnCancelEdit" class="btn btn-light hidden"
-                  onclick="resetOrderForm()">Hủy</button>
+                <button type="button" id="btnCancelEdit" class="btn hidden" onclick="resetOrderForm()">Hủy</button>
               </div>
             </form>
           </div>
@@ -247,203 +174,251 @@
           <div class="box">
             <div class="box-head">
               <h2>Danh sách đơn hàng</h2>
-              <button type="button" class="btn btn-green btn-sm" onclick="onSeedCsv()">Nạp lại dữ liệu CSV</button>
+              <button type="button" class="btn btn-green btn-sm" onclick="onSeedCsv()">Nạp lại CSV</button>
             </div>
-
             <div class="filter-bar">
-              <input id="qSearch" type="text" placeholder="Tìm theo mã đơn, khách hàng, mô tả..."
-                oninput="onSearchInput()" />
-              <select id="fPriority" onchange="applyFilter()">
-                <option value="">Tất cả Priority</option>
-                <option value="High">High</option>
-                <option value="Medium">Medium</option>
-                <option value="Low">Low</option>
-              </select>
-              <select id="fStatus" onchange="applyFilter()">
-                <option value="">Tất cả Status</option>
-                <option value="Pending">Pending</option>
-                <option value="Processing">Processing</option>
-                <option value="Completed">Completed</option>
-                <option value="Cancelled">Cancelled</option>
-              </select>
-              <input id="fFrom" type="date" title="Từ ngày" onchange="applyFilter()" />
-              <input id="fTo" type="date" title="Đến ngày" onchange="applyFilter()" />
-              <button type="button" class="btn btn-light" onclick="resetFilter()">Xóa lọc</button>
+              <input id="qSearch" type="text" placeholder="Tìm mã đơn, tên khách, mô tả..." oninput="onSearchInput()" />
+              <select id="fPriority" onchange="applyFilter()"><option value="">Tất cả Priority</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option></select>
+              <select id="fStatus" onchange="applyFilter()"><option value="">Tất cả Status</option><option value="Pending">Pending</option><option value="Processing">Processing</option><option value="Completed">Completed</option><option value="Cancelled">Cancelled</option></select>
+              <input id="fFrom" type="date" onchange="applyFilter()" />
+              <input id="fTo" type="date" onchange="applyFilter()" />
+              <button type="button" class="btn" onclick="resetFilter()">Xóa lọc</button>
             </div>
-
             <div class="toolbar-sub">
-              <div>
-                Sắp xếp:
-                <select id="fSort" onchange="applyFilter()">
-                  <option value="id_asc" selected>ID tăng dần</option>
-                  <option value="id_desc">ID giảm dần</option>
-                  <option value="name_asc">Tên khách A - Z</option>
-                  <option value="name_desc">Tên khách Z - A</option>
-                  <option value="date_desc">Ngày tạo mới nhất</option>
-                  <option value="date_asc">Ngày tạo cũ nhất</option>
-                </select>
-              </div>
-              <div>
-                Hiển thị:
-                <select id="pageLimit" onchange="changeLimit()">
-                  <option value="10">10 dòng</option>
-                  <option value="20" selected>20 dòng</option>
-                  <option value="50">50 dòng</option>
-                </select>
-              </div>
+              <div>Sắp xếp: <select id="fSort" onchange="applyFilter()"><option value="id_asc">ID tăng dần</option><option value="id_desc">ID giảm dần</option><option value="name_asc">Khách A - Z</option><option value="name_desc">Khách Z - A</option><option value="date_desc">Mới nhất</option><option value="date_asc">Cũ nhất</option></select></div>
+              <div>Hiển thị: <select id="pageLimit" onchange="changeLimit()"><option value="10">10 dòng</option><option value="20" selected>20 dòng</option><option value="50">50 dòng</option></select></div>
             </div>
-
             <div class="table-wrap">
               <table>
-                <thead>
-                  <tr>
-                    <th style="width:65px;">ID</th>
-                    <th>Khách hàng</th>
-                    <th>Mô tả sản phẩm</th>
-                    <th style="width:85px;">Priority</th>
-                    <th style="width:95px;">Status</th>
-                    <th style="width:140px;">Ngày tạo</th>
-                    <th style="width:155px;">Thao tác</th>
-                  </tr>
-                </thead>
-                <tbody id="orderTableBody">
-                  <tr>
-                    <td colspan="7" style="text-align:center;">Đang tải dữ liệu...</td>
-                  </tr>
-                </tbody>
+                <thead><tr><th style="width:60px;">ID</th><th>Khách hàng</th><th>Mô tả</th><th style="width:80px;">Priority</th><th style="width:90px;">Status</th><th style="width:135px;">Ngày tạo</th><th style="width:150px;">Thao tác</th></tr></thead>
+                <tbody id="orderTableBody"><tr><td colspan="7" style="text-align:center;">Đang tải...</td></tr></tbody>
               </table>
             </div>
-
             <div class="pager">
-              <span id="orderCountText">Tổng cộng: 0 đơn hàng</span>
+              <span id="orderCountText">Tổng: 0 đơn</span>
               <div class="pager-btns">
-                <button type="button" id="btnPrev" class="btn btn-light btn-sm" onclick="movePage(-1)">Trước</button>
+                <button type="button" id="btnPrev" class="btn btn-sm" onclick="movePage(-1)">Trước</button>
                 <span id="pageStatus">Trang 1</span>
-                <button type="button" id="btnNext" class="btn btn-light btn-sm" onclick="movePage(1)">Sau</button>
+                <button type="button" id="btnNext" class="btn btn-sm" onclick="movePage(1)">Sau</button>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- Tab 3: Model 1 Du doan, Danh gia, Goi y -->
-        <section id="tabMl" class="hidden">
-          <div class="two-col">
-            <div class="box">
-              <div class="box-head">
-                <h2>Dự đoán mức ưu tiên & Gợi ý xử lý</h2>
+        <!-- 3. KHACH HANG -->
+        <section id="tabCustomers" class="hidden">
+          <div class="stat-row-4">
+            <div class="stat-box"><div class="stat-label">Tổng khách hàng</div><div class="stat-num" id="cuTotal">0</div></div>
+            <div class="stat-box"><div class="stat-label">Khách VIP</div><div class="stat-num text-high" id="cuVip">0</div></div>
+            <div class="stat-box"><div class="stat-label">Doanh nghiệp</div><div class="stat-num text-med" id="cuB2b">0</div></div>
+            <div class="stat-box"><div class="stat-label">Khách lẻ</div><div class="stat-num text-low" id="cuRetail">0</div></div>
+          </div>
+          <div class="box">
+            <div class="box-head"><h2>Danh sách khách hàng</h2></div>
+            <div class="filter-bar-3">
+              <input id="cuSearch" type="text" placeholder="Tìm tên khách hàng..." oninput="loadCustomers()" />
+              <select id="cuGroup" onchange="loadCustomers()">
+                <option value="">Tất cả nhóm</option>
+                <option value="VIP">VIP</option>
+                <option value="Doanh nghiệp">Doanh nghiệp</option>
+                <option value="Khách lẻ">Khách lẻ</option>
+              </select>
+              <div></div>
+              <button type="button" class="btn" onclick="$('cuSearch').value='';$('cuGroup').value='';loadCustomers();">Xóa lọc</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Khách hàng</th><th>Phân nhóm</th><th>Tổng đơn</th><th>Đơn High</th><th>Đã hoàn thành</th><th>Đang xử lý</th><th>Đơn gần nhất</th><th>Thao tác</th></tr></thead>
+                <tbody id="customerTableBody"><tr><td colspan="8" style="text-align:center;">Đang tải...</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. SAN PHAM -->
+        <section id="tabProducts" class="hidden">
+          <div class="box">
+            <div class="box-head"><h2 id="prodFormTitle">Thêm sản phẩm mới</h2></div>
+            <form id="prodForm" onsubmit="onSaveProduct(event)">
+              <input type="hidden" id="editProdId" />
+              <div class="form-row">
+                <input id="pSku" type="text" placeholder="Mã SKU * (VD: SP019)" required minlength="2" style="flex:1;min-width:120px;" />
+                <input id="pName" type="text" placeholder="Tên sản phẩm *" required minlength="2" style="flex:2;min-width:200px;" />
+                <input id="pCat" type="text" placeholder="Danh mục" value="Thiết bị văn phòng" style="flex:1;min-width:150px;" />
               </div>
-              <form onsubmit="onPredict(event)">
-                <div class="field">
-                  <label for="mlCustomer">Tên khách hàng (tùy chọn)</label>
-                  <input id="mlCustomer" type="text" placeholder="VD: KHÁCH VIP - Công ty Đại Nam" />
-                </div>
-                <div class="field">
-                  <label for="mlDesc">Mô tả đơn hàng *</label>
-                  <textarea id="mlDesc" rows="3" required minlength="3"
-                    placeholder="Nhập mô tả yêu cầu đơn hàng..."></textarea>
-                </div>
-                <div class="form-row" style="margin-bottom:0;">
-                  <button type="submit" class="btn btn-primary">Dự đoán ngay</button>
-                  <button type="button" class="btn btn-light btn-sm" onclick="fillSample('high')">Mẫu High</button>
-                  <button type="button" class="btn btn-light btn-sm" onclick="fillSample('medium')">Mẫu Medium</button>
-                  <button type="button" class="btn btn-light btn-sm" onclick="fillSample('low')">Mẫu Low</button>
-                </div>
-              </form>
+              <div class="form-row" style="margin-bottom:0;">
+                <input id="pPrice" type="number" min="0" placeholder="Giá bán (VNĐ)" required style="flex:1;min-width:140px;" />
+                <input id="pStock" type="number" min="0" placeholder="Tồn kho ban đầu" value="10" required style="flex:1;min-width:120px;" />
+                <input id="pMinStock" type="number" min="0" placeholder="Định mức cảnh báo" value="8" required style="flex:1;min-width:120px;" />
+                <button type="submit" class="btn btn-primary">Lưu sản phẩm</button>
+                <button type="button" id="btnCancelProd" class="btn hidden" onclick="resetProdForm()">Hủy</button>
+              </div>
+            </form>
+          </div>
+          <div class="box">
+            <div class="box-head"><h2>Danh mục sản phẩm</h2></div>
+            <div class="filter-bar-3">
+              <input id="prSearch" type="text" placeholder="Tìm mã SKU hoặc tên sản phẩm..." oninput="loadProducts()" />
+              <select id="prCat" onchange="loadProducts()"><option value="">Tất cả danh mục</option></select>
+              <select id="prState" onchange="loadProducts()"><option value="">Tất cả tồn kho</option><option value="Còn hàng">Còn hàng</option><option value="Sắp hết">Sắp hết</option><option value="Hết hàng">Hết hàng</option></select>
+              <button type="button" class="btn" onclick="$('prSearch').value='';$('prCat').value='';$('prState').value='';loadProducts();">Xóa lọc</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Mã SKU</th><th>Tên sản phẩm</th><th>Danh mục</th><th>Giá bán</th><th>Số đơn đặt</th><th>Tồn kho</th><th>Trạng thái</th><th>Thao tác</th></tr></thead>
+                <tbody id="productTableBody"><tr><td colspan="8" style="text-align:center;">Đang tải...</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
 
-              <div id="mlResult" class="ml-result hidden">
-                <p>
-                  <strong>Kết quả dự đoán:</strong>
-                  <span id="resTag" class="tag tag-High">High</span>
-                  &nbsp; Độ tin cậy: <strong id="resConf">0%</strong> (<span id="resRel">-</span>)
-                </p>
+        <!-- 5. KHO HANG -->
+        <section id="tabWarehouse" class="hidden">
+          <div class="stat-row-4">
+            <div class="stat-box"><div class="stat-label">Tổng mã sản phẩm</div><div class="stat-num" id="whSku">0</div></div>
+            <div class="stat-box"><div class="stat-label">Tổng số lượng tồn</div><div class="stat-num" id="whStock">0</div></div>
+            <div class="stat-box"><div class="stat-label">Sắp hết hàng</div><div class="stat-num text-med" id="whLow">0</div></div>
+            <div class="stat-box"><div class="stat-label">Đã hết hàng</div><div class="stat-num text-high" id="whOut">0</div><div class="stat-note" id="whVal">Giá trị: 0 đ</div></div>
+          </div>
+          <div class="box">
+            <div class="box-head">
+              <h2>Quản lý nhập / xuất kho</h2>
+              <select id="whFilter" onchange="loadWarehouse()" style="width:auto;">
+                <option value="">Tất cả mặt hàng</option>
+                <option value="Hết hàng">Chỉ xem Hết hàng</option>
+                <option value="Sắp hết">Chỉ xem Sắp hết</option>
+                <option value="Còn hàng">Chỉ xem Còn hàng</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>SKU</th><th>Tên sản phẩm</th><th>Tồn hiện tại</th><th>Mức cảnh báo</th><th>Trạng thái</th><th>Nhập / Xuất nhanh</th></tr></thead>
+                <tbody id="warehouseTableBody"><tr><td colspan="6" style="text-align:center;">Đang tải...</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
 
-                <div class="prob-item" style="margin-top:10px;">
-                  <div class="prob-head"><span>High</span><span id="pHigh">0%</span></div>
-                  <div class="prob-bg">
-                    <div id="bHigh" class="prob-bar prob-High" style="width:0%"></div>
-                  </div>
-                </div>
-                <div class="prob-item">
-                  <div class="prob-head"><span>Medium</span><span id="pMed">0%</span></div>
-                  <div class="prob-bg">
-                    <div id="bMed" class="prob-bar prob-Medium" style="width:0%"></div>
-                  </div>
-                </div>
-                <div class="prob-item">
-                  <div class="prob-head"><span>Low</span><span id="pLow">0%</span></div>
-                  <div class="prob-bg">
-                    <div id="bLow" class="prob-bar prob-Low" style="width:0%"></div>
-                  </div>
-                </div>
+        <!-- 6. TRO LY KINH DOANH -->
+        <section id="tabAssistant" class="hidden">
+          <div class="box">
+            <div class="box-head">
+              <h2>Trợ lý kinh doanh</h2>
+              <span class="muted">Tra cứu nhanh số liệu thực tế từ Database &amp; Model 1</span>
+            </div>
+            <div class="quick-q">
+              <button type="button" class="btn btn-sm" onclick="askQuick('Tóm tắt tình hình kinh doanh hiện tại?')">Tình hình chung</button>
+              <button type="button" class="btn btn-sm" onclick="askQuick('Đơn hàng ưu tiên High nào đang chờ xử lý?')">Đơn gấp High</button>
+              <button type="button" class="btn btn-sm" onclick="askQuick('Sản phẩm nào trong kho đang hết hoặc sắp hết hàng?')">Cảnh báo kho hàng</button>
+              <button type="button" class="btn btn-sm" onclick="askQuick('Top khách hàng VIP đặt nhiều đơn nhất?')">Top khách hàng</button>
+              <button type="button" class="btn btn-sm" onclick="askQuick('Top sản phẩm bán chạy nhất?')">Sản phẩm bán chạy</button>
+              <button type="button" class="btn btn-sm" onclick="askQuick('Đánh giá độ chính xác mô hình ML hiện tại?')">Độ chính xác ML</button>
+            </div>
+            <div id="chatLog" class="chat-box">
+              <div class="msg msg-bot">Xin chào! Bạn có thể bấm một câu hỏi gợi ý ở trên hoặc nhập câu hỏi về đơn hàng, khách hàng, sản phẩm, tồn kho hay mô hình dự đoán.</div>
+            </div>
+            <form onsubmit="onAskAssistant(event)" class="form-row" style="margin-bottom:0;">
+              <input id="chatInput" type="text" placeholder="Nhập câu hỏi kinh doanh..." required minlength="2" style="flex:1;" />
+              <button type="submit" class="btn btn-primary">Gửi câu hỏi</button>
+            </form>
+          </div>
+        </section>
 
-                <div style="margin-top:10px;font-size:13px;">
-                  <strong>Từ khóa nhận diện:</strong>
-                  <div id="resKeywords" class="kw-list"></div>
+        <!-- 7. DU DOAN UU TIEN -->
+        <section id="tabPredict" class="hidden">
+          <div class="box">
+            <div class="box-head"><h2>Dự đoán mức độ ưu tiên đơn hàng (Model 1)</h2></div>
+            <form onsubmit="onPredict(event)">
+              <div class="field"><label for="mlCustomer">Tên khách hàng (tùy chọn)</label><input id="mlCustomer" type="text" placeholder="VD: KHÁCH VIP - Công ty Đại Nam" /></div>
+              <div class="field"><label for="mlDesc">Mô tả đơn hàng *</label><textarea id="mlDesc" rows="3" required minlength="3" placeholder="Nhập mô tả yêu cầu đơn hàng..."></textarea></div>
+              <div class="form-row" style="margin-bottom:0;">
+                <button type="submit" class="btn btn-primary">Dự đoán ngay</button>
+                <button type="button" class="btn btn-sm" onclick="fillSample('high')">Mẫu High</button>
+                <button type="button" class="btn btn-sm" onclick="fillSample('medium')">Mẫu Medium</button>
+                <button type="button" class="btn btn-sm" onclick="fillSample('low')">Mẫu Low</button>
+              </div>
+            </form>
+
+            <div id="mlResult" class="ml-result hidden">
+              <p><strong>Kết quả dự đoán:</strong> <span id="resTag" class="tag tag-High">High</span> &nbsp; Độ tin cậy: <strong id="resConf">0%</strong> (<span id="resRel">-</span>)</p>
+              <div class="prob-item" style="margin-top:10px;"><div class="prob-head"><span>High</span><span id="pHigh">0%</span></div><div class="prob-bg"><div id="bHigh" class="prob-bar prob-High" style="width:0%"></div></div></div>
+              <div class="prob-item"><div class="prob-head"><span>Medium</span><span id="pMed">0%</span></div><div class="prob-bg"><div id="bMed" class="prob-bar prob-Medium" style="width:0%"></div></div></div>
+              <div class="prob-item"><div class="prob-head"><span>Low</span><span id="pLow">0%</span></div><div class="prob-bg"><div id="bLow" class="prob-bar prob-Low" style="width:0%"></div></div></div>
+              <div style="margin-top:10px;font-size:13px;"><strong>Từ khóa nhận diện:</strong><div id="resKeywords" style="margin-top:4px;"></div></div>
+              <div class="note-box"><strong>Đánh giá:</strong> <span id="resEval"></span></div>
+              <div class="sub-heading">Gợi ý xử lý cho nhân viên</div>
+              <ul id="resRecs" class="rec-list"></ul>
+              <div style="margin-top:12px;"><button type="button" class="btn btn-green btn-sm" onclick="createFromPredict()">Tạo đơn từ kết quả này</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. DANH GIA MO HINH -->
+        <section id="tabEval" class="hidden">
+          <div class="box">
+            <div class="box-head">
+              <h2>Đánh giá mô hình phân loại (Model 1 - Hold-out 80/20)</h2>
+              <button type="button" class="btn btn-primary btn-sm" onclick="onRetrain()">Huấn luyện lại Model 1</button>
+            </div>
+            <div id="evalInfo" class="muted" style="margin-bottom:12px;">Đang tải...</div>
+            <div class="two-col" style="margin-bottom:14px;">
+              <div class="stat-box"><div class="stat-label">Accuracy</div><div class="stat-num text-low" id="evAcc">-</div></div>
+              <div class="stat-box"><div class="stat-label">Macro F1-Score</div><div class="stat-num" id="evF1">-</div><div class="stat-note" id="evVocab">-</div></div>
+            </div>
+            <div class="two-col">
+              <div>
+                <div class="sub-heading">Precision / Recall / F1 theo từng lớp</div>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>Lớp</th><th>Precision</th><th>Recall</th><th>F1-Score</th><th>Mẫu Test</th></tr></thead>
+                    <tbody id="evClassTable"></tbody>
+                  </table>
                 </div>
-
-                <div class="note-box">
-                  <strong>Đánh giá:</strong> <span id="resEval"></span>
-                </div>
-
-                <div class="sub-heading">Gợi ý xử lý cho nhân viên</div>
-                <ul id="resRecs" class="rec-list"></ul>
-
-                <div style="margin-top:12px;">
-                  <button type="button" class="btn btn-green btn-sm" onclick="createFromPredict()">Tạo đơn từ kết quả
-                    này</button>
+              </div>
+              <div>
+                <div class="sub-heading">Ma trận nhầm lẫn (Confusion Matrix)</div>
+                <div class="table-wrap">
+                  <table class="cm-table">
+                    <thead><tr><th>Thực tế \ Dự đoán</th><th>High</th><th>Medium</th><th>Low</th></tr></thead>
+                    <tbody id="evCmTable"></tbody>
+                  </table>
                 </div>
               </div>
             </div>
+          </div>
+        </section>
 
-            <div class="box">
-              <div class="box-head">
-                <h2>Đánh giá mô hình (Model 1)</h2>
-                <button type="button" class="btn btn-light btn-sm" onclick="onRetrain()">Huấn luyện lại</button>
+        <!-- 9. LICH SU EMAIL -->
+        <section id="tabEmails" class="hidden">
+          <div class="box">
+            <div class="box-head"><h2>Soạn &amp; Gửi email thông báo đơn hàng</h2></div>
+            <form id="emailForm" onsubmit="onSendEmail(event)">
+              <div class="form-row">
+                <input id="emOrderId" type="number" min="1" placeholder="Mã đơn (tùy chọn)" style="width:150px;" />
+                <input id="emName" type="text" placeholder="Tên người nhận *" required minlength="2" style="flex:1;min-width:170px;" />
+                <input id="emAddr" type="email" placeholder="Email người nhận *" required style="flex:1;min-width:190px;" />
+                <select id="emStatus" style="width:130px;"><option value="Đã gửi">Gửi ngay</option><option value="Nháp">Lưu nháp</option></select>
               </div>
-              <div id="evalInfo" style="font-size:13px;color:#4b5563;margin-bottom:12px;">Đang tải thông tin...</div>
-
-              <div class="two-col" style="margin-bottom:12px;">
-                <div class="stat-box">
-                  <div class="stat-label">Accuracy</div>
-                  <div class="stat-num text-low" id="evAcc">-</div>
-                </div>
-                <div class="stat-box">
-                  <div class="stat-label">Macro F1-Score</div>
-                  <div class="stat-num" id="evF1">-</div>
-                  <div class="stat-note" id="evVocab">-</div>
-                </div>
+              <div class="field"><input id="emSubj" type="text" placeholder="Tiêu đề email *" required minlength="3" /></div>
+              <div class="form-row" style="margin-bottom:0;">
+                <textarea id="emBody" rows="2" placeholder="Nội dung email *" required minlength="5" style="flex:1;"></textarea>
+                <button type="submit" class="btn btn-primary">Lưu &amp; Gửi</button>
               </div>
-
-              <div class="sub-heading">Precision / Recall / F1 theo từng lớp</div>
-              <div class="table-wrap">
-                <table>
-                  <thead>
-                    <tr>
-                      <th>Lớp</th>
-                      <th>Precision</th>
-                      <th>Recall</th>
-                      <th>F1-Score</th>
-                      <th>Mẫu Test</th>
-                    </tr>
-                  </thead>
-                  <tbody id="evClassTable"></tbody>
-                </table>
+            </form>
+          </div>
+          <div class="box">
+            <div class="box-head">
+              <h2>Lịch sử email đã gửi</h2>
+              <div class="form-row" style="margin-bottom:0;">
+                <input id="emSearch" type="text" placeholder="Tìm người nhận, tiêu đề..." oninput="loadEmails()" style="width:220px;" />
+                <select id="emFilterSt" onchange="loadEmails()" style="width:130px;"><option value="">Tất cả</option><option value="Đã gửi">Đã gửi</option><option value="Nháp">Nháp</option></select>
               </div>
-
-              <div class="sub-heading">Ma trận nhầm lẫn (Confusion Matrix)</div>
-              <div class="table-wrap">
-                <table class="cm-table">
-                  <thead>
-                    <tr>
-                      <th>Thực tế \ Dự đoán</th>
-                      <th>High</th>
-                      <th>Medium</th>
-                      <th>Low</th>
-                    </tr>
-                  </thead>
-                  <tbody id="evCmTable"></tbody>
-                </table>
-              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th style="width:55px;">ID</th><th style="width:70px;">Mã đơn</th><th>Người nhận</th><th>Tiêu đề</th><th style="width:90px;">Trạng thái</th><th style="width:135px;">Thời gian</th><th style="width:120px;">Thao tác</th></tr></thead>
+                <tbody id="emailTableBody"><tr><td colspan="7" style="text-align:center;">Đang tải...</td></tr></tbody>
+              </table>
             </div>
           </div>
         </section>
@@ -452,20 +427,18 @@
     </div>
   </div>
 
-  <!-- Modal xem chi tiet don hang -->
+  <!-- Modal xem chi tiet -->
   <div id="detailModal" class="modal-bg hidden" onclick="if (event.target === this) closeModal()">
     <div class="modal-box">
       <div class="box-head">
-        <h2 id="modalTitle">Chi tiết đơn hàng</h2>
-        <button type="button" class="btn btn-light btn-sm" onclick="closeModal()">Đóng</button>
+        <h2 id="modalTitle">Chi tiết</h2>
+        <button type="button" class="btn btn-sm" onclick="closeModal()">Đóng</button>
       </div>
-      <div id="modalBody" style="font-size:13.5px;"></div>
+      <div id="modalBody" style="font-size:13.5px;white-space:pre-line;"></div>
     </div>
   </div>
 
   <div id="notice" class="notice hidden"></div>
-
   <script src="/static/app.js"></script>
 </body>
-
 </html>

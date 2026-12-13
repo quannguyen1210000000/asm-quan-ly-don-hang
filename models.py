@@ -1,4 +1,4 @@
-# models.py - Bảng users và orders (SQLAlchemy ORM)
+# models.py - Các bảng SQLAlchemy ORM: users, orders, products, email_history
 from sqlalchemy import Column, DateTime, Integer, String, Text
 from sqlalchemy.sql import func
 from database import Base
@@ -22,4 +22,26 @@ class Order(Base):
     product_description = Column(Text, nullable=False)
     priority = Column(String(20), nullable=False, default="Medium", index=True)
     status = Column(String(30), nullable=False, default="Pending", index=True)
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+
+class Product(Base):
+    __tablename__ = "products"
+    product_id = Column(Integer, primary_key=True, index=True, autoincrement=True)
+    sku = Column(String(30), unique=True, nullable=False, index=True)
+    name = Column(String(150), nullable=False, index=True)
+    category = Column(String(80), nullable=False, default="Thiết bị văn phòng")
+    price = Column(Integer, nullable=False, default=0)
+    stock = Column(Integer, nullable=False, default=0)
+    min_stock = Column(Integer, nullable=False, default=10)
+    updated_at = Column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
+
+class EmailHistory(Base):
+    __tablename__ = "email_history"
+    email_id = Column(Integer, primary_key=True, index=True, autoincrement=True)
+    order_id = Column(Integer, nullable=True, index=True)
+    recipient_name = Column(String(150), nullable=False)
+    recipient_email = Column(String(150), nullable=False)
+    subject = Column(String(200), nullable=False)
+    body = Column(Text, nullable=False)
+    status = Column(String(30), nullable=False, default="Đã gửi")
     created_at = Column(DateTime(timezone=True), server_default=func.now())

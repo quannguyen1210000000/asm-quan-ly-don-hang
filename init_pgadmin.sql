@@ -1,6 +1,4 @@
--- File SQL tham khảo để tạo nhanh Database & xem cấu trúc bảng trong pgAdmin 4
--- Bước 1: Tạo database tên fastapi_db trong pgAdmin (chuột phải Databases -> Create -> Database -> fastapi_db)
--- Bước 2: (Tùy chọn) Mở Query Tool của fastapi_db và chạy đoạn dưới, hoặc chỉ cần chạy uvicorn main:app (FastAPI sẽ tự tạo bảng & nạp dữ liệu).
+-- File SQL tham khảo cấu trúc 4 bảng trong pgAdmin 4 (users, orders, products, email_history)
 
 CREATE TABLE IF NOT EXISTS users (
     user_id SERIAL PRIMARY KEY,
@@ -23,6 +21,24 @@ CREATE TABLE IF NOT EXISTS orders (
     created_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS ix_orders_customer_name ON orders (customer_name);
-CREATE INDEX IF NOT EXISTS ix_orders_priority ON orders (priority);
-CREATE INDEX IF NOT EXISTS ix_orders_status ON orders (status);
+CREATE TABLE IF NOT EXISTS products (
+    product_id SERIAL PRIMARY KEY,
+    sku VARCHAR(30) UNIQUE NOT NULL,
+    name VARCHAR(150) NOT NULL,
+    category VARCHAR(80) NOT NULL DEFAULT 'Thiết bị văn phòng',
+    price INTEGER NOT NULL DEFAULT 0,
+    stock INTEGER NOT NULL DEFAULT 0,
+    min_stock INTEGER NOT NULL DEFAULT 10,
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS email_history (
+    email_id SERIAL PRIMARY KEY,
+    order_id INTEGER,
+    recipient_name VARCHAR(150) NOT NULL,
+    recipient_email VARCHAR(150) NOT NULL,
+    subject VARCHAR(200) NOT NULL,
+    body TEXT NOT NULL,
+    status VARCHAR(30) NOT NULL DEFAULT 'Đã gửi',
+    created_at TIMESTAMPTZ DEFAULT NOW()
+);

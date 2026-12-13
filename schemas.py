@@ -38,6 +38,40 @@ class OrderUpdate(BaseModel):
     def check_opt(cls, v: Optional[str]) -> Optional[str]:
         return None if v is None else _strip_required(v)
 
+class ProductCreate(BaseModel):
+    sku: str = Field(..., min_length=2, max_length=30)
+    name: str = Field(..., min_length=2, max_length=150)
+    category: str = Field("Thiết bị văn phòng", min_length=2, max_length=80)
+    price: int = Field(0, ge=0)
+    stock: int = Field(0, ge=0)
+    min_stock: int = Field(10, ge=0)
+
+    @field_validator("sku", "name", "category")
+    @classmethod
+    def check_prod(cls, v: str) -> str:
+        return _strip_required(v, 2)
+
+class ProductUpdate(BaseModel):
+    name: Optional[str] = Field(None, min_length=2, max_length=150)
+    category: Optional[str] = Field(None, min_length=2, max_length=80)
+    price: Optional[int] = Field(None, ge=0)
+    stock: Optional[int] = Field(None, ge=0)
+    min_stock: Optional[int] = Field(None, ge=0)
+
+class StockAdjustRequest(BaseModel):
+    delta: int = Field(..., description="Số lượng nhập (>0) hoặc xuất (<0)")
+
+class EmailCreate(BaseModel):
+    order_id: Optional[int] = None
+    recipient_name: str = Field(..., min_length=2, max_length=150)
+    recipient_email: str = Field(..., min_length=5, max_length=150)
+    subject: str = Field(..., min_length=3, max_length=200)
+    body: str = Field(..., min_length=5, max_length=4000)
+    status: str = Field("Đã gửi", max_length=30)
+
+class AssistantRequest(BaseModel):
+    question: str = Field(..., min_length=2, max_length=500)
+
 class RegisterRequest(BaseModel):
     username: str = Field(..., min_length=3, max_length=50)
     email: str = Field(..., min_length=5, max_length=120)
