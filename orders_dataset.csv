@@ -1,0 +1,1231 @@
+order_id,customer_name,product_description,priority,status
+1,Cty TNHH Sao Việt,"dat 1 tai nghe chống ồn giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",Medium,Completed
+2,Đoàn Thanh Tùng,"mình lấy 5 router wifi 6, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Pending
+3,Công ty CP Giải pháp Số Minh Phát,"ko gap dau shop oi, đặt 15 máy in laser trắng đen lúc nào tiện đường giao cũng đc",Low,Processing
+4,Cửa hàng Tin học Bách Khoa,"ko gap dau shop oi, đặt 2 hub chuyển đổi Type-C 7in1 lúc nào tiện đường giao cũng đc",Medium,Completed
+5,Shop Điện máy Thành Công,"ưu tiên xử lý gấp 20 chuột logitech mx cho đối tác VIP, cần nhận sáng mai sớm ...",High,Processing
+6,Công ty CP Giải pháp Số Minh Phát,"sl 5 cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+7,C. Thảo (giao giờ HC),"đặt 30 cáp HDMI 2m bọc dù giao tiết kiệm nha shop, không vội đâu ạ",Low,  
+8,nguyen van nam,"khẩn cấp!! hư thiết bị cần thay ngay 1 mực in hp chính hãng ở TP.HCM, giao hỏa tốc giúp mình",   ,Completed
+9,Cửa hàng Tin học Bách Khoa,"5 webcam FullHD họp online giao sớm được thì tốt, không thì cuối tuần cũng đc",High,Completed
+10,N/A,"sl 10 cai loa hội nghị bluetooth, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Cancelled
+11,cty tnhh đại nam,"đơn hàng công ty: 5 máy in laser trắng đen, kèm phiếu bảo hành đầy đủ.",Medium,PROCESSING
+12,KHÁCH VIP - ANH KHOA,"cần mua 1 máy in laser trắng đen dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+13,cty tnhh đại nam,"ưu tiên xử lý gấp 20 webcam FullHD họp online cho đối tác VIP, cần nhận sáng mai sớm",High,Completed
+14,Ngô Gia Bảo,"mua 3 ổ cứng SSD 1TB NVMe, check inbox zalo giúp mình",medium,Processing
+15,KHÁCH VIP - ANH KHOA,"mình lấy 5 máy in laser trắng đen, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Med,Processing
+16,Trịnh Công Sơn,"khẩn cấp!! hư thiết bị cần thay ngay 30 hub chuyển đổi Type-C 7in1 ở Đà Nẵng, giao hỏa tốc giúp mình",High,Completed
+17,KHÁCH VIP - ANH KHOA,"lấy thêm 2 chuột logitech mx để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+18,KHÁCH VIP - ANH KHOA,"mình lấy 30 laptop Dell Inspiron 15, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+19,CTY TNHH SAO VIỆT,"mua 5 máy in laser trắng đen, check inbox zalo giúp mình",Med,Processing
+20,Lê Hoàng Phúc,"mua dự trữ tháng sau 4 bàn phím cơ không dây, cứ gom đơn giao chậm cho rẻ",LOW,Completed
+21,cty tnhh đại nam,4 cáp HDMI 2m bọc dù - TP.HCM,High,Processing
+22,khách lẻ 0908xxx,"CAN GAP trong 2h nua: 15 bàn phím cơ không dây, thanh toan CK ngay, goi dt truoc khi qua",High,Completed
+23,cty tnhh đại nam,   ,Medium,Completed
+24,Lê Hoàng Phúc,đơn hỏa tốc 3 bàn phím cơ không dây - sếp cần gấp trước 5h chiều nay!!!,Low,Completed
+25,nguyen van nam,   20x webcam FullHD họp online ???   ,Medium,Processing
+26,cty tnhh đại nam,"dat 3 màn hình 24 inch FullHD giao gio hanh chinh o Đà Nẵng, xuat hoa don VAT giup e",Medium,Pending
+27,cty tnhh đại nam,GẤP!!! cần giao ngay 15 hub chuyển đổi Type-C 7in1 trong chiều nay cho kịp sự kiện công ty!,High,Completed
+28,Trịnh Công Sơn,"khẩn cấp!! hư thiết bị cần thay ngay 30 hub chuyển đổi Type-C 7in1 ở Đà Nẵng, giao hỏa tốc giúp mình",High,Completed
+29,cty tnhh đại nam,"bổ sung kho tuần này 30 router wifi 6, đóng gói kỹ giúp mình",Medium,Completed
+30,anh Hùng q7,"lấy thêm 4 màn hình 24 inch FullHD để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Cancelled
+31,Cty TNHH Sao Việt,"bổ sung kho tuần này 1 màn hình 24 inch FullHD, đóng gói kỹ giúp mình ...",Medium,Pending
+32,Trần   Văn   Bình,"lấy thêm 2 máy in laser trắng đen để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được", Low ,Completed
+33,KHÁCH VIP - ANH KHOA,"   mình   lấy   10 loa hội nghị bluetooth, ship tiêu chuẩn 1-2 ngày tới là được nhé shop   ",Medium,Cancelled
+34,Trịnh Công Sơn,"   Shop   cho   đặt 8 màn hình 24 inch FullHD nhé, khi nào giao gọi trước 30p   ",Medium,Completed
+35,Cty TNHH Sao Việt,"gom chung đơn cũ giao sau 2 bàn phím cơ không dây, lúc nào rảnh ship cũng đc tks shop",Low,Processing
+36,Nguyễn Thị Mai,"sl 5 cai máy in laser trắng đen, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+37,cty tnhh đại nam,"   dat   3   màn hình 24 inch FullHD giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e   ",Medium,Completed
+38,Cty TNHH Sao Việt,"đơn hàng công ty: 8 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+39,Bùi Minh Tâm,gom đơn cuối tháng giao luôn 5 cáp HDMI 2m bọc dù nhé shop...,Low,Pending
+40,khách lẻ 0908xxx,"   dat   1   router wifi 6 giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e   ",Medium,Completed
+41,nguyen van nam,"   20 router wifi 6 - giao về chi nhánh Hải Phòng, thanh toán COD   ",Medium,Completed
+42,cty tnhh đại nam,gom đơn cuối tháng giao luôn 2 router wifi 6 nhé shop...,Low, Completed 
+43,Ngô Gia Bảo,"Shop cho đặt 8 ổ cắm điện đa năng nhé, khi nào giao gọi trước 30p",Medium,Processing
+44,ngọc anh,"   dat   10   loa hội nghị bluetooth giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e   ",Medium,Completed
+45,KHÁCH VIP - ANH KHOA,"   mình   lấy   10 loa hội nghị bluetooth, ship tiêu chuẩn 1-2 ngày tới là được nhé shop   ",Medium,Cancelled
+46,Đoàn Thanh Tùng,"   ko   gap   dau shop oi, đặt 5 mực in hp chính hãng lúc nào tiện đường giao cũng đc   ",Low,Completed
+47,Shop Điện máy Thành Công,"ko gap dau shop oi, đặt 30 laptop Dell Inspiron 15 lúc nào tiện đường giao cũng đc", Low ,Pending
+48,cty tnhh đại nam,   ,Medium,Completed
+49,Nguyễn   Minh   Quân,gom đơn cuối tháng giao luôn 1 bộ lưu điện UPS 1000VA nhé shop... ...,Low,Pending
+50,Shop Điện máy Thành Công,"cần mua 8 laptop Dell Inspiron 15 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+51,Võ Thị Lan,"   30 switch cisco 24 port - giao về chi nhánh Hải Phòng, thanh toán COD   ",Medium,Completed
+52,Lý Thành Đạt,"ko gap dau shop oi, đặt 10 router wifi 6 lúc nào tiện đường giao cũng đc",Low,Processing
+53,Shop Điện máy Thành Công,"đặt 2 mực in hp chính hãng giao tiết kiệm nha shop, không vội đâu ạ", Low ,Pending
+54,Công ty CP Giải pháp Số Minh Phát,"đặt 20 RAM DDR4 16GB giao tiết kiệm nha shop, không vội đâu ạ",low,Completed
+55,KHÁCH VIP - ANH KHOA,"ưu tiên xử lý gấp 4 laptop Dell Inspiron 15 cho đối tác VIP, cần nhận sáng mai sớm",High,Processing
+56,Tô Minh Hiếu,"mua dự trữ tháng sau 1 máy in laser trắng đen, cứ gom đơn giao chậm cho rẻ",Low,Completed
+57,Phòng khám Đa khoa An Khang,"dat 10 RAM DDR4 16GB giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Cancelled
+58,Công ty CP Giải pháp Số Minh Phát,đặt 1 switch cisco 24 port nha shop...,Low,Completed
+59,Phòng khám Đa khoa An Khang,"gom chung đơn cũ giao sau 30 switch cisco 24 port, lúc nào rảnh ship cũng đc tks shop",LOW,Pending
+60,Shop Điện máy Thành Công,"dat 5 màn hình 24 inch fullhd giao gio hanh chinh o đà nẵng, xuat hoa don vat giup e",Medium,Completed
+61,C. Thảo (giao giờ HC),"sl 2 cai bàn phím cơ không dây, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+62,KHÁCH VIP - ANH KHOA,"cần mua 1 chuột logitech mx dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+63,Shop Điện máy Thành Công,"   sl   5   cai cáp HDMI 2m bọc dù, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Processing
+64,Cửa hàng Tin học Bách Khoa,"đơn hàng công ty: 4 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+65,KHÁCH VIP - ANH KHOA,"gom chung đơn cũ giao sau 10 chuột logitech mx, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+66,KHÁCH VIP - ANH KHOA,"cần mua 1 chuột logitech mx dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+67,  cty tnhh đại nam  ,"giao gap giup e 8 chuột logitech mx nha shop, khách VIP đang đợi ở Bình Dương",High,Completed
+68,Hồ Thị Hương,"mua dự trữ tháng sau 15 laptop Dell Inspiron 15, cứ gom đơn giao chậm cho rẻ",Low,Processing
+69,Shop Điện máy Thành Công,"khẩn cấp!! hư thiết bị cần thay ngay 3 loa hội nghị bluetooth ở Đà Nẵng, giao hỏa tốc giúp mình",High,Processing
+70,Shop Điện máy Thành Công,"cần mua 15 laptop Dell Inspiron 15 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",medium,Pending
+71,nguyen van nam,"   cần   mua   2 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Completed
+72,Bùi Minh Tâm,"lấy thêm 2 ổ cứng SSD 1TB NVMe để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+73,Cửa hàng Tin học Bách Khoa,"giao gappp 30 bộ lưu điện ups 1000va nha shop oi, bao gia va ship trong ngay giup e tks", High ,Completed
+74,KHÁCH VIP - ANH KHOA,"ưu tiên xử lý gấp 4 laptop Dell Inspiron 15 cho đối tác VIP, cần nhận sáng mai sớm",High,Processing
+75,Nguyễn   Minh   Quân,"mua dự trữ tháng sau 15 loa hội nghị bluetooth, cứ gom đơn giao chậm cho rẻ",Low,Processing
+76,  김민수 / Khách Hàn,"dat 8 webcam FullHD họp online giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e",Medium,Completed
+77,Trịnh Công Sơn,"cần mua 15 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",MEDIUM,Completed
+78,,"mua 30 switch cisco 24 port, check inbox zalo giúp mình",Low,Processing
+79,Lê Hoàng Phúc,"   30 laptop Dell Inspiron 15 - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium, Processing 
+80,KHÁCH VIP - ANH KHOA,"mua 2 cáp HDMI 2m bọc dù, check inbox zalo giúp mình",Medium,Pending
+81,C. Thảo (giao giờ HC),"mua dự trữ tháng sau 1 bút trình chiếu laser, cứ gom đơn giao chậm cho rẻ",Low,Pending
+82,cty tnhh đại nam,"bổ sung kho tuần này 5 cáp HDMI 2m bọc dù, đóng gói kỹ giúp mình", Medium ,Completed
+83,Công ty CP Giải pháp Số Minh Phát,đặt 2 mực in hp chính hãng nha shop...,High,Completed
+84,Cty TNHH Sao Việt,"đơn hàng công ty: 1 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.",medium,Completed
+85,KHÁCH VIP - ANH KHOA,"mình lấy 2 mực in hp chính hãng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Low,COMPLETED
+86,Shop Điện máy Thành Công,"Shop cho đặt 10 bộ lưu điện UPS 1000VA nhé, khi nào giao gọi trước 30p",Medium,Completed
+87,Phan Nhật Minh,"sl 1 cai hub chuyển đổi Type-C 7in1, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+88,Cty TNHH Sao Việt,"giao gappp 20 RAM DDR4 16GB nha shop oi, bao gia va ship trong ngay giup e tks", High ,Processing
+89,khách lẻ 0908xxx,"1 hub chuyển đổi Type-C 7in1 giao sớm được thì tốt, không thì cuối tuần cũng đc",Low,PENDING
+90,Vũ Đức Thắng,"bổ sung kho tuần này 4 laptop Dell Inspiron 15, đóng gói kỹ giúp mình",Medium,Pending
+91,Công ty CP Giải pháp Số Minh Phát,1 switch cisco 24 port - TP.HCM,Medium,Completed
+92,Nguyễn   Minh   Quân,"đơn hàng công ty: 2 router wifi 6, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+93,anh Hùng q7,"đơn hàng công ty: 3 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+94,cty tnhh đại nam,"ưu tiên xử lý gấp 8 webcam FullHD họp online cho đối tác VIP, cần nhận sáng mai sớm", Medium ,Completed
+95,cty tnhh đại nam,"mua dự trữ tháng sau 8 cáp HDMI 2m bọc dù, cứ gom đơn giao chậm cho rẻ", Low ,Pending
+96,Công ty CP Giải pháp Số Minh Phát,"khẩn cấp!! hư thiết bị cần thay ngay 2 hub chuyển đổi Type-C 7in1 ở Đà Nẵng, giao hỏa tốc giúp mình",high,CANCELLED
+97,  김민수 / Khách Hàn,1 tai nghe chống ồn - TP.HCM,Medium,Completed
+98,  김민수 / Khách Hàn,"cần mua 2 tai nghe chống ồn dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+99,Công ty CP Giải pháp Số Minh Phát,"đặt 2 loa hội nghị bluetooth giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+100,Cty TNHH Sao Việt,"mình lấy 2 laptop Dell Inspiron 15, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",MEDIUM,Processing
+101,Lý Thành Đạt,"bổ sung kho tuần này 5 mực in hp chính hãng, đóng gói kỹ giúp mình ...",Medium,Cancelled
+102,Bùi Minh Tâm,"mua dự trữ tháng sau 3 bàn phím cơ không dây, cứ gom đơn giao chậm cho rẻ",Low, Completed 
+103,Phòng khám Đa khoa An Khang,"mình lấy 4 chuột logitech mx, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,  
+104,nguyen van nam,"30 ổ cứng SSD 1TB NVMe giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Processing
+105,Cty TNHH Sao Việt,"k gap, đặt trước 2 màn hình 24 inch FullHD khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+106,  cty tnhh đại nam  ,"đặt 15 router wifi 6 giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+107,Shop Điện máy Thành Công,"Shop cho đặt 1 mực in hp chính hãng nhé, khi nào giao gọi trước 30p",Medium,Completed
+108,Bùi Minh Tâm,gom đơn cuối tháng giao luôn 10 cáp HDMI 2m bọc dù nhé shop...,Low,Completed
+109,Công ty CP Giải pháp Số Minh Phát,"cần mua 1 máy in laser trắng đen dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+110,KHÁCH VIP - ANH KHOA,"Shop cho đặt 20 webcam FullHD họp online nhé, khi nào giao gọi trước 30p",Medium,Processing
+111,cty tnhh đại nam,"mua 1 tai nghe chống ồn, check inbox zalo giúp mình",Low, Completed 
+112,Lê Hoàng Phúc,"gom chung đơn cũ giao sau 8 laptop Dell Inspiron 15, lúc nào rảnh ship cũng đc tks shop",Low,Cancelled
+113,Shop Điện máy Thành Công,"   gom   chung   đơn cũ giao sau 30 hub chuyển đổi Type-C 7in1, lúc nào rảnh ship cũng đc tks shop   ",Low,cancelled
+114,Đoàn Thanh Tùng,"ko gap dau shop oi, đặt 4 bộ lưu điện UPS 1000VA lúc nào tiện đường giao cũng đc",Low,Completed
+115,Hoàng Anh Tuấn,cần 1 tai nghe chống ồn gấp hay chậm để mình báo lại sau nhé,Medium,Processing
+116,Cửa hàng Tin học Bách Khoa,"k gap, đặt trước 30 RAM DDR4 16GB khi nào có đợt hàng về thì ship chung luôn ...",Low,CANCELLED
+117,Lê Hoàng Phúc,   ,Low,Cancelled
+118,Công ty CP Giải pháp Số Minh Phát,cần 1 webcam FullHD họp online gấp hay chậm để mình báo lại sau nhé,Medium,Completed
+119,cty tnhh đại nam,"bổ sung kho tuần này 2 laptop Dell Inspiron 15, đóng gói kỹ giúp mình",Medium,Completed
+120,Phạm Quốc Dũng,"sl 30 cai switch cisco 24 port, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Processing
+121,khách lẻ 0908xxx,"giao gap giup e 30 chuột logitech mx nha shop, khách VIP đang đợi ở Đà Nẵng",High,Processing
+122,Phòng khám Đa khoa An Khang,GẤP!!! cần giao ngay 15 webcam FullHD họp online trong chiều nay cho kịp sự kiện công ty!,N/A,Processing
+123,Lý Thành Đạt,"k gap, đặt trước 5 RAM DDR4 16GB khi nào có đợt hàng về thì ship chung luôn ...",LOW,Pending
+124,anh Hùng q7,đặt 5 bàn phím cơ không dây nha shop...,Low,Completed
+125,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 3 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+126,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 15 bút trình chiếu laser nhé shop...,Low,Completed
+127,Cửa hàng Tin học Bách Khoa,"          2 cáp HDMI 2m bọc dù - giao về chi nhánh Bình Dương, thanh toán COD      ",Medium,cancelled
+128,Shop Điện máy Thành Công,"   k   gap,   đặt trước 30 bộ lưu điện UPS 1000VA khi nào có đợt hàng về thì ship chung luôn   ",Low,Pending
+129,Phòng khám Đa khoa An Khang,gom đơn cuối tháng giao luôn 2 bộ lưu điện UPS 1000VA nhé shop...,Low,Processing
+130,Đỗ Hoàng Nam,"          2 laptop Dell Inspiron 15 - giao về chi nhánh Bắc Ninh, thanh toán COD      ",Medium,processing
+131,Đoàn Thanh Tùng,"   đặt   2   cáp HDMI 2m bọc dù giao tiết kiệm nha shop, không vội đâu ạ   ",LOW,Completed
+132,Công ty CP Giải pháp Số Minh Phát,GẤP!!! cần giao ngay 4 RAM DDR4 16GB trong chiều nay cho kịp sự kiện công ty!,High,Pending
+133,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 15 bút trình chiếu laser nhé shop...,Low,Completed
+134,nguyen van nam,"Shop cho đặt 1 RAM DDR4 16GB nhé, khi nào giao gọi trước 30p",Medium,Processing
+135,Phòng khám Đa khoa An Khang,"ưu tiên xử lý gấp 4 bàn phím cơ không dây cho đối tác VIP, cần nhận sáng mai sớm",High,Completed
+136,cty tnhh đại nam,"đơn hàng công ty: 2 loa hội nghị bluetooth, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+137,Đoàn Thanh Tùng,"   cần   mua   3 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Completed
+138,Shop Điện máy Thành Công,"dat 15 RAM DDR4 16GB giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",Low,Completed
+139,KHÁCH VIP - ANH KHOA,"Shop cho đặt 1 switch cisco 24 port nhé, khi nào giao gọi trước 30p",Medium,Cancelled
+140,Shop Điện máy Thành Công,"đơn hàng công ty: 4 switch cisco 24 port, kèm phiếu bảo hành đầy đủ.",medium,Cancelled
+141,Shop Điện máy Thành Công,"KHÁCH VIP đặt gấp 2 máy in laser trắng đen, gửi grab ship liền giúp shop ơi!!",High,Completed
+142,Trịnh Công Sơn,"30 switch cisco 24 port giao sớm được thì tốt, không thì cuối tuần cũng đc",low,completed
+143,nguyen van nam,"   8 bút trình chiếu laser - giao về chi nhánh Bình Dương, thanh toán COD    ...",medium,completed
+144,N/A,"bổ sung kho tuần này 20 ổ cắm điện đa năng, đóng gói kỹ giúp mình",medium,Processing
+145,Nguyễn   Minh   Quân,"mình lấy 8 switch cisco 24 port, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+146,Công ty CP Giải pháp Số Minh Phát,"   sl   8   cai máy in laser trắng đen, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",medium,Completed
+147,Shop Điện máy Thành Công,đặt 15 router wifi 6 nha shop...,High,Completed
+148,Đoàn Thanh Tùng,"ko gap dau shop oi, đặt 3 router wifi 6 lúc nào tiện đường giao cũng đc",Low,Processing
+149,Ngô Gia Bảo,gom đơn cuối tháng giao luôn 2 mực in hp chính hãng nhé shop... ...,low,COMPLETED
+150,Bùi Minh Tâm,"bổ sung kho tuần này 8 ổ cứng SSD 1TB NVMe, đóng gói kỹ giúp mình",Medium,Completed
+151,Dương Khánh Vy,đơn hỏa tốc 4 router wifi 6 - sếp cần gấp trước 5h chiều nay!!!,Low,Completed
+152,cty tnhh đại nam,"CAN GAP trong 2h nua: 30 router wifi 6, thanh toan CK ngay, goi dt truoc khi qua",Low,Pending
+153,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 4 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+154,Nguyễn Thị Mai,"đơn hàng công ty: 5 hub chuyển đổi Type-C 7in1, kèm phiếu bảo hành đầy đủ.",medium,Pending
+155,Công ty CP Giải pháp Số Minh Phát,"k gap, đặt trước 1 màn hình 24 inch FullHD khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+156,Trần   Văn   Bình,"bổ sung kho tuần này 2 switch cisco 24 port, đóng gói kỹ giúp mình",Medium,COMPLETED
+157,Cty TNHH Sao Việt,"1 laptop Dell Inspiron 15 giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+158,ngọc anh,"Shop cho đặt 3 chuột logitech mx nhé, khi nào giao gọi trước 30p",Medium,Completed
+159,Hoàng Anh Tuấn,"mình lấy 1 bút trình chiếu laser, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,  
+160,Vũ Đức Thắng,"đơn hàng công ty: 5 switch cisco 24 port, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+161,Cửa hàng Tin học Bách Khoa,"ưu tiên xử lý gấp 8 webcam FullHD họp online cho đối tác VIP, cần nhận sáng mai sớm",High,Processing
+162,Cty TNHH Sao Việt,"   ko   gap   dau shop oi, đặt 2 bộ lưu điện UPS 1000VA lúc nào tiện đường giao cũng đc   ",Low,Cancelled
+163,Phạm Quốc Dũng,"20 mực in hp chính hãng giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+164,Shop Điện máy Thành Công,"          2 ổ cắm điện đa năng - giao về chi nhánh Hà Nội, thanh toán COD      ",Medium,Completed
+165,cty tnhh đại nam,"cần mua 30 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+166,cty tnhh đại nam,"ko gap dau shop oi, đặt 1 webcam FullHD họp online lúc nào tiện đường giao cũng đc", Low ,Processing
+167,KHÁCH VIP - ANH KHOA,"Shop cho đặt 8 bộ lưu điện UPS 1000VA nhé, khi nào giao gọi trước 30p",Medium,Processing
+168,Lý Thành Đạt,"k gap, đặt trước 4 tai nghe chống ồn khi nào có đợt hàng về thì ship chung luôn",Low,Pending
+169,Trần   Văn   Bình,cần 10 webcam FullHD họp online gấp hay chậm để mình báo lại sau nhé,Low,Pending
+170,anh Hùng q7,"   2 màn hình 24 inch FullHD - giao về chi nhánh Bình Dương, thanh toán COD   ",Low,Completed
+171,chị Linh - HN,"giao gap giup e 1 bàn phím cơ không dây nha shop, khách VIP đang đợi ở Đà Nẵng",High,Completed
+172,Vũ Đức Thắng,"bổ sung kho tuần này 2 bút trình chiếu laser, đóng gói kỹ giúp mình",Medium,processing
+173,Công ty CP Giải pháp Số Minh Phát,"KHÁCH VIP đặt gấp 8 bút trình chiếu laser, gửi grab ship liền giúp shop ơi!!",High,PROCESSING
+174,   ,đặt 2 bộ lưu điện UPS 1000VA nha shop...,Medium,processing
+175,Đỗ Hoàng Nam,"lấy thêm 15 ổ cắm điện đa năng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,PENDING
+176,Phan Nhật Minh,"mua dự trữ tháng sau 10 màn hình 24 inch FullHD, cứ gom đơn giao chậm cho rẻ",Low, Pending 
+177,Cửa hàng Tin học Bách Khoa,"cần mua 2 RAM DDR4 16GB dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,PENDING
+178,Shop Điện máy Thành Công,"đơn hàng công ty: 30 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+179,Shop Điện máy Thành Công,"   cần   mua   15 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Completed
+180,Trịnh Công Sơn,"đơn hàng công ty: 2 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ.",Medium,completed
+181,Cửa hàng Tin học Bách Khoa,"ưu tiên xử lý gấp 15 bộ lưu điện UPS 1000VA cho đối tác VIP, cần nhận sáng mai sớm",High,Pending
+182,Ngô Gia Bảo,"   8 switch cisco 24 port - giao về chi nhánh Hải Phòng, thanh toán COD   ",medium,Cancelled
+183,Phòng khám Đa khoa An Khang,"sl 10 cai bộ lưu điện UPS 1000VA, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+184,Hồ Thị Hương,"gom chung đơn cũ giao sau 1 máy in laser trắng đen, lúc nào rảnh ship cũng đc tks shop",Low, Completed 
+185,Đỗ Hoàng Nam,"bổ sung kho tuần này 15 mực in hp chính hãng, đóng gói kỹ giúp mình",MEDIUM,Processing
+186,Ngô Gia Bảo,"Shop cho đặt 4 màn hình 24 inch FullHD nhé, khi nào giao gọi trước 30p",Medium,Completed
+187,Đặng Thu Hà,"mình lấy 15 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+188,Nguyễn Thị Mai,"mua 15 loa hội nghị bluetooth, check inbox zalo giúp mình",low,Pending
+189,Lê Hoàng Phúc,"đơn hàng công ty: 20 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+190,CTY TNHH SAO VIỆT,gom đơn cuối tháng giao luôn 15 ổ cắm điện đa năng nhé shop..., Low ,Pending
+191,Cửa hàng Tin học Bách Khoa,"đặt 1 bút trình chiếu laser giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+192,N/A,"gom chung đơn cũ giao sau 1 máy in laser trắng đen, lúc nào rảnh ship cũng đc tks shop",Low,Pending
+193,Công ty CP Giải pháp Số Minh Phát,"giao gappp 8 mực in hp chính hãng nha shop oi, bao gia va ship trong ngay giup e tks",Medium,Pending
+194,   ,2 laptop Dell Inspiron 15 - Bắc Ninh,Medium,Processing
+195,Phòng khám Đa khoa An Khang,"          20 chuột logitech mx - giao về chi nhánh Cần Thơ, thanh toán COD      ",Medium,Completed
+196,Phạm Quốc Dũng,"   mua   dự   trữ tháng sau 30 ổ cứng SSD 1TB NVMe, cứ gom đơn giao chậm cho rẻ   ", Low ,Processing
+197,Phòng khám Đa khoa An Khang,"sl 4 cai loa hội nghị bluetooth, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+198,Shop Điện máy Thành Công,"shop cho đặt 2 ram ddr4 16gb nhé, khi nào giao gọi trước 30p",Medium,COMPLETED
+199,Cửa hàng Tin học Bách Khoa,"Shop cho đặt 2 máy in laser trắng đen nhé, khi nào giao gọi trước 30p",Medium,Processing
+200,Phòng khám Đa khoa An Khang,"sl 2 cai router wifi 6, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Cancelled
+201,Dương Khánh Vy,"đơn hàng công ty: 1 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",medium,COMPLETED
+202,Phòng khám Đa khoa An Khang,"đơn hàng công ty: 15 webcam FullHD họp online, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+203,Phòng khám Đa khoa An Khang,"   đặt   8   hub chuyển đổi Type-C 7in1 giao tiết kiệm nha shop, không vội đâu ạ   ",Low,Processing
+204,Công ty CP Giải pháp Số Minh Phát,"mua dự trữ tháng sau 10 hub chuyển đổi Type-C 7in1, cứ gom đơn giao chậm cho rẻ",Low,Cancelled
+205,Nguyễn Thị Mai,"đơn hàng công ty: 15 switch cisco 24 port, kèm phiếu bảo hành đầy đủ.",Medium,COMPLETED
+206,Dương Khánh Vy,"shop cho đặt 1 hub chuyển đổi type-c 7in1 nhé, khi nào giao gọi trước 30p",Medium,Completed
+207,cty tnhh đại nam,"dat 4 bàn phím cơ không dây giao gio hanh chinh o đà nẵng, xuat hoa don vat giup e",Medium,COMPLETED
+208,chị Linh - HN,"   Shop   cho   đặt 30 laptop Dell Inspiron 15 nhé, khi nào giao gọi trước 30p   ",medium, Completed 
+209,chị Linh - HN,"5 loa hội nghị bluetooth giao sớm được thì tốt, không thì cuối tuần cũng đc",Low,Processing
+210,Công ty CP Giải pháp Số Minh Phát,"mua dự trữ tháng sau 1 webcam FullHD họp online, cứ gom đơn giao chậm cho rẻ",,Completed
+211,Cty TNHH Sao Việt,"dat 2 màn hình 24 inch FullHD giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e ...",Medium,Pending
+212,cty tnhh đại nam,"   Shop   cho   đặt 15 ổ cứng SSD 1TB NVMe nhé, khi nào giao gọi trước 30p   ",Medium, Completed 
+213,Ngô Gia Bảo,"mua dự trữ tháng sau 30 laptop Dell Inspiron 15, cứ gom đơn giao chậm cho rẻ",N/A,Pending
+214,Cty TNHH Sao Việt,"lấy thêm 20 bàn phím cơ không dây để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+215,Đặng Thu Hà,"cần mua 1 bộ lưu điện UPS 1000VA dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+216,Nguyễn   Minh   Quân,"   đặt   5   laptop Dell Inspiron 15 giao tiết kiệm nha shop, không vội đâu ạ   ",Low,completed
+217,Công ty CP Giải pháp Số Minh Phát,"k gap, đặt trước 2 router wifi 6 khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+218,,"mình lấy 2 switch cisco 24 port, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+219,KHÁCH VIP - ANH KHOA,"đơn hàng công ty: 8 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+220,Dương Khánh Vy,"bổ sung kho tuần này 3 bộ lưu điện UPS 1000VA, đóng gói kỹ giúp mình",Medium,Processing
+221,Lý Thành Đạt,"   cần   mua   4 máy in laser trắng đen dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,PENDING
+222,nguyen van nam,"giao gap giup e 4 bút trình chiếu laser nha shop, khách VIP đang đợi ở TP.HCM", High ,Completed
+223,cty tnhh đại nam,"dat 10 ổ cắm điện đa năng giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Completed
+224,nguyen van nam,"   3 hub chuyển đổi Type-C 7in1 - giao về chi nhánh Bắc Ninh, thanh toán COD   ",Medium,Processing
+225,Nguyễn Thị Mai,"đơn hàng công ty: 15 switch cisco 24 port, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+226,Shop Điện máy Thành Công,"cần mua 2 chuột logitech mx dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+227,Cửa hàng Tin học Bách Khoa,cần 2 hub chuyển đổi Type-C 7in1 gấp hay chậm để mình báo lại sau nhé,Medium,Completed
+228,cty tnhh đại nam,   ,Low,Completed
+229,Hồ Thị Hương,"đơn hàng công ty: 15 ổ cắm điện đa năng, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+230,Đoàn Thanh Tùng,"khách vip đặt gấp 20 màn hình 24 inch fullhd, gửi grab ship liền giúp shop ơi!!",High,Completed
+231,Phòng khám Đa khoa An Khang,gom đơn cuối tháng giao luôn 3 laptop Dell Inspiron 15 nhé shop...,Low,Completed
+232,Phòng khám Đa khoa An Khang,"sl 1 cai laptop Dell Inspiron 15, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+233,cty tnhh đại nam,đặt 30 hub chuyển đổi Type-C 7in1 nha shop..., Low ,Pending
+234,Đặng Thu Hà,"   sl   5   cai bút trình chiếu laser, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+235,Cửa hàng Tin học Bách Khoa,"cần mua 3 cáp HDMI 2m bọc dù dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+236,Cty TNHH Sao Việt,"gom chung đơn cũ giao sau 20 máy in laser trắng đen, lúc nào rảnh ship cũng đc tks shop",Low,Processing
+237,Công ty CP Giải pháp Số Minh Phát,"khẩn cấp!! hư thiết bị cần thay ngay 1 bút trình chiếu laser ở Đà Nẵng, giao hỏa tốc giúp mình", High ,Processing
+238,Phòng khám Đa khoa An Khang,"lấy thêm 1 tai nghe chống ồn để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+239,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 8 switch cisco 24 port nhé shop...,Low,Completed
+240,KHÁCH VIP - ANH KHOA,"mình lấy 10 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+241,Trịnh Công Sơn,"lấy thêm 5 loa hội nghị bluetooth để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Completed
+242,Công ty CP Giải pháp Số Minh Phát,gom đơn cuối tháng giao luôn 15 mực in hp chính hãng nhé shop...,Low,Completed
+243,Cửa hàng Tin học Bách Khoa,"k gap, đặt trước 1 loa hội nghị bluetooth khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+244,cty tnhh đại nam,"đơn hàng công ty: 2 laptop Dell Inspiron 15, kèm phiếu bảo hành đầy đủ.",Medium,Cancelled
+245,  cty tnhh đại nam  ,"sl 15 cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang ...",Medium,Processing
+246,Lý Thành Đạt,"k gap, đặt trước 1 router wifi 6 khi nào có đợt hàng về thì ship chung luôn",Low,Processing
+247,KHÁCH VIP - ANH KHOA,...,Medium,Completed
+248,Nguyễn   Minh   Quân,"đặt 1 loa hội nghị bluetooth giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+249,cty tnhh đại nam,"sl 30 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+250,Đặng Thu Hà,đơn hỏa tốc 10 loa hội nghị bluetooth - sếp cần gấp trước 5h chiều nay!!!,High,Completed
+251,Phòng khám Đa khoa An Khang,"đặt 15 mực in hp chính hãng giao tiết kiệm nha shop, không vội đâu ạ",Low,Processing
+252,Công ty CP Giải pháp Số Minh Phát,"giao gappp 1 ổ cắm điện đa năng nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+253,cty tnhh đại nam,"   10 switch cisco 24 port - giao về chi nhánh Hải Phòng, thanh toán COD   ",Medium,Processing
+254,  김민수 / Khách Hàn,"cần mua 2 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Cancelled
+255,Trần   Văn   Bình,   ,Low,Completed
+256,Công ty CP Giải pháp Số Minh Phát,"dat 1 bàn phím cơ không dây giao gio hanh chinh o Bình Dương, xuat hoa don VAT giup e",Medium,Completed
+257,KHÁCH VIP - ANH KHOA,"30 chuột logitech mx giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+258,Vũ Đức Thắng,"giao gap giup e 1 switch cisco 24 port nha shop, khách VIP đang đợi ở Hà Nội",High,Completed
+259,Cty TNHH Sao Việt,"   khẩn   cấp!!   hư thiết bị cần thay ngay 10 cáp HDMI 2m bọc dù ở Cần Thơ, giao hỏa tốc giúp mình   ",High,Completed
+260,cty tnhh đại nam,"đơn hàng công ty: 2 mực in hp chính hãng, kèm phiếu bảo hành đầy đủ. ...",Medium,Cancelled
+261,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 15 tai nghe chống ồn, đóng gói kỹ giúp mình",Medium,Processing
+262,Phòng khám Đa khoa An Khang,"gom chung đơn cũ giao sau 2 switch cisco 24 port, lúc nào rảnh ship cũng đc tks shop",Low,Cancelled
+263,Công ty CP Giải pháp Số Minh Phát,"ưu tiên xử lý gấp 2 máy in laser trắng đen cho đối tác VIP, cần nhận sáng mai sớm",Low,Completed
+264,Lê Hoàng Phúc,"Shop cho đặt 1 RAM DDR4 16GB nhé, khi nào giao gọi trước 30p",Medium,Processing
+265,Lê Hoàng Phúc,"CAN GAP trong 2h nua: 2 hub chuyển đổi Type-C 7in1, thanh toan CK ngay, goi dt truoc khi qua",High,Completed
+266,Cửa hàng Tin học Bách Khoa,"mua dự trữ tháng sau 1 loa hội nghị bluetooth, cứ gom đơn giao chậm cho rẻ",Low,Completed
+267,Dương Khánh Vy,   bút trình chiếu laser sl 5   ,Low,Processing
+268,KHÁCH VIP - ANH KHOA,"   mua   dự   trữ tháng sau 15 bàn phím cơ không dây, cứ gom đơn giao chậm cho rẻ   ",Low,Pending
+269,Hoàng Anh Tuấn,"   sl   2   cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Cancelled
+270,KHÁCH VIP - ANH KHOA,"lấy thêm 1 chuột logitech mx để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Medium,  
+271,Phòng khám Đa khoa An Khang,"ko gap dau shop oi, đặt 4 máy in laser trắng đen lúc nào tiện đường giao cũng đc",Low,Completed
+272,Nguyễn Thị Mai,"mua dự trữ tháng sau 8 ổ cắm điện đa năng, cứ gom đơn giao chậm cho rẻ",Low,Completed
+273,KHÁCH VIP - ANH KHOA,"mình lấy 1 tai nghe chống ồn, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,processing
+274,Phan Nhật Minh,"ko gap dau shop oi, đặt 20 cáp HDMI 2m bọc dù lúc nào tiện đường giao cũng đc",Low,Completed
+275,Đặng Thu Hà,"   2 bộ lưu điện UPS 1000VA - giao về chi nhánh Hải Phòng, thanh toán COD    ...",Medium,Processing
+276,nguyen van nam,"mình lấy 2 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Cancelled
+277,cty tnhh đại nam,"mình lấy 10 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+278,Lê Hoàng Phúc,"KHÁCH VIP đặt gấp 5 loa hội nghị bluetooth, gửi grab ship liền giúp shop ơi!!",High,Completed
+279,Tô Minh Hiếu,"cần mua 1 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+280,cty tnhh đại nam,đặt 30 bàn phím cơ không dây nha shop...,Medium,Completed
+281,Cty TNHH Sao Việt,"Shop cho đặt 2 RAM DDR4 16GB nhé, khi nào giao gọi trước 30p",Medium,Processing
+282,C. Thảo (giao giờ HC),"đặt 5 ổ cứng SSD 1TB NVMe giao tiết kiệm nha shop, không vội đâu ạ",Low, Pending 
+283,cty tnhh đại nam,"   sl   10   cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+284,cty tnhh đại nam,"sl 10 cai ổ cứng SSD 1TB NVMe, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+285,Lê Hoàng Phúc,"   đặt   8   bộ lưu điện UPS 1000VA giao tiết kiệm nha shop, không vội đâu ạ   ",Low,Completed
+286,Phòng khám Đa khoa An Khang,"khẩn cấp!! hư thiết bị cần thay ngay 20 mực in hp chính hãng ở Hải Phòng, giao hỏa tốc giúp mình",High,Processing
+287,Phạm Quốc Dũng,"lấy thêm 1 màn hình 24 inch FullHD để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Completed
+288,Cửa hàng Tin học Bách Khoa,   1x ổ cứng SSD 1TB NVMe ???   ,Medium,Cancelled
+289,Lê Hoàng Phúc,"Shop cho đặt 8 bộ lưu điện UPS 1000VA nhé, khi nào giao gọi trước 30p",Medium,Processing
+290,Phòng khám Đa khoa An Khang,"mình lấy 4 switch cisco 24 port, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",medium,Processing
+291,Đặng Thu Hà,"   mua   dự   trữ tháng sau 8 hub chuyển đổi Type-C 7in1, cứ gom đơn giao chậm cho rẻ   ",Low,Completed
+292,Đoàn Thanh Tùng,"bổ sung kho tuần này 1 màn hình 24 inch FullHD, đóng gói kỹ giúp mình",Medium,Pending
+293,Hồ Thị Hương,"bổ sung kho tuần này 2 máy in laser trắng đen, đóng gói kỹ giúp mình",Medium,Processing
+294,Cty TNHH Sao Việt,"ko gap dau shop oi, đặt 3 RAM DDR4 16GB lúc nào tiện đường giao cũng đc",Low,Pending
+295,C. Thảo (giao giờ HC),   ,Low,Pending
+296,Cty TNHH Sao Việt,"CAN GAP trong 2h nua: 8 router wifi 6, thanh toan CK ngay, goi dt truoc khi qua",high,Completed
+297,Vũ Đức Thắng,"đặt 5 tai nghe chống ồn giao tiết kiệm nha shop, không vội đâu ạ",LOW,Pending
+298,Công ty CP Giải pháp Số Minh Phát,"dat 3 loa hội nghị bluetooth giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",Medium,Completed
+299,Tô Minh Hiếu,"đơn hàng công ty: 1 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+300,cty tnhh đại nam,"giao gap giup e 1 router wifi 6 nha shop, khách VIP đang đợi ở Đà Nẵng ...",High,Pending
+301,Vũ Đức Thắng,đơn hỏa tốc 3 loa hội nghị bluetooth - sếp cần gấp trước 5h chiều nay!!!,High,Processing
+302,Công ty CP Giải pháp Số Minh Phát,gom đơn cuối tháng giao luôn 3 loa hội nghị bluetooth nhé shop...,low,Processing
+303,Cty TNHH Sao Việt,"   khẩn   cấp!!   hư thiết bị cần thay ngay 2 hub chuyển đổi Type-C 7in1 ở TP.HCM, giao hỏa tốc giúp mình   ",High,Pending
+304,Tô Minh Hiếu,"sl 2 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+305,Ngô Gia Bảo,"   đặt   30   laptop Dell Inspiron 15 giao tiết kiệm nha shop, không vội đâu ạ   ",Low,  
+306,Ngô Gia Bảo,"   20 loa hội nghị bluetooth - giao về chi nhánh Hà Nội, thanh toán COD   ",Medium,Pending
+307,Cty TNHH Sao Việt,"mình lấy 3 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",medium,Pending
+308,Shop Điện máy Thành Công,"mình lấy 10 ổ cứng SSD 1TB NVMe, ship tiêu chuẩn 1-2 ngày tới là được nhé shop", Medium ,Completed
+309,C. Thảo (giao giờ HC),"Shop cho đặt 5 bộ lưu điện UPS 1000VA nhé, khi nào giao gọi trước 30p",Medium,Completed
+310,ngọc anh,"mua dự trữ tháng sau 15 RAM DDR4 16GB, cứ gom đơn giao chậm cho rẻ",Low, Pending 
+311,Lý Thành Đạt,"ưu tiên xử lý gấp 1 bút trình chiếu laser cho đối tác VIP, cần nhận sáng mai sớm",High,CANCELLED
+312,  cty tnhh đại nam  ,"Shop cho đặt 2 switch cisco 24 port nhé, khi nào giao gọi trước 30p ...",Medium,Processing
+313,Phòng khám Đa khoa An Khang,"giao gappp 30 chuột logitech mx nha shop oi, bao gia va ship trong ngay giup e tks",High,Processing
+314,cty tnhh đại nam,"   Shop   cho   đặt 4 RAM DDR4 16GB nhé, khi nào giao gọi trước 30p   ",Medium,Cancelled
+315,Trần   Văn   Bình,"k gap, đặt trước 1 router wifi 6 khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+316,Trần   Văn   Bình,"bổ sung kho tuần này 20 switch cisco 24 port, đóng gói kỹ giúp mình",Medium,Pending
+317,  cty tnhh đại nam  ,"mình lấy 2 loa hội nghị bluetooth, ship tiêu chuẩn 1-2 ngày tới là được nhé shop ...",Medium,Completed
+318,Công ty CP Giải pháp Số Minh Phát,"gom chung đơn cũ giao sau 15 máy in laser trắng đen, lúc nào rảnh ship cũng đc tks shop ...",Low,Pending
+319,Cty TNHH Sao Việt,"k gap, đặt trước 8 switch cisco 24 port khi nào có đợt hàng về thì ship chung luôn",,Pending
+320,Công ty CP Giải pháp Số Minh Phát,"20 chuột logitech mx giao sớm được thì tốt, không thì cuối tuần cũng đc", Medium ,Cancelled
+321,Lý Thành Đạt,15 mực in hp chính hãng - TP.HCM,Medium,Pending
+322,  김민수 / Khách Hàn,"giao gap giup e 15 switch cisco 24 port nha shop, khách VIP đang đợi ở Đà Nẵng",Medium,Completed
+323,Cty TNHH Sao Việt,"dat 10 webcam FullHD họp online giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",Medium,Completed
+324,KHÁCH VIP - ANH KHOA,"   8 ổ cắm điện đa năng - giao về chi nhánh Bắc Ninh, thanh toán COD   ",Medium,Completed
+325,Shop Điện máy Thành Công,"cần mua 3 hub chuyển đổi type-c 7in1 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Pending
+326,Phòng khám Đa khoa An Khang,"   2 ram ddr4 16gb - giao về chi nhánh cần thơ, thanh toán cod   ",Medium,Completed
+327,ngọc anh,"gom chung đơn cũ giao sau 10 tai nghe chống ồn, lúc nào rảnh ship cũng đc tks shop",Low,Processing
+328,Lý Thành Đạt,"mua 2 ổ cứng SSD 1TB NVMe, check inbox zalo giúp mình",Low,Pending
+329,Phòng khám Đa khoa An Khang,"CAN GAP trong 2h nua: 10 bàn phím cơ không dây, thanh toan CK ngay, goi dt truoc khi qua",High,COMPLETED
+330,Công ty CP Giải pháp Số Minh Phát,..., Low ,Completed
+331,nguyen van nam,"mua dự trữ tháng sau 20 RAM DDR4 16GB, cứ gom đơn giao chậm cho rẻ", Low ,Processing
+332,Shop Điện máy Thành Công,"ko gap dau shop oi, đặt 5 RAM DDR4 16GB lúc nào tiện đường giao cũng đc",LOW,COMPLETED
+333,chị Linh - HN,"Shop cho đặt 15 webcam FullHD họp online nhé, khi nào giao gọi trước 30p",Medium,Cancelled
+334,Nguyễn   Minh   Quân,"ko gap dau shop oi, đặt 1 mực in hp chính hãng lúc nào tiện đường giao cũng đc",Low,Cancelled
+335,Cửa hàng Tin học Bách Khoa,"k gap, đặt trước 10 RAM DDR4 16GB khi nào có đợt hàng về thì ship chung luôn",Low,PENDING
+336,Võ Thị Lan,"CAN GAP trong 2h nua: 15 switch cisco 24 port, thanh toan CK ngay, goi dt truoc khi qua",High,Completed
+337,KHÁCH VIP - ANH KHOA,"cần mua 1 webcam FullHD họp online dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Pending
+338,Hoàng Anh Tuấn,"   CAN   GAP   trong 2h nua: 30 router wifi 6, thanh toan CK ngay, goi dt truoc khi qua   ",High,Completed
+339,KHÁCH VIP - ANH KHOA,"   lấy   thêm   5 webcam FullHD họp online để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được   ",low,Pending
+340,Shop Điện máy Thành Công,"đặt 2 webcam FullHD họp online giao tiết kiệm nha shop, không vội đâu ạ",Low,Cancelled
+341,Phan Nhật Minh,"đơn hàng công ty: 20 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Low,Processing
+342,Cty TNHH Sao Việt,"khẩn cấp!! hư thiết bị cần thay ngay 2 tai nghe chống ồn ở Cần Thơ, giao hỏa tốc giúp mình",High,Processing
+343,Võ Thị Lan,"lấy thêm 1 mực in hp chính hãng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,pending
+344,nguyen van nam,đặt 1 router wifi 6 nha shop...,Medium,Completed
+345,Nguyễn Thị Mai,"CAN GAP trong 2h nua: 1 máy in laser trắng đen, thanh toan CK ngay, goi dt truoc khi qua",High,Cancelled
+346,Nguyễn Thị Mai,"mình lấy 1 cáp HDMI 2m bọc dù, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+347,Shop Điện máy Thành Công,"mình lấy 2 cáp HDMI 2m bọc dù, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+348,Công ty CP Giải pháp Số Minh Phát,"giao gappp 30 ổ cứng SSD 1TB NVMe nha shop oi, bao gia va ship trong ngay giup e tks",High,Processing
+349,Shop Điện máy Thành Công,   ổ cứng SSD 1TB NVMe sl 1   ,Medium,Pending
+350,Công ty CP Giải pháp Số Minh Phát,"   4 màn hình 24 inch FullHD - giao về chi nhánh TP.HCM, thanh toán COD   ",Low,Completed
+351,Tô Minh Hiếu,   bút trình chiếu laser sl 2   ,Low,Cancelled
+352,Phan Nhật Minh,"   CAN   GAP   trong 2h nua: 5 cáp HDMI 2m bọc dù, thanh toan CK ngay, goi dt truoc khi qua   ",High,Completed
+353,C. Thảo (giao giờ HC),"đơn hàng công ty: 30 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+354,Trần   Văn   Bình,"   15 bàn phím cơ không dây - giao về chi nhánh Cần Thơ, thanh toán COD   ",Medium,processing
+355,Hoàng Anh Tuấn,"cần mua 3 cáp HDMI 2m bọc dù dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha", Medium ,Processing
+356,Phan Nhật Minh,đơn hỏa tốc 2 chuột logitech mx - sếp cần gấp trước 5h chiều nay!!!, Low ,Completed
+357,Hoàng Anh Tuấn,"mình lấy 1 switch cisco 24 port, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,COMPLETED
+358,Phòng khám Đa khoa An Khang,"k gap, đặt trước 1 bộ lưu điện ups 1000va khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+359,KHÁCH VIP - ANH KHOA,"ko gap dau shop oi, đặt 30 cáp HDMI 2m bọc dù lúc nào tiện đường giao cũng đc",low,Completed
+360,Cty TNHH Sao Việt,"đặt 15 tai nghe chống ồn giao tiết kiệm nha shop, không vội đâu ạ", Low ,completed
+361,Công ty CP Giải pháp Số Minh Phát,"Shop cho đặt 10 cáp HDMI 2m bọc dù nhé, khi nào giao gọi trước 30p",Medium, Completed 
+362,Bùi Minh Tâm,"   1 máy in laser trắng đen - giao về chi nhánh Hải Phòng, thanh toán COD   ",   ,Completed
+363,C. Thảo (giao giờ HC),"   2 hub chuyển đổi type-c 7in1 - giao về chi nhánh hà nội, thanh toán cod   ",Med,COMPLETED
+364,ngọc anh,"bổ sung kho tuần này 20 hub chuyển đổi Type-C 7in1, đóng gói kỹ giúp mình",Medium,Processing
+365,Công ty CP Giải pháp Số Minh Phát,"mua dự trữ tháng sau 4 RAM DDR4 16GB, cứ gom đơn giao chậm cho rẻ",Low,Pending
+366,Cửa hàng Tin học Bách Khoa,"   2 máy in laser trắng đen - giao về chi nhánh Bắc Ninh, thanh toán COD   ",Med,Processing
+367,Hồ Thị Hương,"KHÁCH VIP đặt gấp 1 tai nghe chống ồn, gửi grab ship liền giúp shop ơi!!",High,Completed
+368,Phòng khám Đa khoa An Khang,"khẩn cấp!! hư thiết bị cần thay ngay 5 ổ cứng SSD 1TB NVMe ở Bắc Ninh, giao hỏa tốc giúp mình",Low, Cancelled 
+369,Trần   Văn   Bình,"   Shop   cho   đặt 10 laptop Dell Inspiron 15 nhé, khi nào giao gọi trước 30p   ",Medium,COMPLETED
+370,Lý Thành Đạt,,Low,Cancelled
+371,cty tnhh đại nam,"giao gap giup e 10 laptop Dell Inspiron 15 nha shop, khách VIP đang đợi ở Cần Thơ",High,Pending
+372,  김민수 / Khách Hàn,"ko gap dau shop oi, đặt 1 switch cisco 24 port lúc nào tiện đường giao cũng đc",Low,Cancelled
+373,KHÁCH VIP - ANH KHOA,"k gap, đặt trước 2 ổ cứng SSD 1TB NVMe khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+374,Phòng khám Đa khoa An Khang,"   2 switch cisco 24 port - giao về chi nhánh Bắc Ninh, thanh toán COD   ",Medium,Processing
+375,Công ty CP Giải pháp Số Minh Phát,"KHÁCH VIP đặt gấp 5 mực in hp chính hãng, gửi grab ship liền giúp shop ơi!! ...",High,Processing
+376,N/A,"CAN GAP trong 2h nua: 3 mực in hp chính hãng, thanh toan CK ngay, goi dt truoc khi qua",High,Pending
+377,Shop Điện máy Thành Công,cần 8 hub chuyển đổi Type-C 7in1 gấp hay chậm để mình báo lại sau nhé,Low,Pending
+378,cty tnhh đại nam,cần 10 màn hình 24 inch FullHD gấp hay chậm để mình báo lại sau nhé,Low,Processing
+379,  김민수 / Khách Hàn,15 webcam FullHD họp online - Đà Nẵng,Medium,completed
+380,cty tnhh đại nam,"Shop cho đặt 1 chuột logitech mx nhé, khi nào giao gọi trước 30p",Medium,Cancelled
+381,Nguyễn Thị Mai,"ưu tiên xử lý gấp 15 laptop Dell Inspiron 15 cho đối tác VIP, cần nhận sáng mai sớm",HIGH,Processing
+382,Cửa hàng Tin học Bách Khoa,"gom chung đơn cũ giao sau 4 cáp HDMI 2m bọc dù, lúc nào rảnh ship cũng đc tks shop",Low, Completed 
+383,Trần   Văn   Bình,"Shop cho đặt 20 máy in laser trắng đen nhé, khi nào giao gọi trước 30p",Medium,Processing
+384,Phòng khám Đa khoa An Khang,"sl 15 cai màn hình 24 inch FullHD, giao trong tuan nay, thanh toan tien mat khi nhan hang ...",Medium, Pending 
+385,Cty TNHH Sao Việt,"đặt 2 webcam FullHD họp online giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+386,  cty tnhh đại nam  ,"cần mua 2 tai nghe chống ồn dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",medium,Pending
+387,Shop Điện máy Thành Công,"ưu tiên xử lý gấp 4 tai nghe chống ồn cho đối tác VIP, cần nhận sáng mai sớm",High,  
+388,Võ Thị Lan,GẤP!!! cần giao ngay 2 router wifi 6 trong chiều nay cho kịp sự kiện công ty!,Medium,Completed
+389,Hồ Thị Hương,"bổ sung kho tuần này 3 tai nghe chống ồn, đóng gói kỹ giúp mình ...",Medium,Pending
+390,Đoàn Thanh Tùng,"giao gappp 20 laptop dell inspiron 15 nha shop oi, bao gia va ship trong ngay giup e tks",High,Pending
+391,cty tnhh đại nam,"   15 màn hình 24 inch FullHD - giao về chi nhánh Hà Nội, thanh toán COD   ",Medium,completed
+392,KHÁCH VIP - ANH KHOA,"   dat   5   bút trình chiếu laser giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e   ",Medium,Completed
+393,  김민수 / Khách Hàn,"k gap, đặt trước 30 bút trình chiếu laser khi nào có đợt hàng về thì ship chung luôn",Low,Pending
+394,Công ty CP Giải pháp Số Minh Phát,"sl 3 cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang ...",Medium,Cancelled
+395,Shop Điện máy Thành Công,"KHÁCH VIP đặt gấp 3 ổ cứng SSD 1TB NVMe, gửi grab ship liền giúp shop ơi!!",High,Completed
+396,Cty TNHH Sao Việt,"giao gappp 1 cáp HDMI 2m bọc dù nha shop oi, bao gia va ship trong ngay giup e tks",low,Completed
+397,Nguyễn Thị Mai,đặt 8 cáp HDMI 2m bọc dù nha shop...,High,Completed
+398,Nguyễn Thị Mai,"lấy thêm 20 RAM DDR4 16GB để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Medium,Completed
+399,Shop Điện máy Thành Công,"mình lấy 10 router wifi 6, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+400,Công ty CP Giải pháp Số Minh Phát,"mình lấy 30 loa hội nghị bluetooth, ship tiêu chuẩn 1-2 ngày tới là được nhé shop", Medium ,Pending
+401,Cửa hàng Tin học Bách Khoa,"   2 chuột logitech mx - giao về chi nhánh TP.HCM, thanh toán COD   ",Medium,Cancelled
+402,cty tnhh đại nam,"dat 1 router wifi 6 giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",medium,Pending
+403,Công ty CP Giải pháp Số Minh Phát,"CAN GAP trong 2h nua: 8 hub chuyển đổi Type-C 7in1, thanh toan CK ngay, goi dt truoc khi qua",High,Processing
+404,Cửa hàng Tin học Bách Khoa,"mua dự trữ tháng sau 10 bộ lưu điện UPS 1000VA, cứ gom đơn giao chậm cho rẻ",Low,Cancelled
+405,Phòng khám Đa khoa An Khang,"dat 5 laptop Dell Inspiron 15 giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",Medium, Processing 
+406,Cửa hàng Tin học Bách Khoa,"gom chung đơn cũ giao sau 20 mực in hp chính hãng, lúc nào rảnh ship cũng đc tks shop", Low ,Pending
+407,Hoàng Anh Tuấn,"   sl   2   cai bàn phím cơ không dây, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,completed
+408,Shop Điện máy Thành Công,"KHÁCH VIP đặt gấp 3 ổ cứng SSD 1TB NVMe, gửi grab ship liền giúp shop ơi!!",High,Completed
+409,Công ty CP Giải pháp Số Minh Phát,"sl 1 cai bộ lưu điện UPS 1000VA, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,
+410,khách lẻ 0908xxx,"   sl   5   cai máy in laser trắng đen, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Pending
+411,  cty tnhh đại nam  ,"đơn hàng công ty: 2 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+412,Vũ Đức Thắng,"CAN GAP trong 2h nua: 10 switch cisco 24 port, thanh toan CK ngay, goi dt truoc khi qua",high,Completed
+413,Shop Điện máy Thành Công,"đơn hàng công ty: 10 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+414,Trịnh Công Sơn,"   sl   10   cai bộ lưu điện UPS 1000VA, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,PENDING
+415,  김민수 / Khách Hàn,"   cần   mua   2 switch cisco 24 port dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Pending
+416,Shop Điện máy Thành Công,"sl 2 cai máy in laser trắng đen, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Processing
+417,ngọc anh,"bổ sung kho tuần này 20 hub chuyển đổi Type-C 7in1, đóng gói kỹ giúp mình",Medium,Processing
+418,chị Linh - HN,"dat 3 ổ cứng SSD 1TB NVMe giao gio hanh chinh o Bắc Ninh, xuat hoa don VAT giup e",Medium,Completed
+419,Lý Thành Đạt,"cần mua 2 bộ lưu điện UPS 1000VA dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+420,Trịnh Công Sơn,GẤP!!! cần giao ngay 5 loa hội nghị bluetooth trong chiều nay cho kịp sự kiện công ty!,Low,Completed
+421,Công ty CP Giải pháp Số Minh Phát,"dat 8 ổ cắm điện đa năng giao gio hanh chinh o Bắc Ninh, xuat hoa don VAT giup e",Medium,Completed
+422,cty tnhh đại nam,"giao gappp 30 ram ddr4 16gb nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+423,Công ty CP Giải pháp Số Minh Phát,"giao gappp 5 bộ lưu điện UPS 1000VA nha shop oi, bao gia va ship trong ngay giup e tks",High,Processing
+424,Phạm Quốc Dũng,"ưu tiên xử lý gấp 1 bộ lưu điện UPS 1000VA cho đối tác VIP, cần nhận sáng mai sớm",high,Processing
+425,Cửa hàng Tin học Bách Khoa,"đơn hàng công ty: 30 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ. ...",Medium,Processing
+426,Cty TNHH Sao Việt,"đặt 2 bàn phím cơ không dây giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+427,Phòng khám Đa khoa An Khang,"gom chung đơn cũ giao sau 5 bút trình chiếu laser, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+428,cty tnhh đại nam,"   gom   chung   đơn cũ giao sau 3 hub chuyển đổi Type-C 7in1, lúc nào rảnh ship cũng đc tks shop   ",Low,Completed
+429,Phòng khám Đa khoa An Khang,"   2 mực in hp chính hãng - giao về chi nhánh Cần Thơ, thanh toán COD   ",Medium,Completed
+430,Công ty CP Giải pháp Số Minh Phát,"mua dự trữ tháng sau 20 bộ lưu điện UPS 1000VA, cứ gom đơn giao chậm cho rẻ ...",Low,Completed
+431,Nguyễn   Minh   Quân,"   lấy   thêm   1 router wifi 6 để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được   ",Low,Completed
+432,Shop Điện máy Thành Công,"   Shop   cho   đặt 1 bộ lưu điện UPS 1000VA nhé, khi nào giao gọi trước 30p   ",Medium,Cancelled
+433,Lê Hoàng Phúc,"ko gap dau shop oi, đặt 4 cáp HDMI 2m bọc dù lúc nào tiện đường giao cũng đc",Low,Pending
+434,Công ty CP Giải pháp Số Minh Phát,"   8 bộ lưu điện ups 1000va - giao về chi nhánh hải phòng, thanh toán cod   ",Medium,COMPLETED
+435,Cty TNHH Sao Việt,"   5 router wifi 6 - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,Processing
+436,Tô Minh Hiếu,"Shop cho đặt 20 ổ cứng SSD 1TB NVMe nhé, khi nào giao gọi trước 30p",Medium,Processing
+437,cty tnhh đại nam,"cần mua 15 switch cisco 24 port dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+438,nguyen van nam,"dat 2 ổ cắm điện đa năng giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Completed
+439,Lý Thành Đạt,30 máy in laser trắng đen - Hà Nội,Low,Completed
+440,Shop Điện máy Thành Công,cần 1 cáp HDMI 2m bọc dù gấp hay chậm để mình báo lại sau nhé,Low,Pending
+441,Shop Điện máy Thành Công,"k gap, đặt trước 2 webcam FullHD họp online khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+442,cty tnhh đại nam,"shop cho đặt 15 ổ cứng ssd 1tb nvme nhé, khi nào giao gọi trước 30p",Medium,Processing
+443,cty tnhh đại nam,???,Medium,Pending
+444,Tô Minh Hiếu,"đơn hàng công ty: 1 màn hình 24 inch FullHD, kèm phiếu bảo hành đầy đủ.",Medium,  
+445,Dương Khánh Vy,"đơn hàng công ty: 30 router wifi 6, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+446,Công ty CP Giải pháp Số Minh Phát,"   1 hub chuyển đổi Type-C 7in1 - giao về chi nhánh Cần Thơ, thanh toán COD   ",Medium,Cancelled
+447,ngọc anh,đặt 10 màn hình 24 inch FullHD nha shop...,High,Cancelled
+448,Đỗ Hoàng Nam,"   đơn   hàng   công ty: 8 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ.   ",Medium,Processing
+449,cty tnhh đại nam,"mua dự trữ tháng sau 3 màn hình 24 inch FullHD, cứ gom đơn giao chậm cho rẻ",Low,Pending
+450,Tô Minh Hiếu,"   mua   dự   trữ tháng sau 30 cáp HDMI 2m bọc dù, cứ gom đơn giao chậm cho rẻ   ",LOW,Processing
+451,Trịnh Công Sơn,gom đơn cuối tháng giao luôn 15 webcam FullHD họp online nhé shop...,Low,Processing
+452,Shop Điện máy Thành Công,GẤP!!! cần giao ngay 2 RAM DDR4 16GB trong chiều nay cho kịp sự kiện công ty!,High, Completed 
+453,KHÁCH VIP - ANH KHOA,"dat 8 router wifi 6 giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",Medium,Completed
+454,Đoàn Thanh Tùng,"ưu tiên xử lý gấp 2 mực in hp chính hãng cho đối tác VIP, cần nhận sáng mai sớm",HIGH,Completed
+455,Phòng khám Đa khoa An Khang,đơn hỏa tốc 2 ổ cứng SSD 1TB NVMe - sếp cần gấp trước 5h chiều nay!!!,High,Processing
+456,Phòng khám Đa khoa An Khang,"mình lấy 8 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+457,KHÁCH VIP - ANH KHOA,"đơn hàng công ty: 20 ổ cắm điện đa năng, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+458,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 8 bút trình chiếu laser, đóng gói kỹ giúp mình",Medium,Processing
+459,Cty TNHH Sao Việt,"   KHÁCH   VIP   đặt gấp 5 màn hình 24 inch FullHD, gửi grab ship liền giúp shop ơi!!   ",High,Cancelled
+460,,"dat 8 tai nghe chống ồn giao gio hanh chinh o Bình Dương, xuat hoa don VAT giup e",Medium,Processing
+461,Trịnh Công Sơn,đặt 5 màn hình 24 inch FullHD nha shop...,Medium,Completed
+462,Shop Điện máy Thành Công,"k gap, đặt trước 4 laptop Dell Inspiron 15 khi nào có đợt hàng về thì ship chung luôn",Low,  
+463,cty tnhh đại nam,đơn hỏa tốc 10 bàn phím cơ không dây - sếp cần gấp trước 5h chiều nay!!!,High,Processing
+464,Vũ Đức Thắng,"cần mua 20 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+465,Phòng khám Đa khoa An Khang,"   1 ổ cứng SSD 1TB NVMe - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,Completed
+466,cty tnhh đại nam,"cần mua 2 tai nghe chống ồn dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",High,Completed
+467,Lý Thành Đạt,"Shop cho đặt 3 webcam FullHD họp online nhé, khi nào giao gọi trước 30p",MEDIUM,Completed
+468,Cửa hàng Tin học Bách Khoa,"   cần   mua   15 RAM DDR4 16GB dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",N/A,Completed
+469,chị Linh - HN,"ko gap dau shop oi, đặt 4 bút trình chiếu laser lúc nào tiện đường giao cũng đc",Low,Processing
+470,anh Hùng q7,gom đơn cuối tháng giao luôn 15 switch cisco 24 port nhé shop...,Low,Completed
+471,Tô Minh Hiếu,"lấy thêm 4 webcam FullHD họp online để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Cancelled
+472,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 20 mực in hp chính hãng, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+473,cty tnhh đại nam,"gom chung đơn cũ giao sau 30 mực in hp chính hãng, lúc nào rảnh ship cũng đc tks shop",Low,cancelled
+474,  cty tnhh đại nam  ,"bổ sung kho tuần này 1 ổ cắm điện đa năng, đóng gói kỹ giúp mình",Low,Pending
+475,Phòng khám Đa khoa An Khang,"mua 4 bộ lưu điện UPS 1000VA, check inbox zalo giúp mình", Medium ,Processing
+476,khách lẻ 0908xxx,"k gap, đặt trước 10 bộ lưu điện UPS 1000VA khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+477,Dương Khánh Vy,"   dat   8   laptop Dell Inspiron 15 giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e   ",Medium,Completed
+478,Bùi Minh Tâm,"mình lấy 1 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+479,Nguyễn   Minh   Quân,"   đơn   hàng   công ty: 8 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.   ",Medium,Pending
+480,cty tnhh đại nam,"đặt 8 ổ cắm điện đa năng giao tiết kiệm nha shop, không vội đâu ạ",Low,Processing
+481,Trần   Văn   Bình,"mình lấy 1 tai nghe chống ồn, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+482,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 1 mực in hp chính hãng, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+483,Đoàn Thanh Tùng,,Low,Cancelled
+484,cty tnhh đại nam,"   30 bút trình chiếu laser - giao về chi nhánh Hà Nội, thanh toán COD   ",Medium,Processing
+485,chị Linh - HN,"20 bộ lưu điện UPS 1000VA giao sớm được thì tốt, không thì cuối tuần cũng đc",Low,Processing
+486,KHÁCH VIP - ANH KHOA,"khẩn cấp!! hư thiết bị cần thay ngay 2 ổ cắm điện đa năng ở Bình Dương, giao hỏa tốc giúp mình",LOW,Processing
+487,Phạm Quốc Dũng,"ưu tiên xử lý gấp 2 mực in hp chính hãng cho đối tác VIP, cần nhận sáng mai sớm",medium,Processing
+488,   ,"dat 8 switch cisco 24 port giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",medium,Processing
+489,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 10 webcam FullHD họp online, đóng gói kỹ giúp mình",Medium,Cancelled
+490,KHÁCH VIP - ANH KHOA,"sl 1 cai tai nghe chống ồn, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+491,Trịnh Công Sơn,gom đơn cuối tháng giao luôn 5 mực in hp chính hãng nhé shop...,Low,Completed
+492,Shop Điện máy Thành Công,"giao gap giup e 5 chuột logitech mx nha shop, khách VIP đang đợi ở Đà Nẵng",High,Processing
+493,Cty TNHH Sao Việt,"bổ sung kho tuần này 10 webcam FullHD họp online, đóng gói kỹ giúp mình",Medium,Processing
+494,Phạm Quốc Dũng,"Shop cho đặt 15 hub chuyển đổi Type-C 7in1 nhé, khi nào giao gọi trước 30p ...",Medium,Cancelled
+495,Bùi Minh Tâm,"mình lấy 1 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+496,Cửa hàng Tin học Bách Khoa,"cần mua 30 bộ lưu điện UPS 1000VA dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Low,CANCELLED
+497,Cửa hàng Tin học Bách Khoa,"gom chung đơn cũ giao sau 1 chuột logitech mx, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+498,Phòng khám Đa khoa An Khang,gom đơn cuối tháng giao luôn 5 laptop Dell Inspiron 15 nhé shop... ...,Low,Completed
+499,Cửa hàng Tin học Bách Khoa,"đặt 1 RAM DDR4 16GB giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+500,Phòng khám Đa khoa An Khang,"mình lấy 5 webcam fullhd họp online, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+501,Lý Thành Đạt,"bổ sung kho tuần này 8 cáp HDMI 2m bọc dù, đóng gói kỹ giúp mình",Medium,Cancelled
+502,Lý Thành Đạt,"bổ sung kho tuần này 8 cáp HDMI 2m bọc dù, đóng gói kỹ giúp mình",Medium,Cancelled
+503,Cửa hàng Tin học Bách Khoa,"mình lấy 8 tai nghe chống ồn, ship tiêu chuẩn 1-2 ngày tới là được nhé shop ...",Medium,Completed
+504,Phạm Quốc Dũng,"Shop cho đặt 1 ổ cứng SSD 1TB NVMe nhé, khi nào giao gọi trước 30p",Low,
+505,cty tnhh đại nam,   4x bộ lưu điện UPS 1000VA ???   ,Medium,completed
+506,Nguyễn Thị Mai,"   sl   1   cai router wifi 6, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+507,Ngô Gia Bảo,"mua 30 màn hình 24 inch FullHD, check inbox zalo giúp mình",High,Processing
+508,Đỗ Hoàng Nam,"bổ sung kho tuần này 20 bộ lưu điện UPS 1000VA, đóng gói kỹ giúp mình",Medium,Completed
+509,KHÁCH VIP - ANH KHOA,   chuột logitech mx sl 8   ,MEDIUM,Completed
+510,Công ty CP Giải pháp Số Minh Phát,gom đơn cuối tháng giao luôn 2 bút trình chiếu laser nhé shop...,Low,Pending
+511,Phòng khám Đa khoa An Khang,"bổ sung kho tuần này 4 màn hình 24 inch FullHD, đóng gói kỹ giúp mình",Medium,Pending
+512,C. Thảo (giao giờ HC),"cần mua 8 ổ cắm điện đa năng dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+513,anh Hùng q7,"   sl   3   cai tai nghe chống ồn, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Med,CANCELLED
+514,Phạm Quốc Dũng,đơn hỏa tốc 5 loa hội nghị bluetooth - sếp cần gấp trước 5h chiều nay!!!,Low,Completed
+515,Phan Nhật Minh,"Shop cho đặt 4 loa hội nghị bluetooth nhé, khi nào giao gọi trước 30p",Medium,PROCESSING
+516,Shop Điện máy Thành Công,"mình lấy 5 máy in laser trắng đen, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",medium,Completed
+517,Nguyễn   Minh   Quân,"bổ sung kho tuần này 15 switch cisco 24 port, đóng gói kỹ giúp mình",Medium,Completed
+518,Shop Điện máy Thành Công,"đơn hàng công ty: 20 tai nghe chống ồn, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+519,Cty TNHH Sao Việt,"bổ sung kho tuần này 20 chuột logitech mx, đóng gói kỹ giúp mình",Medium,Completed
+520,Đặng Thu Hà,"CAN GAP trong 2h nua: 15 ổ cắm điện đa năng, thanh toan CK ngay, goi dt truoc khi qua",High,Processing
+521,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 5 mực in hp chính hãng, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+522,  cty tnhh đại nam  ,"k gap, đặt trước 4 mực in hp chính hãng khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+523,Công ty CP Giải pháp Số Minh Phát,"sl 20 cai laptop Dell Inspiron 15, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+524,cty tnhh đại nam,đơn hỏa tốc 4 bút trình chiếu laser - sếp cần gấp trước 5h chiều nay!!!,Medium,Completed
+525,CTY TNHH SAO VIỆT,"mua dự trữ tháng sau 10 bàn phím cơ không dây, cứ gom đơn giao chậm cho rẻ",Low,Processing
+526,Nguyễn   Minh   Quân,"cần mua 1 màn hình 24 inch FullHD dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Pending
+527,Đoàn Thanh Tùng,"sl 8 cai laptop Dell Inspiron 15, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+528,Cửa hàng Tin học Bách Khoa,"gom chung đơn cũ giao sau 30 ổ cứng SSD 1TB NVMe, lúc nào rảnh ship cũng đc tks shop",Low,Cancelled
+529,khách lẻ 0908xxx,"cần mua 2 máy in laser trắng đen dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+530,Phòng khám Đa khoa An Khang,10 router wifi 6 - Đà Nẵng,Low,Pending
+531,Nguyễn Thị Mai,"Shop cho đặt 10 ổ cắm điện đa năng nhé, khi nào giao gọi trước 30p",Medium,Pending
+532,ngọc anh,đơn hỏa tốc 1 cáp HDMI 2m bọc dù - sếp cần gấp trước 5h chiều nay!!!, High ,Completed
+533,Công ty CP Giải pháp Số Minh Phát,"đặt 4 cáp hdmi 2m bọc dù giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+534,cty tnhh đại nam,4 cáp HDMI 2m bọc dù - TP.HCM,High,completed
+535,Cửa hàng Tin học Bách Khoa,"cần mua 1 máy in laser trắng đen dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+536,Cửa hàng Tin học Bách Khoa,"cần mua 1 máy in laser trắng đen dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+537,Công ty CP Giải pháp Số Minh Phát,"mua 2 màn hình 24 inch FullHD, check inbox zalo giúp mình",Medium,Completed
+538,Công ty CP Giải pháp Số Minh Phát,"   ko   gap   dau shop oi, đặt 30 bàn phím cơ không dây lúc nào tiện đường giao cũng đc   ",Low,Processing
+539,chị Linh - HN,"Shop cho đặt 15 loa hội nghị bluetooth nhé, khi nào giao gọi trước 30p",Medium,Processing
+540,Cửa hàng Tin học Bách Khoa,"khách vip đặt gấp 3 bút trình chiếu laser, gửi grab ship liền giúp shop ơi!!",High,Processing
+541,Ngô Gia Bảo,"mua dự trữ tháng sau 1 máy in laser trắng đen, cứ gom đơn giao chậm cho rẻ",low,Pending
+542,Nguyễn Thị Mai,"cần mua 30 ổ cứng SSD 1TB NVMe dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+543,  김민수 / Khách Hàn,gom đơn cuối tháng giao luôn 5 ổ cắm điện đa năng nhé shop...,Low,Cancelled
+544,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 5 switch cisco 24 port, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+545,khách lẻ 0908xxx,"dat 15 switch cisco 24 port giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e ...",Med,Completed
+546,Công ty CP Giải pháp Số Minh Phát,"k gap, đặt trước 2 máy in laser trắng đen khi nào có đợt hàng về thì ship chung luôn",,pending
+547,Dương Khánh Vy,"bổ sung kho tuần này 15 laptop Dell Inspiron 15, đóng gói kỹ giúp mình",Medium,Cancelled
+548,  cty tnhh đại nam  ,"đơn hàng công ty: 1 ổ cắm điện đa năng, kèm phiếu bảo hành đầy đủ.",Medium, Completed 
+549,KHÁCH VIP - ANH KHOA,cần 3 webcam FullHD họp online gấp hay chậm để mình báo lại sau nhé,Medium,Pending
+550,Công ty CP Giải pháp Số Minh Phát,"đặt 1 laptop Dell Inspiron 15 giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+551,   ,???,Medium,Processing
+552,cty tnhh đại nam,"   mình   lấy   20 loa hội nghị bluetooth, ship tiêu chuẩn 1-2 ngày tới là được nhé shop   ",Medium,Completed
+553,Cửa hàng Tin học Bách Khoa,"dat 20 loa hội nghị bluetooth giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",Medium, Processing 
+554,khách lẻ 0908xxx,"3 bộ lưu điện UPS 1000VA giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+555,Công ty CP Giải pháp Số Minh Phát,"giao gap giup e 2 webcam FullHD họp online nha shop, khách VIP đang đợi ở Hà Nội",High,Processing
+556,Vũ Đức Thắng,"lấy thêm 1 ổ cắm điện đa năng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+557,KHÁCH VIP - ANH KHOA,"ko gap dau shop oi, đặt 5 cáp HDMI 2m bọc dù lúc nào tiện đường giao cũng đc",Low,Processing
+558,Trần   Văn   Bình,"mình lấy 5 ổ cứng SSD 1TB NVMe, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",,Pending
+559,Cửa hàng Tin học Bách Khoa,đơn hỏa tốc 20 ổ cứng SSD 1TB NVMe - sếp cần gấp trước 5h chiều nay!!!,High,Cancelled
+560,   ,???,Medium,Processing
+561,Trịnh Công Sơn,"   ưu   tiên   xử lý gấp 1 màn hình 24 inch FullHD cho đối tác VIP, cần nhận sáng mai sớm   ",N/A,Pending
+562,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 20 máy in laser trắng đen nhé shop...,Low,COMPLETED
+563,cty tnhh đại nam,"ko gap dau shop oi, đặt 1 bàn phím cơ không dây lúc nào tiện đường giao cũng đc",Low,Pending
+564,cty tnhh đại nam,"đặt 15 bàn phím cơ không dây giao tiết kiệm nha shop, không vội đâu ạ",Low,Processing
+565,Dương Khánh Vy,"dat 10 router wifi 6 giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e", Medium ,Completed
+566,Shop Điện máy Thành Công,"giao gap giup e 5 hub chuyển đổi Type-C 7in1 nha shop, khách VIP đang đợi ở TP.HCM",High,Processing
+567,Cty TNHH Sao Việt,"mình lấy 1 ổ cứng SSD 1TB NVMe, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Pending
+568,Đặng Thu Hà,"mình lấy 15 tai nghe chống ồn, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+569,  cty tnhh đại nam  ,"mua dự trữ tháng sau 2 chuột logitech mx, cứ gom đơn giao chậm cho rẻ ...",Low,Cancelled
+570,Bùi Minh Tâm,gom đơn cuối tháng giao luôn 3 tai nghe chống ồn nhé shop...,Low,Completed
+571,Shop Điện máy Thành Công,"k gap, đặt trước 1 hub chuyển đổi Type-C 7in1 khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+572,Phan Nhật Minh,"ko gap dau shop oi, đặt 4 router wifi 6 lúc nào tiện đường giao cũng đc",Low,Processing
+573,Tô Minh Hiếu,"cần mua 15 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,PENDING
+574,cty tnhh đại nam,"   khẩn   cấp!!   hư thiết bị cần thay ngay 15 switch cisco 24 port ở TP.HCM, giao hỏa tốc giúp mình   ",High,Completed
+575,Công ty CP Giải pháp Số Minh Phát,   router wifi 6 sl 2   ,Medium,Completed
+576,Shop Điện máy Thành Công,   đơn   hỏa   tốc 1 chuột logitech mx - sếp cần gấp trước 5h chiều nay!!!   ,High,Completed
+577,CTY TNHH SAO VIỆT,"bổ sung kho tuần này 4 ổ cứng SSD 1TB NVMe, đóng gói kỹ giúp mình",Medium,Processing
+578,cty tnhh đại nam,"ưu tiên xử lý gấp 8 cáp HDMI 2m bọc dù cho đối tác VIP, cần nhận sáng mai sớm",High,PROCESSING
+579,Hồ Thị Hương,"mua dự trữ tháng sau 8 ổ cắm điện đa năng, cứ gom đơn giao chậm cho rẻ ...",Low,Pending
+580,  cty tnhh đại nam  ,đặt 10 bút trình chiếu laser nha shop...,Medium,Processing
+581,Công ty CP Giải pháp Số Minh Phát,"ko gap dau shop oi, đặt 15 ổ cứng SSD 1TB NVMe lúc nào tiện đường giao cũng đc", Low ,Processing
+582,Công ty CP Giải pháp Số Minh Phát,đơn hỏa tốc 20 hub chuyển đổi Type-C 7in1 - sếp cần gấp trước 5h chiều nay!!! ...,High,Pending
+583,Phòng khám Đa khoa An Khang,"ưu tiên xử lý gấp 1 bộ lưu điện UPS 1000VA cho đối tác VIP, cần nhận sáng mai sớm",High,Completed
+584,cty tnhh đại nam,"   dat   8   chuột logitech mx giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e   ",Medium, Processing 
+585,Trần   Văn   Bình,"gom chung đơn cũ giao sau 20 bút trình chiếu laser, lúc nào rảnh ship cũng đc tks shop ...",Low,Completed
+586,Lê Hoàng Phúc,gom đơn cuối tháng giao luôn 8 router wifi 6 nhé shop...,Low,Cancelled
+587,Cửa hàng Tin học Bách Khoa,"ko gap dau shop oi, đặt 3 bộ lưu điện UPS 1000VA lúc nào tiện đường giao cũng đc",Low,Completed
+588,Đoàn Thanh Tùng,"sl 2 cai bộ lưu điện UPS 1000VA, giao trong tuan nay, thanh toan tien mat khi nhan hang",High,Completed
+589,Lê Hoàng Phúc,"ưu tiên xử lý gấp 20 ổ cắm điện đa năng cho đối tác VIP, cần nhận sáng mai sớm",High,Completed
+590,cty tnhh đại nam,"giao gappp 1 chuột logitech mx nha shop oi, bao gia va ship trong ngay giup e tks",Medium,Cancelled
+591,Shop Điện máy Thành Công,"lấy thêm 8 hub chuyển đổi Type-C 7in1 để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Cancelled
+592,cty tnhh đại nam,"   5 chuột logitech mx - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,Cancelled
+593,KHÁCH VIP - ANH KHOA,"lấy thêm 5 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Medium,Completed
+594,cty tnhh đại nam,"đơn hàng công ty: 3 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ. ...",medium,Cancelled
+595,   ,"cần mua 8 switch cisco 24 port dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Cancelled
+596,CTY TNHH SAO VIỆT,GẤP!!! cần giao ngay 15 chuột logitech mx trong chiều nay cho kịp sự kiện công ty!,High,Completed
+597,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 4 ổ cắm điện đa năng nhé shop...,Low,Completed
+598,cty tnhh đại nam,"sl 10 cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang",medium,PENDING
+599,Shop Điện máy Thành Công,"đơn hàng công ty: 8 màn hình 24 inch FullHD, kèm phiếu bảo hành đầy đủ.",MEDIUM,Completed
+600,cty tnhh đại nam,"bổ sung kho tuần này 1 hub chuyển đổi Type-C 7in1, đóng gói kỹ giúp mình",Medium, Processing 
+601,Phòng khám Đa khoa An Khang,"20 ổ cắm điện đa năng giao sớm được thì tốt, không thì cuối tuần cũng đc",High,Completed
+602,Cửa hàng Tin học Bách Khoa,"Shop cho đặt 8 màn hình 24 inch FullHD nhé, khi nào giao gọi trước 30p",Medium,Completed
+603,cty tnhh đại nam,8 RAM DDR4 16GB - Đà Nẵng,Low,Completed
+604,cty tnhh đại nam,cần 3 bộ lưu điện UPS 1000VA gấp hay chậm để mình báo lại sau nhé,Low,Pending
+605,KHÁCH VIP - ANH KHOA,"cần mua 4 switch cisco 24 port dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+606,CTY TNHH SAO VIỆT,GẤP!!! cần giao ngay 15 chuột logitech mx trong chiều nay cho kịp sự kiện công ty!,High,Completed
+607,Công ty CP Giải pháp Số Minh Phát,   router wifi 6 sl 1   ,High,Completed
+608,khách lẻ 0908xxx,"dat 10 chuột logitech mx giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e",Medium,Processing
+609,Shop Điện máy Thành Công,"   cần   mua   5 tai nghe chống ồn dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Processing
+610,Phạm Quốc Dũng,"mình lấy 30 bút trình chiếu laser, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+611,Shop Điện máy Thành Công,GẤP!!! cần giao ngay 4 laptop Dell Inspiron 15 trong chiều nay cho kịp sự kiện công ty!,High,Completed
+612,ngọc anh,"k gap, đặt trước 10 loa hội nghị bluetooth khi nào có đợt hàng về thì ship chung luôn",Low,Pending
+613,cty tnhh đại nam,"sl 10 cai mực in hp chính hãng, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Processing
+614,Công ty CP Giải pháp Số Minh Phát,"   bổ   sung   kho tuần này 1 màn hình 24 inch FullHD, đóng gói kỹ giúp mình   ",Medium,Completed
+615,chị Linh - HN,"bổ sung kho tuần này 3 ổ cắm điện đa năng, đóng gói kỹ giúp mình",MEDIUM,Completed
+616,Hoàng Anh Tuấn,"dat 15 bộ lưu điện UPS 1000VA giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",Medium,Completed
+617,Shop Điện máy Thành Công,"   8 màn hình 24 inch FullHD - giao về chi nhánh Hải Phòng, thanh toán COD    ...",Medium,Cancelled
+618,Hoàng Anh Tuấn,"Shop cho đặt 2 ổ cứng SSD 1TB NVMe nhé, khi nào giao gọi trước 30p",Medium,Pending
+619,Cửa hàng Tin học Bách Khoa,"mua dự trữ tháng sau 2 switch cisco 24 port, cứ gom đơn giao chậm cho rẻ",Low,Pending
+620,Cửa hàng Tin học Bách Khoa,"khẩn cấp!! hư thiết bị cần thay ngay 2 ổ cứng SSD 1TB NVMe ở Hà Nội, giao hỏa tốc giúp mình",High,Processing
+621,Phòng khám Đa khoa An Khang,"Shop cho đặt 8 máy in laser trắng đen nhé, khi nào giao gọi trước 30p",Medium,Completed
+622,anh Hùng q7,4 RAM DDR4 16GB - Bắc Ninh,Low,
+623,Công ty CP Giải pháp Số Minh Phát,"dat 1 ổ cắm điện đa năng giao gio hanh chinh o Bắc Ninh, xuat hoa don VAT giup e",Medium,Completed
+624,CTY TNHH SAO VIỆT,   30x bộ lưu điện UPS 1000VA ???   ,Low,Cancelled
+625,Cửa hàng Tin học Bách Khoa,"ko gap dau shop oi, đặt 30 switch cisco 24 port lúc nào tiện đường giao cũng đc",Low,Processing
+626,Phòng khám Đa khoa An Khang,"mua dự trữ tháng sau 2 ổ cắm điện đa năng, cứ gom đơn giao chậm cho rẻ",low,Completed
+627,Đặng Thu Hà,"mình lấy 2 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Cancelled
+628,cty tnhh đại nam,"giao gap giup e 3 tai nghe chống ồn nha shop, khách VIP đang đợi ở Bắc Ninh",High,Completed
+629,C. Thảo (giao giờ HC),"mình lấy 1 tai nghe chống ồn, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+630,nguyen van nam,"đơn hàng công ty: 3 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+631,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 20 hub chuyển đổi Type-C 7in1, đóng gói kỹ giúp mình ...",Medium,Cancelled
+632,Cửa hàng Tin học Bách Khoa,"lấy thêm 5 tai nghe chống ồn để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được", Low ,Completed
+633,Công ty CP Giải pháp Số Minh Phát,"khẩn cấp!! hư thiết bị cần thay ngay 4 cáp HDMI 2m bọc dù ở Bình Dương, giao hỏa tốc giúp mình ...",High,Completed
+634,Hoàng Anh Tuấn,"dat 1 ổ cắm điện đa năng giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",High,Completed
+635,cty tnhh đại nam,"đơn hàng công ty: 30 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+636,  cty tnhh đại nam  ,"Shop cho đặt 5 laptop Dell Inspiron 15 nhé, khi nào giao gọi trước 30p",Medium,Completed
+637,Phan Nhật Minh,"          10 hub chuyển đổi Type-C 7in1 - giao về chi nhánh Hà Nội, thanh toán COD      ",Medium,Cancelled
+638,Cty TNHH Sao Việt,"đơn hàng công ty: 8 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+639,Trịnh Công Sơn,"đơn hàng công ty: 1 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+640,Lý Thành Đạt,"cần mua 1 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+641,Lê Hoàng Phúc,"mình lấy 5 chuột logitech mx, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Pending
+642,N/A,cần 1 máy in laser trắng đen gấp hay chậm để mình báo lại sau nhé,High, Processing 
+643,  cty tnhh đại nam  ,"sl 2 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Cancelled
+644,cty tnhh đại nam,"giao gappp 10 ổ cứng ssd 1tb nvme nha shop oi, bao gia va ship trong ngay giup e tks",High,Processing
+645,KHÁCH VIP - ANH KHOA,"sl 4 cai router wifi 6, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+646,Trịnh Công Sơn,"mua dự trữ tháng sau 5 RAM DDR4 16GB, cứ gom đơn giao chậm cho rẻ",Low,Completed
+647,cty tnhh đại nam,"k gap, đặt trước 2 chuột logitech mx khi nào có đợt hàng về thì ship chung luôn",LOW,Completed
+648,KHÁCH VIP - ANH KHOA,   GẤP!!!   cần   giao ngay 3 loa hội nghị bluetooth trong chiều nay cho kịp sự kiện công ty!   ,High,Pending
+649,Đặng Thu Hà,"dat 4 webcam FullHD họp online giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Pending
+650,anh Hùng q7,"ưu tiên xử lý gấp 8 loa hội nghị bluetooth cho đối tác vip, cần nhận sáng mai sớm",High,completed
+651,Võ Thị Lan,"giao gappp 2 ổ cứng SSD 1TB NVMe nha shop oi, bao gia va ship trong ngay giup e tks",High,Pending
+652,Lê Hoàng Phúc,"Shop cho đặt 20 mực in hp chính hãng nhé, khi nào giao gọi trước 30p",Medium,Completed
+653,Phòng khám Đa khoa An Khang,gom đơn cuối tháng giao luôn 8 bút trình chiếu laser nhé shop...,Low,Pending
+654,khách lẻ 0908xxx,"mình lấy 30 chuột logitech mx, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",medium,Processing
+655,Shop Điện máy Thành Công,"mua dự trữ tháng sau 1 chuột logitech mx, cứ gom đơn giao chậm cho rẻ",Low,Cancelled
+656,KHÁCH VIP - ANH KHOA,"bổ sung kho tuần này 15 màn hình 24 inch FullHD, đóng gói kỹ giúp mình",Medium,Completed
+657,Shop Điện máy Thành Công,"Shop cho đặt 2 bàn phím cơ không dây nhé, khi nào giao gọi trước 30p",Medium,Processing
+658,Trịnh Công Sơn,"cần mua 5 bàn phím cơ không dây dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+659,Võ Thị Lan,"k gap, đặt trước 1 loa hội nghị bluetooth khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+660,cty tnhh đại nam,"   15 laptop Dell Inspiron 15 - giao về chi nhánh Hà Nội, thanh toán COD   ",Low,Pending
+661,anh Hùng q7,gom đơn cuối tháng giao luôn 2 cáp HDMI 2m bọc dù nhé shop...,Low, Pending 
+662,Đỗ Hoàng Nam,gom đơn cuối tháng giao luôn 15 mực in hp chính hãng nhé shop... ...,Low,Completed
+663,Trần   Văn   Bình,"sl 3 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+664,anh Hùng q7,"sl 1 cai cáp HDMI 2m bọc dù, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+665,Tô Minh Hiếu,   webcam FullHD họp online sl 15   ,Medium,Completed
+666,Hồ Thị Hương,"mình lấy 20 ổ cắm điện đa năng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop ...",Medium,COMPLETED
+667,cty tnhh đại nam,"   cần   mua   30 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Cancelled
+668,Công ty CP Giải pháp Số Minh Phát,"mua dự trữ tháng sau 2 ổ cứng SSD 1TB NVMe, cứ gom đơn giao chậm cho rẻ",Low,Completed
+669,KHÁCH VIP - ANH KHOA,"mình lấy 30 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",MEDIUM,PENDING
+670,Shop Điện máy Thành Công,"bổ sung kho tuần này 5 loa hội nghị bluetooth, đóng gói kỹ giúp mình",Medium,Completed
+671,Phạm Quốc Dũng,"sl 3 cai cáp HDMI 2m bọc dù, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Processing
+672,N/A,"   giao   gap   giup e 3 switch cisco 24 port nha shop, khách VIP đang đợi ở Bình Dương   ",High,pending
+673,Công ty CP Giải pháp Số Minh Phát,đặt 1 mực in hp chính hãng nha shop...,Medium,pending
+674,Vũ Đức Thắng,"bổ sung kho tuần này 30 chuột logitech mx, đóng gói kỹ giúp mình",medium,Completed
+675,Trần   Văn   Bình,gom đơn cuối tháng giao luôn 8 ổ cắm điện đa năng nhé shop..., Low ,Cancelled
+676,Cty TNHH Sao Việt,"đặt 2 chuột logitech mx giao tiết kiệm nha shop, không vội đâu ạ",Low,PROCESSING
+677,Vũ Đức Thắng,đặt 8 màn hình 24 inch FullHD nha shop...,Low,Processing
+678,nguyen van nam,"   sl   1   cai cáp HDMI 2m bọc dù, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Cancelled
+679,cty tnhh đại nam,"cần mua 10 switch cisco 24 port dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Pending
+680,Cửa hàng Tin học Bách Khoa,"sl 1 cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,CANCELLED
+681,Shop Điện máy Thành Công,"sl 15 cai switch cisco 24 port, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Processing
+682,KHÁCH VIP - ANH KHOA,"sl 1 cai bàn phím cơ không dây, giao trong tuan nay, thanh toan tien mat khi nhan hang ...",Medium,Completed
+683,cty tnhh đại nam,"   Shop   cho   đặt 8 ổ cắm điện đa năng nhé, khi nào giao gọi trước 30p   ",Medium,Processing
+684,Tô Minh Hiếu,"Shop cho đặt 15 RAM DDR4 16GB nhé, khi nào giao gọi trước 30p",Medium, Completed 
+685,Cty TNHH Sao Việt,"mình lấy 1 bàn phím cơ không dây, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Pending
+686,Công ty CP Giải pháp Số Minh Phát,"k gap, đặt trước 5 bàn phím cơ không dây khi nào có đợt hàng về thì ship chung luôn",Low,Pending
+687,C. Thảo (giao giờ HC),10 bút trình chiếu laser - Đà Nẵng,Medium,Completed
+688,Phòng khám Đa khoa An Khang,"   30 chuột logitech mx - giao về chi nhánh TP.HCM, thanh toán COD   ",Medium,Processing
+689,cty tnhh đại nam,"ko gap dau shop oi, đặt 1 ổ cắm điện đa năng lúc nào tiện đường giao cũng đc",Low,Pending
+690,Ngô Gia Bảo,"khẩn cấp!! hư thiết bị cần thay ngay 8 laptop Dell Inspiron 15 ở Đà Nẵng, giao hỏa tốc giúp mình",High,Processing
+691,Cửa hàng Tin học Bách Khoa,"   Shop   cho   đặt 1 laptop Dell Inspiron 15 nhé, khi nào giao gọi trước 30p   ",Medium,
+692,Đỗ Hoàng Nam,"sl 1 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Processing
+693,Lê Hoàng Phúc,"mình lấy 10 hub chuyển đổi Type-C 7in1, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium, Pending 
+694,Bùi Minh Tâm,"sl 8 cai chuột logitech mx, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+695,Công ty CP Giải pháp Số Minh Phát,"bổ sung kho tuần này 8 loa hội nghị bluetooth, đóng gói kỹ giúp mình",Medium,Processing
+696,khách lẻ 0908xxx,8 mực in hp chính hãng - Bắc Ninh,medium,Completed
+697,Hoàng Anh Tuấn,"   cần   mua   2 màn hình 24 inch FullHD dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Completed
+698,anh Hùng q7,cần 3 tai nghe chống ồn gấp hay chậm để mình báo lại sau nhé,Medium,Completed
+699,Cửa hàng Tin học Bách Khoa,"dat 15 tai nghe chống ồn giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",MEDIUM,Pending
+700,Phòng khám Đa khoa An Khang,"gom chung đơn cũ giao sau 10 hub chuyển đổi Type-C 7in1, lúc nào rảnh ship cũng đc tks shop",Low,Processing
+701,Phòng khám Đa khoa An Khang,"lấy thêm 10 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",LOW,cancelled
+702,C. Thảo (giao giờ HC),"đặt 1 bút trình chiếu laser giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+703,Đỗ Hoàng Nam,"KHÁCH VIP đặt gấp 4 ổ cắm điện đa năng, gửi grab ship liền giúp shop ơi!!",High,Completed
+704,C. Thảo (giao giờ HC),"KHÁCH VIP đặt gấp 4 cáp HDMI 2m bọc dù, gửi grab ship liền giúp shop ơi!!",High,Processing
+705,Hồ Thị Hương,"mình lấy 2 mực in hp chính hãng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+706,Ngô Gia Bảo,"mình lấy 2 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Pending
+707,KHÁCH VIP - ANH KHOA,"đơn hàng công ty: 2 tai nghe chống ồn, kèm phiếu bảo hành đầy đủ.",medium,Completed
+708,ngọc anh,"   Shop   cho   đặt 3 cáp HDMI 2m bọc dù nhé, khi nào giao gọi trước 30p   ",Medium,Processing
+709,N/A,"sl 5 cai ổ cứng SSD 1TB NVMe, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium, Processing 
+710,cty tnhh đại nam,"   dat   4   cáp HDMI 2m bọc dù giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e   ",Medium,Completed
+711,  cty tnhh đại nam  ,"dat 3 switch cisco 24 port giao gio hanh chinh o TP.HCM, xuat hoa don VAT giup e",Medium,processing
+712,Cty TNHH Sao Việt,gom đơn cuối tháng giao luôn 10 tai nghe chống ồn nhé shop...,Low,Completed
+713,Cửa hàng Tin học Bách Khoa,đơn hỏa tốc 30 mực in hp chính hãng - sếp cần gấp trước 5h chiều nay!!!,High, Completed 
+714,nguyen van nam,gom đơn cuối tháng giao luôn 5 ổ cắm điện đa năng nhé shop...,Medium,Processing
+715,Công ty CP Giải pháp Số Minh Phát,"   mình   lấy   30 loa hội nghị bluetooth, ship tiêu chuẩn 1-2 ngày tới là được nhé shop   ",Medium,Completed
+716,C. Thảo (giao giờ HC),đặt 30 ổ cắm điện đa năng nha shop...,Low,Processing
+717,CTY TNHH SAO VIỆT,"giao gap giup e 1 loa hội nghị bluetooth nha shop, khách VIP đang đợi ở Hà Nội",HIGH,completed
+718,khách lẻ 0908xxx,"ưu tiên xử lý gấp 15 webcam fullhd họp online cho đối tác vip, cần nhận sáng mai sớm",High,Completed
+719,Bùi Minh Tâm,"dat 4 cáp HDMI 2m bọc dù giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e",Medium, Completed 
+720,cty tnhh đại nam,đặt 20 laptop Dell Inspiron 15 nha shop...,Low,Processing
+721,ngọc anh,"mua 30 màn hình 24 inch FullHD, check inbox zalo giúp mình",Medium,Cancelled
+722,Shop Điện máy Thành Công,"k gap, đặt trước 15 bàn phím cơ không dây khi nào có đợt hàng về thì ship chung luôn",Medium,Pending
+723,Shop Điện máy Thành Công,"đơn hàng công ty: 15 hub chuyển đổi Type-C 7in1, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+724,Nguyễn Thị Mai,"mình lấy 15 mực in hp chính hãng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Pending
+725,Shop Điện máy Thành Công,"   dat   20   router wifi 6 giao gio hanh chinh o Bắc Ninh, xuat hoa don VAT giup e   ",Medium, Completed 
+726,Cửa hàng Tin học Bách Khoa,"Shop cho đặt 8 loa hội nghị bluetooth nhé, khi nào giao gọi trước 30p",Low,Pending
+727,Lê Hoàng Phúc,"mình lấy 30 ổ cắm điện đa năng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+728,Ngô Gia Bảo,đặt 3 router wifi 6 nha shop...,Medium,Pending
+729,KHÁCH VIP - ANH KHOA,"   3 ổ cứng SSD 1TB NVMe - giao về chi nhánh Bình Dương, thanh toán COD   ",Medium,CANCELLED
+730,Cửa hàng Tin học Bách Khoa,đơn hỏa tốc 5 máy in laser trắng đen - sếp cần gấp trước 5h chiều nay!!!,High,Processing
+731,cty tnhh đại nam,"15 máy in laser trắng đen giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Processing
+732,cty tnhh đại nam,"cần mua 15 cáp HDMI 2m bọc dù dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+733,Đoàn Thanh Tùng,"k gap, đặt trước 5 hub chuyển đổi Type-C 7in1 khi nào có đợt hàng về thì ship chung luôn",Low,completed
+734,Cty TNHH Sao Việt,"cần mua 2 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+735,Shop Điện máy Thành Công,"   ko   gap   dau shop oi, đặt 1 webcam FullHD họp online lúc nào tiện đường giao cũng đc   ",Low,Pending
+736,Cửa hàng Tin học Bách Khoa,cần 10 webcam FullHD họp online gấp hay chậm để mình báo lại sau nhé,High,Completed
+737,Đỗ Hoàng Nam,"   ko   gap   dau shop oi, đặt 30 router wifi 6 lúc nào tiện đường giao cũng đc   ",Low,Processing
+738,cty tnhh đại nam,đặt 20 laptop Dell Inspiron 15 nha shop...,Low,Processing
+739,Phạm Quốc Dũng,cần 2 bàn phím cơ không dây gấp hay chậm để mình báo lại sau nhé,Low,Completed
+740,Công ty CP Giải pháp Số Minh Phát,"ko gap dau shop oi, đặt 15 ổ cứng SSD 1TB NVMe lúc nào tiện đường giao cũng đc", Low ,Pending
+741,Trịnh Công Sơn,"ưu tiên xử lý gấp 1 hub chuyển đổi Type-C 7in1 cho đối tác VIP, cần nhận sáng mai sớm",High,Processing
+742,Cty TNHH Sao Việt,   ,High,Pending
+743,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 1 webcam FullHD họp online, kèm phiếu bảo hành đầy đủ.", Medium ,Completed
+744,anh Hùng q7,"   sl   4   cai bộ lưu điện UPS 1000VA, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+745,Lý Thành Đạt,   ,Low,Cancelled
+746,Nguyễn Thị Mai,GẤP!!! cần giao ngay 1 laptop Dell Inspiron 15 trong chiều nay cho kịp sự kiện công ty!,High,Completed
+747,nguyen van nam,"mình lấy 30 laptop Dell Inspiron 15, ship tiêu chuẩn 1-2 ngày tới là được nhé shop", Medium ,Processing
+748,cty tnhh đại nam,"mình lấy 2 tai nghe chống ồn, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium, Completed 
+749,Phòng khám Đa khoa An Khang,"mình lấy 3 RAM DDR4 16GB, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+750,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 4 webcam FullHD họp online, kèm phiếu bảo hành đầy đủ.",Medium, Processing 
+751,Shop Điện máy Thành Công,"cần mua 15 mực in hp chính hãng dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+752,anh Hùng q7,"   cần   mua   10 chuột logitech mx dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,completed
+753,Trịnh Công Sơn,"   cần   mua   1 chuột logitech mx dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Processing
+754,KHÁCH VIP - ANH KHOA,"Shop cho đặt 15 bàn phím cơ không dây nhé, khi nào giao gọi trước 30p",MEDIUM,Pending
+755,Cty TNHH Sao Việt,"giao gap giup e 2 ổ cứng SSD 1TB NVMe nha shop, khách VIP đang đợi ở Hải Phòng",High,Pending
+756,KHÁCH VIP - ANH KHOA,"đơn hàng công ty: 5 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+757,Công ty CP Giải pháp Số Minh Phát,"dat 2 hub chuyển đổi Type-C 7in1 giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Processing
+758,cty tnhh đại nam,"2 ổ cắm điện đa năng giao sớm được thì tốt, không thì cuối tuần cũng đc",Low,processing
+759,Trần   Văn   Bình,"   1 ổ cắm điện đa năng - giao về chi nhánh TP.HCM, thanh toán COD   ",Medium,Processing
+760,Đoàn Thanh Tùng,"mình lấy 20 máy in laser trắng đen, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium, Completed 
+761,cty tnhh đại nam,"CAN GAP trong 2h nua: 3 máy in laser trắng đen, thanh toan CK ngay, goi dt truoc khi qua",High,Completed
+762,Vũ Đức Thắng,"mua 2 router wifi 6, check inbox zalo giúp mình",Medium,Processing
+763,Cửa hàng Tin học Bách Khoa,"   15 máy in laser trắng đen - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,Completed
+764,Shop Điện máy Thành Công,"cần mua 2 mực in hp chính hãng dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+765,Võ Thị Lan,gom đơn cuối tháng giao luôn 20 tai nghe chống ồn nhé shop...,Medium,Processing
+766,CTY TNHH SAO VIỆT,"mua 1 hub chuyển đổi Type-C 7in1, check inbox zalo giúp mình",Medium,Completed
+767,cty tnhh đại nam,"k gap, đặt trước 3 mực in hp chính hãng khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+768,KHÁCH VIP - ANH KHOA,"Shop cho đặt 1 loa hội nghị bluetooth nhé, khi nào giao gọi trước 30p",Medium,Completed
+769,Đỗ Hoàng Nam,"mua dự trữ tháng sau 30 mực in hp chính hãng, cứ gom đơn giao chậm cho rẻ",Low,Processing
+770,KHÁCH VIP - ANH KHOA,"cần mua 5 webcam FullHD họp online dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+771,Ngô Gia Bảo,"đơn hàng công ty: 30 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ. ...",Medium,Completed
+772,KHÁCH VIP - ANH KHOA,GẤP!!! cần giao ngay 2 máy in laser trắng đen trong chiều nay cho kịp sự kiện công ty!,HIGH,Completed
+773,Cửa hàng Tin học Bách Khoa,"cần mua 1 màn hình 24 inch FullHD dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Cancelled
+774,  cty tnhh đại nam  ,"   2 ổ cứng SSD 1TB NVMe - giao về chi nhánh Hà Nội, thanh toán COD   ", Medium ,Pending
+775,KHÁCH VIP - ANH KHOA,"k gap, đặt trước 1 hub chuyển đổi Type-C 7in1 khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+776,Phan Nhật Minh,"ko gap dau shop oi, đặt 1 mực in hp chính hãng lúc nào tiện đường giao cũng đc",Low,Cancelled
+777,  김민수 / Khách Hàn,đặt 8 ổ cắm điện đa năng nha shop...,Medium,Completed
+778,Phòng khám Đa khoa An Khang,"KHÁCH VIP đặt gấp 4 cáp HDMI 2m bọc dù, gửi grab ship liền giúp shop ơi!!", High ,Completed
+779,Hoàng Anh Tuấn,"mình lấy 3 laptop Dell Inspiron 15, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Med,Pending
+780,Đặng Thu Hà,"ưu tiên xử lý gấp 3 router wifi 6 cho đối tác VIP, cần nhận sáng mai sớm",High,Pending
+781,Công ty CP Giải pháp Số Minh Phát,"đặt 15 cáp HDMI 2m bọc dù giao tiết kiệm nha shop, không vội đâu ạ",Low,Processing
+782,Shop Điện máy Thành Công,"sl 1 cai màn hình 24 inch FullHD, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+783,KHÁCH VIP - ANH KHOA,"dat 1 máy in laser trắng đen giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e",Medium,Cancelled
+784,,"sl 1 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,completed
+785,KHÁCH VIP - ANH KHOA,"dat 2 webcam fullhd họp online giao gio hanh chinh o đà nẵng, xuat hoa don vat giup e",Medium,Completed
+786,Đoàn Thanh Tùng,"bổ sung kho tuần này 4 RAM DDR4 16GB, đóng gói kỹ giúp mình",MEDIUM,Pending
+787,Công ty CP Giải pháp Số Minh Phát,"sl 4 cai tai nghe chống ồn, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+788,cty tnhh đại nam,   ,Medium,Processing
+789,KHÁCH VIP - ANH KHOA,"k gap, đặt trước 30 router wifi 6 khi nào có đợt hàng về thì ship chung luôn",Low,Pending
+790,KHÁCH VIP - ANH KHOA,"đặt 10 máy in laser trắng đen giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+791,Shop Điện máy Thành Công,gom đơn cuối tháng giao luôn 1 bút trình chiếu laser nhé shop...,Low,Pending
+792,Phan Nhật Minh,"mình lấy 4 cáp HDMI 2m bọc dù, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+793,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 5 bàn phím cơ không dây, đóng gói kỹ giúp mình",medium,Completed
+794,cty tnhh đại nam,"   giao   gappp   30 router wifi 6 nha shop oi, bao gia va ship trong ngay giup e tks   ",High,Completed
+795,chị Linh - HN,"   bổ   sung   kho tuần này 2 mực in hp chính hãng, đóng gói kỹ giúp mình   ",medium,Processing
+796,C. Thảo (giao giờ HC),"bổ sung kho tuần này 4 switch cisco 24 port, đóng gói kỹ giúp mình",Medium,completed
+797,Tô Minh Hiếu,"   ưu   tiên   xử lý gấp 2 bộ lưu điện UPS 1000VA cho đối tác VIP, cần nhận sáng mai sớm   ",High,Processing
+798,Trần   Văn   Bình,"mình lấy 10 ram ddr4 16gb, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+799,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 5 bàn phím cơ không dây, đóng gói kỹ giúp mình",medium,Completed
+800,khách lẻ 0908xxx,"khẩn cấp!! hư thiết bị cần thay ngay 2 máy in laser trắng đen ở Bình Dương, giao hỏa tốc giúp mình",High,Completed
+801,Shop Điện máy Thành Công,"sl 1 cai switch cisco 24 port, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+802,anh Hùng q7,"khẩn cấp!! hư thiết bị cần thay ngay 30 router wifi 6 ở Bắc Ninh, giao hỏa tốc giúp mình",low,Completed
+803,Nguyễn Thị Mai,"k gap, đặt trước 1 cáp HDMI 2m bọc dù khi nào có đợt hàng về thì ship chung luôn",Low,Processing
+804,Bùi Minh Tâm,"ko gap dau shop oi, đặt 1 máy in laser trắng đen lúc nào tiện đường giao cũng đc",Low,Processing
+805,Phòng khám Đa khoa An Khang,"đặt 1 chuột logitech mx giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+806,Lê Hoàng Phúc,3 bàn phím cơ không dây - TP.HCM,High, Completed 
+807,Shop Điện máy Thành Công,"k gap, đặt trước 20 laptop Dell Inspiron 15 khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+808,Công ty CP Giải pháp Số Minh Phát,"ko gap dau shop oi, đặt 15 router wifi 6 lúc nào tiện đường giao cũng đc",Low,completed
+809,Công ty CP Giải pháp Số Minh Phát,gom đơn cuối tháng giao luôn 2 switch cisco 24 port nhé shop...,Low,Completed
+810,anh Hùng q7,"   sl   20   cai bút trình chiếu laser, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+811,  김민수 / Khách Hàn,"đơn hàng công ty: 5 webcam fullhd họp online, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+812,  cty tnhh đại nam  ,"   2 bộ lưu điện UPS 1000VA - giao về chi nhánh Bắc Ninh, thanh toán COD   ",Medium,Completed
+813,,"mua dự trữ tháng sau 10 tai nghe chống ồn, cứ gom đơn giao chậm cho rẻ",Low,Completed
+814,Nguyễn   Minh   Quân,"ko gap dau shop oi, đặt 10 loa hội nghị bluetooth lúc nào tiện đường giao cũng đc",Low,Completed
+815,Cty TNHH Sao Việt,"sl 2 cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+816,Ngô Gia Bảo,"   đơn   hàng   công ty: 1 bút trình chiếu laser, kèm phiếu bảo hành đầy đủ.   ",Medium,Completed
+817,Phòng khám Đa khoa An Khang,"đặt 1 switch cisco 24 port giao tiết kiệm nha shop, không vội đâu ạ",low,Completed
+818,Cửa hàng Tin học Bách Khoa,"đơn hàng công ty: 5 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ.",MEDIUM,Processing
+819,Dương Khánh Vy,"đặt 30 laptop Dell Inspiron 15 giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+820,Cửa hàng Tin học Bách Khoa,"1 máy in laser trắng đen giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+821,Công ty CP Giải pháp Số Minh Phát,"Shop cho đặt 5 ổ cứng SSD 1TB NVMe nhé, khi nào giao gọi trước 30p",Medium,Pending
+822,KHÁCH VIP - ANH KHOA,"đặt 20 ổ cứng SSD 1TB NVMe giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+823,Phòng khám Đa khoa An Khang,"mình lấy 2 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Cancelled
+824,Shop Điện máy Thành Công,"đặt 5 hub chuyển đổi Type-C 7in1 giao tiết kiệm nha shop, không vội đâu ạ ...",Low,Pending
+825,Cty TNHH Sao Việt,"bổ sung kho tuần này 2 ổ cắm điện đa năng, đóng gói kỹ giúp mình",Medium,Processing
+826,Cty TNHH Sao Việt,"sl 2 cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+827,Tô Minh Hiếu,"bổ sung kho tuần này 8 bút trình chiếu laser, đóng gói kỹ giúp mình",Medium,Cancelled
+828,Công ty CP Giải pháp Số Minh Phát,đặt 1 chuột logitech mx nha shop...,LOW,Completed
+829,KHÁCH VIP - ANH KHOA,"cần mua 10 bộ lưu điện UPS 1000VA dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+830,Phan Nhật Minh,"KHÁCH VIP đặt gấp 3 chuột logitech mx, gửi grab ship liền giúp shop ơi!!",High,Cancelled
+831,Bùi Minh Tâm,"ko gap dau shop oi, đặt 3 ổ cứng SSD 1TB NVMe lúc nào tiện đường giao cũng đc",LOW,Completed
+832,cty tnhh đại nam,2 ổ cắm điện đa năng - Hải Phòng,Medium,Completed
+833,Đặng Thu Hà,cần 8 cáp HDMI 2m bọc dù gấp hay chậm để mình báo lại sau nhé,Medium,Completed
+834,Tô Minh Hiếu,...,High,Pending
+835,Phòng khám Đa khoa An Khang,"   sl   2   cai bàn phím cơ không dây, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+836,Cửa hàng Tin học Bách Khoa,"k gap, đặt trước 20 máy in laser trắng đen khi nào có đợt hàng về thì ship chung luôn",Low, Pending 
+837,Phòng khám Đa khoa An Khang,"ko gap dau shop oi, đặt 10 bàn phím cơ không dây lúc nào tiện đường giao cũng đc",Low, Completed 
+838,Shop Điện máy Thành Công,"đặt 20 màn hình 24 inch FullHD giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+839,ngọc anh,"   15 mực in hp chính hãng - giao về chi nhánh Bình Dương, thanh toán COD   ",Medium,Completed
+840,KHÁCH VIP - ANH KHOA,   4x RAM DDR4 16GB ???   ,Medium, Completed 
+841,N/A,   ,Low,completed
+842,Shop Điện máy Thành Công,"          8 webcam FullHD họp online - giao về chi nhánh Hà Nội, thanh toán COD      ", Medium ,Completed
+843,Đoàn Thanh Tùng,"gom chung đơn cũ giao sau 1 màn hình 24 inch FullHD, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+844,Trịnh Công Sơn,"dat 15 tai nghe chống ồn giao gio hanh chinh o Đà Nẵng, xuat hoa don VAT giup e",Medium,Completed
+845,  cty tnhh đại nam  ,"mua 8 bút trình chiếu laser, check inbox zalo giúp mình",Medium,Completed
+846,Công ty CP Giải pháp Số Minh Phát,"   5 tai nghe chống ồn - giao về chi nhánh Bắc Ninh, thanh toán COD   ",Medium,PENDING
+847,  cty tnhh đại nam  ,"mua dự trữ tháng sau 4 router wifi 6, cứ gom đơn giao chậm cho rẻ",Low,cancelled
+848,KHÁCH VIP - ANH KHOA,"k gap, đặt trước 4 ram ddr4 16gb khi nào có đợt hàng về thì ship chung luôn",Low,Pending
+849,Ngô Gia Bảo,cần 8 RAM DDR4 16GB gấp hay chậm để mình báo lại sau nhé,Medium,Pending
+850,Dương Khánh Vy,"   8 bút trình chiếu laser - giao về chi nhánh Bình Dương, thanh toán COD   ",Medium,COMPLETED
+851,C. Thảo (giao giờ HC),"cần mua 8 cáp HDMI 2m bọc dù dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha ...",Medium,Completed
+852,Công ty CP Giải pháp Số Minh Phát,"giao gappp 15 bút trình chiếu laser nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+853,Nguyễn   Minh   Quân,GẤP!!! cần giao ngay 2 chuột logitech mx trong chiều nay cho kịp sự kiện công ty!,,Processing
+854,Ngô Gia Bảo,gom đơn cuối tháng giao luôn 30 bút trình chiếu laser nhé shop...,Low,Pending
+855,CTY TNHH SAO VIỆT,"Shop cho đặt 30 màn hình 24 inch FullHD nhé, khi nào giao gọi trước 30p",Medium,Pending
+856,Shop Điện máy Thành Công,"10 chuột logitech mx giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+857,Công ty CP Giải pháp Số Minh Phát,"giao gappp 15 bút trình chiếu laser nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+858,anh Hùng q7,"Shop cho đặt 20 tai nghe chống ồn nhé, khi nào giao gọi trước 30p",Medium,Processing
+859,Tô Minh Hiếu,GẤP!!! cần giao ngay 8 máy in laser trắng đen trong chiều nay cho kịp sự kiện công ty!,HIGH, Completed 
+860,cty tnhh đại nam,"sl 2 cai ổ cứng SSD 1TB NVMe, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+861,Nguyễn   Minh   Quân,"cần mua 3 RAM DDR4 16GB dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+862,Nguyễn Thị Mai,"khẩn cấp!! hư thiết bị cần thay ngay 1 máy in laser trắng đen ở Bắc Ninh, giao hỏa tốc giúp mình",HIGH,Completed
+863,,"ko gap dau shop oi, đặt 4 laptop Dell Inspiron 15 lúc nào tiện đường giao cũng đc",Low,Pending
+864,Ngô Gia Bảo,5 cáp HDMI 2m bọc dù - Hà Nội,Medium,Completed
+865,Dương Khánh Vy,"bổ sung kho tuần này 20 bàn phím cơ không dây, đóng gói kỹ giúp mình",Medium,Pending
+866,Cửa hàng Tin học Bách Khoa,"   cần   mua   2 tai nghe chống ồn dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha   ",Medium,Cancelled
+867,cty tnhh đại nam,"bổ sung kho tuần này 2 máy in laser trắng đen, đóng gói kỹ giúp mình",Medium,Processing
+868,Đặng Thu Hà,"dat 2 màn hình 24 inch FullHD giao gio hanh chinh o Bình Dương, xuat hoa don VAT giup e",Medium,Cancelled
+869,Cửa hàng Tin học Bách Khoa,"đơn hàng công ty: 1 laptop Dell Inspiron 15, kèm phiếu bảo hành đầy đủ.",Medium,completed
+870,Cửa hàng Tin học Bách Khoa,"sl 3 cai máy in laser trắng đen, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Pending
+871,Phạm Quốc Dũng,"Shop cho đặt 20 cáp HDMI 2m bọc dù nhé, khi nào giao gọi trước 30p",Medium,Pending
+872,Phạm Quốc Dũng,"sl 5 cai webcam FullHD họp online, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Cancelled
+873,Công ty CP Giải pháp Số Minh Phát,"khẩn cấp!! hư thiết bị cần thay ngay 3 laptop Dell Inspiron 15 ở Bắc Ninh, giao hỏa tốc giúp mình ...",High,Processing
+874,  김민수 / Khách Hàn,"bổ sung kho tuần này 5 ổ cứng SSD 1TB NVMe, đóng gói kỹ giúp mình",medium,Completed
+875,Shop Điện máy Thành Công,"cần mua 3 laptop Dell Inspiron 15 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Med,Processing
+876,Lê Hoàng Phúc,"giao gap giup e 3 màn hình 24 inch FullHD nha shop, khách VIP đang đợi ở Hải Phòng",High,Processing
+877,cty tnhh đại nam,"lấy thêm 2 router wifi 6 để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Completed
+878,cty tnhh đại nam,"mua 10 bàn phím cơ không dây, check inbox zalo giúp mình",High,Pending
+879,Trần   Văn   Bình,"sl 4 cai mực in hp chính hãng, giao trong tuan nay, thanh toan tien mat khi nhan hang ...",Medium,Completed
+880,Hoàng Anh Tuấn,"k gap, đặt trước 2 switch cisco 24 port khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+881,Vũ Đức Thắng,   ổ cắm điện đa năng sl 5   ,Low,Completed
+882,Cty TNHH Sao Việt,đặt 5 bộ lưu điện UPS 1000VA nha shop...,Medium,Completed
+883,Công ty CP Giải pháp Số Minh Phát,GẤP!!! cần giao ngay 30 ổ cứng SSD 1TB NVMe trong chiều nay cho kịp sự kiện công ty!,High,Completed
+884,   ,"   1 chuột logitech mx - giao về chi nhánh Cần Thơ, thanh toán COD   ",Medium,Pending
+885,Phạm Quốc Dũng,"Shop cho đặt 20 cáp HDMI 2m bọc dù nhé, khi nào giao gọi trước 30p",Medium,Pending
+886,C. Thảo (giao giờ HC),"lấy thêm 5 router wifi 6 để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Completed
+887,C. Thảo (giao giờ HC),"CAN GAP trong 2h nua: 5 switch cisco 24 port, thanh toan CK ngay, goi dt truoc khi qua",High,Processing
+888,Trịnh Công Sơn,"KHÁCH VIP đặt gấp 4 laptop Dell Inspiron 15, gửi grab ship liền giúp shop ơi!! ...",High,Completed
+889,Hồ Thị Hương,"dat 8 bộ lưu điện UPS 1000VA giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",Medium,Completed
+890,Bùi Minh Tâm,"giao gap giup e 4 ổ cứng SSD 1TB NVMe nha shop, khách VIP đang đợi ở TP.HCM",High,Completed
+891,Dương Khánh Vy,"   1 cáp HDMI 2m bọc dù - giao về chi nhánh Bình Dương, thanh toán COD   ",Medium,Completed
+892,Đoàn Thanh Tùng,   ,Low,Pending
+893,cty tnhh đại nam,"mình lấy 20 màn hình 24 inch fullhd, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+894,Phạm Quốc Dũng,"gom chung đơn cũ giao sau 15 bàn phím cơ không dây, lúc nào rảnh ship cũng đc tks shop",Low,COMPLETED
+895,  김민수 / Khách Hàn,"bổ sung kho tuần này 2 màn hình 24 inch FullHD, đóng gói kỹ giúp mình",Medium,Completed
+896,Phòng khám Đa khoa An Khang,cần 30 bộ lưu điện UPS 1000VA gấp hay chậm để mình báo lại sau nhé,High,COMPLETED
+897,Hoàng Anh Tuấn,"bổ sung kho tuần này 3 mực in hp chính hãng, đóng gói kỹ giúp mình ...",Medium,Completed
+898,cty tnhh đại nam,   4x cáp HDMI 2m bọc dù ???   ,Medium,Completed
+899,KHÁCH VIP - ANH KHOA,"Shop cho đặt 30 màn hình 24 inch FullHD nhé, khi nào giao gọi trước 30p",Medium,Completed
+900,KHÁCH VIP - ANH KHOA,"Shop cho đặt 8 switch cisco 24 port nhé, khi nào giao gọi trước 30p",Medium,Processing
+901,Shop Điện máy Thành Công,"lấy thêm 4 ổ cắm điện đa năng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được ...",Low,Pending
+902,Lý Thành Đạt,"dat 30 router wifi 6 giao gio hanh chinh o Bình Dương, xuat hoa don VAT giup e",Medium,Processing
+903,Lê Hoàng Phúc,   máy in laser trắng đen sl 5   ,High,Completed
+904,Phan Nhật Minh,GẤP!!! cần giao ngay 30 cáp HDMI 2m bọc dù trong chiều nay cho kịp sự kiện công ty!,Medium,Processing
+905,KHÁCH VIP - ANH KHOA,"   đặt   1   bàn phím cơ không dây giao tiết kiệm nha shop, không vội đâu ạ   ",Low,completed
+906,ngọc anh,"Shop cho đặt 5 switch cisco 24 port nhé, khi nào giao gọi trước 30p",Medium,Pending
+907,Cty TNHH Sao Việt,"gom chung đơn cũ giao sau 30 bàn phím cơ không dây, lúc nào rảnh ship cũng đc tks shop",Low,Pending
+908,Bùi Minh Tâm,"lấy thêm 1 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",LOW,Cancelled
+909,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 5 tai nghe chống ồn, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+910,Đoàn Thanh Tùng,"k gap, đặt trước 5 hub chuyển đổi Type-C 7in1 khi nào có đợt hàng về thì ship chung luôn",High,Completed
+911,Shop Điện máy Thành Công,gom đơn cuối tháng giao luôn 3 cáp HDMI 2m bọc dù nhé shop...,Low,Processing
+912,KHÁCH VIP - ANH KHOA,"sl 1 cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang",Low,Cancelled
+913,Shop Điện máy Thành Công,"gom chung đơn cũ giao sau 1 bút trình chiếu laser, lúc nào rảnh ship cũng đc tks shop",Low,Pending
+914,Phòng khám Đa khoa An Khang,   20x webcam FullHD họp online ???   ,Low,Pending
+915,Hoàng Anh Tuấn,"mua dự trữ tháng sau 20 mực in hp chính hãng, cứ gom đơn giao chậm cho rẻ ...",Low,Cancelled
+916,Nguyễn   Minh   Quân,   4x ổ cắm điện đa năng ???   ,Medium,COMPLETED
+917,Công ty CP Giải pháp Số Minh Phát,"mua dự trữ tháng sau 20 loa hội nghị bluetooth, cứ gom đơn giao chậm cho rẻ",Low,Completed
+918,Đỗ Hoàng Nam,"ưu tiên xử lý gấp 20 router wifi 6 cho đối tác VIP, cần nhận sáng mai sớm",High,COMPLETED
+919,chị Linh - HN,"KHÁCH VIP đặt gấp 2 mực in hp chính hãng, gửi grab ship liền giúp shop ơi!!",High,Completed
+920,KHÁCH VIP - ANH KHOA,"   lấy   thêm   3 ổ cắm điện đa năng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được   ",Low,Processing
+921,Công ty CP Giải pháp Số Minh Phát,"Shop cho đặt 4 cáp HDMI 2m bọc dù nhé, khi nào giao gọi trước 30p ...",Medium,Cancelled
+922,Phòng khám Đa khoa An Khang,"cần mua 30 bộ lưu điện UPS 1000VA dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Cancelled
+923,ngọc anh,"mình lấy 1 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",medium,Pending
+924,Bùi Minh Tâm,"dat 2 bộ lưu điện UPS 1000VA giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e", Medium ,Processing
+925,Shop Điện máy Thành Công,"đơn hàng công ty: 1 chuột logitech mx, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+926,Vũ Đức Thắng,"mua dự trữ tháng sau 8 hub chuyển đổi Type-C 7in1, cứ gom đơn giao chậm cho rẻ",Low,Completed
+927,Cửa hàng Tin học Bách Khoa,"cần mua 30 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha ...",medium,Processing
+928,cty tnhh đại nam,"lấy thêm 2 loa hội nghị bluetooth để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Completed
+929,Đặng Thu Hà,"mua dự trữ tháng sau 20 màn hình 24 inch FullHD, cứ gom đơn giao chậm cho rẻ",LOW,Processing
+930,Hoàng Anh Tuấn,"bổ sung kho tuần này 30 chuột logitech mx, đóng gói kỹ giúp mình",Medium,Cancelled
+931,Hoàng Anh Tuấn,"giao gap giup e 8 bút trình chiếu laser nha shop, khách VIP đang đợi ở Cần Thơ",High,Processing
+932,Phòng khám Đa khoa An Khang,"   sl   4   cai ổ cứng SSD 1TB NVMe, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+933,Đỗ Hoàng Nam,"k gap, đặt trước 4 ổ cứng SSD 1TB NVMe khi nào có đợt hàng về thì ship chung luôn",Low,COMPLETED
+934,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 3 loa hội nghị bluetooth, đóng gói kỹ giúp mình",Medium,
+935,Trần   Văn   Bình,"   20 cáp HDMI 2m bọc dù - giao về chi nhánh Hải Phòng, thanh toán COD   ",Medium,Cancelled
+936,cty tnhh đại nam,đơn hỏa tốc 2 cáp HDMI 2m bọc dù - sếp cần gấp trước 5h chiều nay!!!,High,Completed
+937,cty tnhh đại nam,"mua dự trữ tháng sau 10 bàn phím cơ không dây, cứ gom đơn giao chậm cho rẻ",Low,Completed
+938,Công ty CP Giải pháp Số Minh Phát,"   gom   chung   đơn cũ giao sau 10 ổ cứng SSD 1TB NVMe, lúc nào rảnh ship cũng đc tks shop   ",Low,
+939,Cửa hàng Tin học Bách Khoa,"   ko   gap   dau shop oi, đặt 8 máy in laser trắng đen lúc nào tiện đường giao cũng đc   ",Low,Processing
+940,ngọc anh,"sl 2 cai máy in laser trắng đen, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+941,nguyen van nam,"đặt 30 switch cisco 24 port giao tiết kiệm nha shop, không vội đâu ạ",low,Completed
+942,anh Hùng q7,"đơn hàng công ty: 20 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ.",medium,Completed
+943,KHÁCH VIP - ANH KHOA,   ,Medium,PROCESSING
+944,,"   gom   chung   đơn cũ giao sau 20 máy in laser trắng đen, lúc nào rảnh ship cũng đc tks shop   ",Low,Completed
+945,Lê Hoàng Phúc,"sl 1 cai switch cisco 24 port, giao trong tuan nay, thanh toan tien mat khi nhan hang",   , Processing 
+946,Trịnh Công Sơn,đơn hỏa tốc 20 chuột logitech mx - sếp cần gấp trước 5h chiều nay!!! ...,HIGH, Cancelled 
+947,KHÁCH VIP - ANH KHOA,"khẩn cấp!! hư thiết bị cần thay ngay 3 loa hội nghị bluetooth ở đà nẵng, giao hỏa tốc giúp mình",High,Cancelled
+948,Phạm Quốc Dũng,"dat 4 ổ cứng SSD 1TB NVMe giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e",Medium,Pending
+949,Công ty CP Giải pháp Số Minh Phát,"KHÁCH VIP đặt gấp 15 màn hình 24 inch FullHD, gửi grab ship liền giúp shop ơi!!",HIGH,COMPLETED
+950,Ngô Gia Bảo,"   mua   dự   trữ tháng sau 2 cáp HDMI 2m bọc dù, cứ gom đơn giao chậm cho rẻ   ",Low,Completed
+951,KHÁCH VIP - ANH KHOA,"lấy thêm 20 chuột logitech mx để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Completed
+952,KHÁCH VIP - ANH KHOA,cần 8 bàn phím cơ không dây gấp hay chậm để mình báo lại sau nhé,Medium,Completed
+953,Cửa hàng Tin học Bách Khoa,"mua dự trữ tháng sau 1 tai nghe chống ồn, cứ gom đơn giao chậm cho rẻ",Low,
+954,Công ty CP Giải pháp Số Minh Phát,"giao gappp 20 máy in laser trắng đen nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+955,Cửa hàng Tin học Bách Khoa,"mình lấy 1 ổ cắm điện đa năng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",medium,Completed
+956,cty tnhh đại nam,"mua dự trữ tháng sau 1 bút trình chiếu laser, cứ gom đơn giao chậm cho rẻ ...",Low,Completed
+957,  김민수 / Khách Hàn,"gom chung đơn cũ giao sau 30 router wifi 6, lúc nào rảnh ship cũng đc tks shop",Low,Processing
+958,Bùi Minh Tâm,"mua dự trữ tháng sau 4 switch cisco 24 port, cứ gom đơn giao chậm cho rẻ",LOW,Cancelled
+959,CTY TNHH SAO VIỆT,"đơn hàng công ty: 10 cáp HDMI 2m bọc dù, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+960,Trần   Văn   Bình,"đặt 4 router wifi 6 giao tiết kiệm nha shop, không vội đâu ạ",Low,Cancelled
+961,Cửa hàng Tin học Bách Khoa,"Shop cho đặt 4 bàn phím cơ không dây nhé, khi nào giao gọi trước 30p",medium,Processing
+962,Phòng khám Đa khoa An Khang,"dat 1 mực in hp chính hãng giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Completed
+963,Cửa hàng Tin học Bách Khoa,"mua dự trữ tháng sau 1 tai nghe chống ồn, cứ gom đơn giao chậm cho rẻ",Low,
+964,Công ty CP Giải pháp Số Minh Phát,"dat 15 máy in laser trắng đen giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e",Medium,Pending
+965,Cửa hàng Tin học Bách Khoa,"đơn hàng công ty: 15 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ.",Medium, Processing 
+966,Phạm Quốc Dũng,"gom chung đơn cũ giao sau 2 máy in laser trắng đen, lúc nào rảnh ship cũng đc tks shop",Low,Cancelled
+967,N/A,"mua 15 webcam FullHD họp online, check inbox zalo giúp mình",medium,Pending
+968,Phạm Quốc Dũng,GẤP!!! cần giao ngay 5 bộ lưu điện UPS 1000VA trong chiều nay cho kịp sự kiện công ty!,High,Completed
+969,Hồ Thị Hương,"bổ sung kho tuần này 2 máy in laser trắng đen, đóng gói kỹ giúp mình",Medium,Completed
+970,  김민수 / Khách Hàn,...,Medium,Completed
+971,KHÁCH VIP - ANH KHOA,"Shop cho đặt 8 hub chuyển đổi Type-C 7in1 nhé, khi nào giao gọi trước 30p", Medium , Completed 
+972,  김민수 / Khách Hàn,"gom chung đơn cũ giao sau 30 router wifi 6, lúc nào rảnh ship cũng đc tks shop",Low,Processing
+973,  김민수 / Khách Hàn,"k gap, đặt trước 1 bàn phím cơ không dây khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+974,Shop Điện máy Thành Công,"mua dự trữ tháng sau 1 máy in laser trắng đen, cứ gom đơn giao chậm cho rẻ",Medium,Processing
+975,Trịnh Công Sơn,"dat 8 webcam FullHD họp online giao gio hanh chinh o Đà Nẵng, xuat hoa don VAT giup e",Medium,Pending
+976,Bùi Minh Tâm,"mình lấy 2 bút trình chiếu laser, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+977,Nguyễn Thị Mai,gom đơn cuối tháng giao luôn 15 ổ cắm điện đa năng nhé shop...,Low,Completed
+978,nguyen van nam,"giao gappp 5 màn hình 24 inch FullHD nha shop oi, bao gia va ship trong ngay giup e tks",High,Processing
+979,Tô Minh Hiếu,4 cáp HDMI 2m bọc dù - TP.HCM,Medium,Pending
+980,chị Linh - HN,"ko gap dau shop oi, đặt 10 cáp HDMI 2m bọc dù lúc nào tiện đường giao cũng đc",Low,Completed
+981,Shop Điện máy Thành Công,"k gap, đặt trước 30 cáp HDMI 2m bọc dù khi nào có đợt hàng về thì ship chung luôn",LOW,Processing
+982,  cty tnhh đại nam  ,"dat 4 bút trình chiếu laser giao gio hanh chinh o bình dương, xuat hoa don vat giup e",Medium,Processing
+983,Lý Thành Đạt,"lấy thêm 4 ổ cắm điện đa năng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được", Low ,Processing
+984,Nguyễn Thị Mai,đơn hỏa tốc 1 ổ cắm điện đa năng - sếp cần gấp trước 5h chiều nay!!!,High,Pending
+985,Bùi Minh Tâm,đặt 15 cáp HDMI 2m bọc dù nha shop...,High,Pending
+986,C. Thảo (giao giờ HC),đặt 30 bút trình chiếu laser nha shop...,Low,Pending
+987,   ,"đơn hàng công ty: 10 ổ cắm điện đa năng, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+988,Shop Điện máy Thành Công,"CAN GAP trong 2h nua: 2 webcam FullHD họp online, thanh toan CK ngay, goi dt truoc khi qua", High ,Pending
+989,Nguyễn   Minh   Quân,"1 laptop Dell Inspiron 15 giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Processing
+990,cty tnhh đại nam,"đơn hàng công ty: 1 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.",N/A,Completed
+991,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 2 RAM DDR4 16GB, đóng gói kỹ giúp mình",Medium,Processing
+992,Vũ Đức Thắng,đơn hỏa tốc 4 ổ cứng SSD 1TB NVMe - sếp cần gấp trước 5h chiều nay!!!,High,Pending
+993,Công ty CP Giải pháp Số Minh Phát,"   2 switch cisco 24 port - giao về chi nhánh Bình Dương, thanh toán COD   ",Medium,Processing
+994,cty tnhh đại nam,"   20 bàn phím cơ không dây - giao về chi nhánh TP.HCM, thanh toán COD    ...",Medium,Processing
+995,Dương Khánh Vy,"ko gap dau shop oi, đặt 1 mực in hp chính hãng lúc nào tiện đường giao cũng đc",Low,Pending
+996,Lê Hoàng Phúc,"dat 8 hub chuyển đổi Type-C 7in1 giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium, Completed 
+997,Cty TNHH Sao Việt,"          2 bàn phím cơ không dây - giao về chi nhánh Bình Dương, thanh toán COD      ",   ,Processing
+998,Cửa hàng Tin học Bách Khoa,cần 4 bộ lưu điện UPS 1000VA gấp hay chậm để mình báo lại sau nhé,High,Pending
+999,Phạm Quốc Dũng,"ko gap dau shop oi, đặt 10 switch cisco 24 port lúc nào tiện đường giao cũng đc ...",Low,Completed
+1000,Lê Hoàng Phúc,"   dat   5   ổ cắm điện đa năng giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e   ",Medium,Completed
+1001,khách lẻ 0908xxx,"ưu tiên xử lý gấp 2 router wifi 6 cho đối tác VIP, cần nhận sáng mai sớm",Medium,Cancelled
+1002,KHÁCH VIP - ANH KHOA,"gom chung đơn cũ giao sau 2 router wifi 6, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+1003,khách lẻ 0908xxx,"mình lấy 3 bộ lưu điện UPS 1000VA, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Cancelled
+1004,Phòng khám Đa khoa An Khang,"mua dự trữ tháng sau 4 hub chuyển đổi Type-C 7in1, cứ gom đơn giao chậm cho rẻ",Low,Processing
+1005,Ngô Gia Bảo,"khẩn cấp!! hư thiết bị cần thay ngay 10 màn hình 24 inch FullHD ở Bắc Ninh, giao hỏa tốc giúp mình",High,PROCESSING
+1006,Công ty CP Giải pháp Số Minh Phát,"đặt 1 RAM DDR4 16GB giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+1007,cty tnhh đại nam,"   giao   gappp   3 tai nghe chống ồn nha shop oi, bao gia va ship trong ngay giup e tks   ",High,
+1008,Lý Thành Đạt,"dat 4 máy in laser trắng đen giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",medium,Processing
+1009,Hồ Thị Hương,"lấy thêm 1 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+1010,Đặng Thu Hà,"bổ sung kho tuần này 1 cáp HDMI 2m bọc dù, đóng gói kỹ giúp mình",medium,Processing
+1011,Cửa hàng Tin học Bách Khoa,   gom   đơn   cuối tháng giao luôn 2 bàn phím cơ không dây nhé shop...   ,Low, Pending 
+1012,Shop Điện máy Thành Công,"KHÁCH VIP đặt gấp 20 chuột logitech mx, gửi grab ship liền giúp shop ơi!!",High,Completed
+1013,Nguyễn Thị Mai,"giao gappp 2 mực in hp chính hãng nha shop oi, bao gia va ship trong ngay giup e tks",high,Completed
+1014,cty tnhh đại nam,"đơn hàng công ty: 5 màn hình 24 inch FullHD, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1015,Nguyễn   Minh   Quân,"Shop cho đặt 15 webcam FullHD họp online nhé, khi nào giao gọi trước 30p",Medium,Completed
+1016,  김민수 / Khách Hàn,"đặt 15 laptop dell inspiron 15 giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+1017,Phan Nhật Minh,"   gom   chung   đơn cũ giao sau 30 cáp HDMI 2m bọc dù, lúc nào rảnh ship cũng đc tks shop   ",Low,Completed
+1018,Cty TNHH Sao Việt,"giao gappp 3 ổ cứng SSD 1TB NVMe nha shop oi, bao gia va ship trong ngay giup e tks",High,Pending
+1019,chị Linh - HN,"mình lấy 3 cáp hdmi 2m bọc dù, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+1020,ngọc anh,"bổ sung kho tuần này 4 máy in laser trắng đen, đóng gói kỹ giúp mình",Medium,Completed
+1021,Nguyễn   Minh   Quân,"   20 switch cisco 24 port - giao về chi nhánh TP.HCM, thanh toán COD   ",Medium, Completed 
+1022,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 2 ổ cứng SSD 1TB NVMe, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1023,Đỗ Hoàng Nam,"giao gap giup e 1 ram ddr4 16gb nha shop, khách vip đang đợi ở bình dương",High,Completed
+1024,N/A,"đơn hàng công ty: 15 laptop Dell Inspiron 15, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1025,chị Linh - HN,"cần mua 20 hub chuyển đổi Type-C 7in1 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Med,processing
+1026,Cửa hàng Tin học Bách Khoa,"cần mua 4 chuột logitech mx dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",MEDIUM,Completed
+1027,   ,"lấy thêm 4 mực in hp chính hãng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Processing
+1028,Hồ Thị Hương,"lấy thêm 1 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+1029,N/A,"   CAN   GAP   trong 2h nua: 1 màn hình 24 inch FullHD, thanh toan CK ngay, goi dt truoc khi qua   ",High,Completed
+1030,ngọc anh,"   ko   gap   dau shop oi, đặt 8 màn hình 24 inch FullHD lúc nào tiện đường giao cũng đc   ",Low,Processing
+1031,Shop Điện máy Thành Công,"30 bộ lưu điện UPS 1000VA giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+1032,Lý Thành Đạt,"đơn hàng công ty: 2 bàn phím cơ không dây, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1033,C. Thảo (giao giờ HC),"15 mực in hp chính hãng giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+1034,C. Thảo (giao giờ HC),"đơn hàng công ty: 20 switch cisco 24 port, kèm phiếu bảo hành đầy đủ.",Medium,Processing
+1035,Phòng khám Đa khoa An Khang,"đặt 15 hub chuyển đổi Type-C 7in1 giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+1036,Hoàng Anh Tuấn,"giao gap giup e 30 máy in laser trắng đen nha shop, khách VIP đang đợi ở Hải Phòng",Medium,Processing
+1037,nguyen van nam,"khẩn cấp!! hư thiết bị cần thay ngay 4 webcam FullHD họp online ở Đà Nẵng, giao hỏa tốc giúp mình",High,Processing
+1038,Trịnh Công Sơn,"   15 loa hội nghị bluetooth - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,PROCESSING
+1039,Phòng khám Đa khoa An Khang,"   mình   lấy   5 bàn phím cơ không dây, ship tiêu chuẩn 1-2 ngày tới là được nhé shop   ",Medium,Completed
+1040,cty tnhh đại nam,"bổ sung kho tuần này 5 webcam FullHD họp online, đóng gói kỹ giúp mình",Medium,Completed
+1041,cty tnhh đại nam,"CAN GAP trong 2h nua: 3 cáp HDMI 2m bọc dù, thanh toan CK ngay, goi dt truoc khi qua", High ,Processing
+1042,N/A,"   CAN   GAP   trong 2h nua: 1 màn hình 24 inch FullHD, thanh toan CK ngay, goi dt truoc khi qua   ",High,Completed
+1043,Phòng khám Đa khoa An Khang,"ko gap dau shop oi, đặt 8 máy in laser trắng đen lúc nào tiện đường giao cũng đc",Low,Completed
+1044,Phòng khám Đa khoa An Khang,gom đơn cuối tháng giao luôn 1 bộ lưu điện UPS 1000VA nhé shop...,Low,Completed
+1045,Công ty CP Giải pháp Số Minh Phát,1 bàn phím cơ không dây - Bắc Ninh,Medium,Completed
+1046,cty tnhh đại nam,"lấy thêm 5 mực in hp chính hãng để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Processing
+1047,Dương Khánh Vy,đơn hỏa tốc 30 bút trình chiếu laser - sếp cần gấp trước 5h chiều nay!!!,MEDIUM,Completed
+1048,anh Hùng q7,GẤP!!! cần giao ngay 2 tai nghe chống ồn trong chiều nay cho kịp sự kiện công ty!,High,Processing
+1049,Phòng khám Đa khoa An Khang,"   đặt   3   bàn phím cơ không dây giao tiết kiệm nha shop, không vội đâu ạ   ",Low,Completed
+1050,Phan Nhật Minh,"đơn hàng công ty: 1 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.",Medium,Pending
+1051,cty tnhh đại nam,"k gap, đặt trước 1 bộ lưu điện UPS 1000VA khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+1052,Đặng Thu Hà,"bổ sung kho tuần này 2 laptop Dell Inspiron 15, đóng gói kỹ giúp mình",Medium,Processing
+1053,Hồ Thị Hương,"mua dự trữ tháng sau 3 ổ cắm điện đa năng, cứ gom đơn giao chậm cho rẻ",Low,Pending
+1054,khách lẻ 0908xxx,"   30 ổ cắm điện đa năng - giao về chi nhánh Hải Phòng, thanh toán COD   ", Medium ,Completed
+1055,Công ty CP Giải pháp Số Minh Phát,"ưu tiên xử lý gấp 4 switch cisco 24 port cho đối tác VIP, cần nhận sáng mai sớm",High,Pending
+1056,   ,"dat 10 máy in laser trắng đen giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e", High ,Processing
+1057,Lê Hoàng Phúc,"ko gap dau shop oi, đặt 15 màn hình 24 inch FullHD lúc nào tiện đường giao cũng đc",Low,Cancelled
+1058,Cty TNHH Sao Việt,"bổ sung kho tuần này 1 chuột logitech mx, đóng gói kỹ giúp mình",Medium,Processing
+1059,Công ty CP Giải pháp Số Minh Phát,"Shop cho đặt 2 bộ lưu điện UPS 1000VA nhé, khi nào giao gọi trước 30p",Medium,Processing
+1060,Công ty CP Giải pháp Số Minh Phát,"k gap, đặt trước 2 cáp HDMI 2m bọc dù khi nào có đợt hàng về thì ship chung luôn",Low,Processing
+1061,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 10 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,Cancelled
+1062,Công ty CP Giải pháp Số Minh Phát,"đơn hàng công ty: 2 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,PENDING
+1063,Trịnh Công Sơn,gom đơn cuối tháng giao luôn 8 màn hình 24 inch FullHD nhé shop...,Low,  
+1064,anh Hùng q7,"dat 10 bàn phím cơ không dây giao gio hanh chinh o Cần Thơ, xuat hoa don VAT giup e",medium,Pending
+1065,Trần   Văn   Bình,"giao gappp 3 bộ lưu điện UPS 1000VA nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+1066,khách lẻ 0908xxx,"mua dự trữ tháng sau 2 hub chuyển đổi Type-C 7in1, cứ gom đơn giao chậm cho rẻ",Low,Completed
+1067,Bùi Minh Tâm,"Shop cho đặt 30 chuột logitech mx nhé, khi nào giao gọi trước 30p",Medium,Completed
+1068,Vũ Đức Thắng,"mua 1 mực in hp chính hãng, check inbox zalo giúp mình",Medium,Processing
+1069,Cửa hàng Tin học Bách Khoa,"   30 bút trình chiếu laser - giao về chi nhánh Hà Nội, thanh toán COD   ",Medium,Completed
+1070,Tô Minh Hiếu,"CAN GAP trong 2h nua: 30 mực in hp chính hãng, thanh toan CK ngay, goi dt truoc khi qua",High,Completed
+1071,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 5 tai nghe chống ồn nhé shop...,Medium,Completed
+1072,Dương Khánh Vy,"đơn hàng công ty: 1 bộ lưu điện UPS 1000VA, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1073,Bùi Minh Tâm,"mình lấy 2 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop ...",Medium,Processing
+1074,  cty tnhh đại nam  ,"bổ sung kho tuần này 5 bút trình chiếu laser, đóng gói kỹ giúp mình ...",Medium,Pending
+1075,cty tnhh đại nam,cần 8 RAM DDR4 16GB gấp hay chậm để mình báo lại sau nhé,Medium,Pending
+1076,Shop Điện máy Thành Công,"ko gap dau shop oi, đặt 30 hub chuyển đổi Type-C 7in1 lúc nào tiện đường giao cũng đc",Low,Processing
+1077,Phạm Quốc Dũng,???,High,Processing
+1078,Công ty CP Giải pháp Số Minh Phát,"gom chung đơn cũ giao sau 1 laptop dell inspiron 15, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+1079,Cửa hàng Tin học Bách Khoa,"ko gap dau shop oi, đặt 5 màn hình 24 inch FullHD lúc nào tiện đường giao cũng đc",low,Pending
+1080,ngọc anh,"   10 webcam FullHD họp online - giao về chi nhánh TP.HCM, thanh toán COD   ",Medium,Completed
+1081,Công ty CP Giải pháp Số Minh Phát,"   Shop   cho   đặt 30 tai nghe chống ồn nhé, khi nào giao gọi trước 30p   ",Medium,PROCESSING
+1082,Công ty CP Giải pháp Số Minh Phát,"lấy thêm 10 RAM DDR4 16GB để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được ...",Low,Completed
+1083,Trần   Văn   Bình,"gom chung đơn cũ giao sau 10 RAM DDR4 16GB, lúc nào rảnh ship cũng đc tks shop",low,Processing
+1084,   ,"ưu tiên xử lý gấp 4 chuột logitech mx cho đối tác VIP, cần nhận sáng mai sớm",,Processing
+1085,   ,gom đơn cuối tháng giao luôn 2 switch cisco 24 port nhé shop...,Low,Completed
+1086,ngọc anh,"ko gap dau shop oi, đặt 10 chuột logitech mx lúc nào tiện đường giao cũng đc",Low,Processing
+1087,chị Linh - HN,   hub chuyển đổi Type-C 7in1 sl 1   ,High,COMPLETED
+1088,cty tnhh đại nam,"   15 chuột logitech mx - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,Processing
+1089,KHÁCH VIP - ANH KHOA,"dat 5 hub chuyển đổi Type-C 7in1 giao gio hanh chinh o Đà Nẵng, xuat hoa don VAT giup e",Medium,cancelled
+1090,Cty TNHH Sao Việt,"   Shop   cho   đặt 20 hub chuyển đổi Type-C 7in1 nhé, khi nào giao gọi trước 30p   ",Medium,Pending
+1091,khách lẻ 0908xxx,"   sl   5   cai switch cisco 24 port, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",MEDIUM,Completed
+1092,Bùi Minh Tâm,"cần mua 30 cáp HDMI 2m bọc dù dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha ...",Medium, Processing 
+1093,KHÁCH VIP - ANH KHOA,"gom chung đơn cũ giao sau 10 bộ lưu điện UPS 1000VA, lúc nào rảnh ship cũng đc tks shop",Low,Cancelled
+1094,nguyen van nam,"   k   gap,   đặt trước 5 ổ cắm điện đa năng khi nào có đợt hàng về thì ship chung luôn   ",Low,Completed
+1095,Phòng khám Đa khoa An Khang,"   đặt   5   loa hội nghị bluetooth giao tiết kiệm nha shop, không vội đâu ạ   ",Low, Completed 
+1096,   ,"bổ sung kho tuần này 2 chuột logitech mx, đóng gói kỹ giúp mình", Medium ,Completed
+1097,Công ty CP Giải pháp Số Minh Phát,   switch cisco 24 port sl 10   , High ,Pending
+1098,Shop Điện máy Thành Công,"   dat   15   hub chuyển đổi Type-C 7in1 giao gio hanh chinh o Đà Nẵng, xuat hoa don VAT giup e   ",Medium,Pending
+1099,Cửa hàng Tin học Bách Khoa,"khẩn cấp!! hư thiết bị cần thay ngay 1 switch cisco 24 port ở Hà Nội, giao hỏa tốc giúp mình", High ,Completed
+1100,Cửa hàng Tin học Bách Khoa,"sl 5 cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Cancelled
+1101,chị Linh - HN,"k gap, đặt trước 5 laptop Dell Inspiron 15 khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+1102,Cty TNHH Sao Việt,"ko gap dau shop oi, đặt 3 màn hình 24 inch FullHD lúc nào tiện đường giao cũng đc",Low, Processing 
+1103,   ,"sl 10 cai màn hình 24 inch FullHD, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+1104,KHÁCH VIP - ANH KHOA,   30x loa hội nghị bluetooth ???   ,Medium,Completed
+1105,  김민수 / Khách Hàn,"   ko   gap   dau shop oi, đặt 5 switch cisco 24 port lúc nào tiện đường giao cũng đc   ",Low,Cancelled
+1106,Nguyễn Thị Mai,"ưu tiên xử lý gấp 10 bút trình chiếu laser cho đối tác vip, cần nhận sáng mai sớm",High,COMPLETED
+1107,Shop Điện máy Thành Công,   bút trình chiếu laser sl 10   ,Medium, Completed 
+1108,Công ty CP Giải pháp Số Minh Phát,"   Shop   cho   đặt 5 loa hội nghị bluetooth nhé, khi nào giao gọi trước 30p   ",Medium,Completed
+1109,Đoàn Thanh Tùng,"dat 30 chuột logitech mx giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Completed
+1110,Tô Minh Hiếu,gom đơn cuối tháng giao luôn 30 chuột logitech mx nhé shop...,Low,Completed
+1111,C. Thảo (giao giờ HC),"mua dự trữ tháng sau 2 ổ cắm điện đa năng, cứ gom đơn giao chậm cho rẻ",Low,Completed
+1112,Phòng khám Đa khoa An Khang,"5 cáp HDMI 2m bọc dù giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+1113,Shop Điện máy Thành Công,"   20 cáp HDMI 2m bọc dù - giao về chi nhánh Hải Phòng, thanh toán COD   ",Medium,Cancelled
+1114,Phạm Quốc Dũng,"giao gap giup e 1 bút trình chiếu laser nha shop, khách vip đang đợi ở hà nội",high,Completed
+1115,Cửa hàng Tin học Bách Khoa,"cần mua 5 webcam FullHD họp online dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha ...",Medium,Processing
+1116,Dương Khánh Vy,"cần mua 3 bộ lưu điện UPS 1000VA dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,completed
+1117,cty tnhh đại nam,"k gap, đặt trước 2 switch cisco 24 port khi nào có đợt hàng về thì ship chung luôn",Low,Completed
+1118,chị Linh - HN,"   sl   2   cai ổ cắm điện đa năng, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+1119,Shop Điện máy Thành Công,"CAN GAP trong 2h nua: 2 ổ cắm điện đa năng, thanh toan CK ngay, goi dt truoc khi qua",Medium,Processing
+1120,cty tnhh đại nam,"giao gappp 10 hub chuyển đổi Type-C 7in1 nha shop oi, bao gia va ship trong ngay giup e tks",Low,Processing
+1121,Shop Điện máy Thành Công,cần 30 bộ lưu điện UPS 1000VA gấp hay chậm để mình báo lại sau nhé,Medium,Completed
+1122,Phòng khám Đa khoa An Khang,"   sl   20   cai bút trình chiếu laser, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Completed
+1123,Cửa hàng Tin học Bách Khoa,cần 5 laptop Dell Inspiron 15 gấp hay chậm để mình báo lại sau nhé,Medium,Pending
+1124,Vũ Đức Thắng,"Shop cho đặt 1 màn hình 24 inch FullHD nhé, khi nào giao gọi trước 30p",Medium,Cancelled
+1125,N/A,"đặt 1 hub chuyển đổi Type-C 7in1 giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+1126,Công ty CP Giải pháp Số Minh Phát,"cần mua 10 router wifi 6 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+1127,Công ty CP Giải pháp Số Minh Phát,"gom chung đơn cũ giao sau 4 switch cisco 24 port, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+1128,Hoàng Anh Tuấn,"mình lấy 1 switch cisco 24 port, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+1129,Shop Điện máy Thành Công,"khẩn cấp!! hư thiết bị cần thay ngay 5 cáp HDMI 2m bọc dù ở Hải Phòng, giao hỏa tốc giúp mình",High,Completed
+1130,cty tnhh đại nam,"k gap, đặt trước 20 bút trình chiếu laser khi nào có đợt hàng về thì ship chung luôn",Low,Cancelled
+1131,  김민수 / Khách Hàn,"cần mua 30 switch cisco 24 port dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+1132,Cửa hàng Tin học Bách Khoa,"khẩn cấp!! hư thiết bị cần thay ngay 8 RAM DDR4 16GB ở Hải Phòng, giao hỏa tốc giúp mình",High,Processing
+1133,Lê Hoàng Phúc,"mua dự trữ tháng sau 20 bút trình chiếu laser, cứ gom đơn giao chậm cho rẻ",Low,Processing
+1134,khách lẻ 0908xxx,"bổ sung kho tuần này 10 bút trình chiếu laser, đóng gói kỹ giúp mình",medium,Completed
+1135,Cửa hàng Tin học Bách Khoa,"Shop cho đặt 20 ổ cứng SSD 1TB NVMe nhé, khi nào giao gọi trước 30p",High,Completed
+1136,Shop Điện máy Thành Công,"   dat   3   bàn phím cơ không dây giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e   ",Medium,Cancelled
+1137,,gom đơn cuối tháng giao luôn 3 laptop Dell Inspiron 15 nhé shop...,Low,Processing
+1138,Cửa hàng Tin học Bách Khoa,"bổ sung kho tuần này 4 cáp HDMI 2m bọc dù, đóng gói kỹ giúp mình",medium,Completed
+1139,Shop Điện máy Thành Công,"cần mua 1 bàn phím cơ không dây dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,COMPLETED
+1140,Cửa hàng Tin học Bách Khoa,"khẩn cấp!! hư thiết bị cần thay ngay 1 router wifi 6 ở Bình Dương, giao hỏa tốc giúp mình",High,Completed
+1141,cty tnhh đại nam,"giao gappp 20 switch cisco 24 port nha shop oi, bao gia va ship trong ngay giup e tks",High,Processing
+1142,Hồ Thị Hương,"sl 30 cai loa hội nghị bluetooth, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,PROCESSING
+1143,Phòng khám Đa khoa An Khang,"mình lấy 2 laptop Dell Inspiron 15, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+1144,cty tnhh đại nam,"mua dự trữ tháng sau 4 laptop Dell Inspiron 15, cứ gom đơn giao chậm cho rẻ",Low,Pending
+1145,Tô Minh Hiếu,"mình lấy 2 màn hình 24 inch FullHD, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+1146,Dương Khánh Vy,"giao gappp 4 mực in hp chính hãng nha shop oi, bao gia va ship trong ngay giup e tks",high,Processing
+1147,Hoàng Anh Tuấn,"sl 3 cai chuột logitech mx, giao trong tuan nay, thanh toan tien mat khi nhan hang ...",medium,Completed
+1148,Đoàn Thanh Tùng,gom đơn cuối tháng giao luôn 5 router wifi 6 nhé shop...,Low,Completed
+1149,chị Linh - HN,"   đơn   hàng   công ty: 2 mực in hp chính hãng, kèm phiếu bảo hành đầy đủ.   ",Medium,Pending
+1150,Dương Khánh Vy,"lấy thêm 10 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,Pending
+1151,Ngô Gia Bảo,"bổ sung kho tuần này 1 ổ cứng SSD 1TB NVMe, đóng gói kỹ giúp mình",Medium,Completed
+1152,Đặng Thu Hà,gom đơn cuối tháng giao luôn 20 chuột logitech mx nhé shop..., Low ,Cancelled
+1153,ngọc anh,"đặt 20 mực in hp chính hãng giao tiết kiệm nha shop, không vội đâu ạ",Medium,Completed
+1154,khách lẻ 0908xxx,GẤP!!! cần giao ngay 2 tai nghe chống ồn trong chiều nay cho kịp sự kiện công ty!,High,Completed
+1155,Công ty CP Giải pháp Số Minh Phát,"mình lấy 1 cáp HDMI 2m bọc dù, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+1156,Tô Minh Hiếu,"gom chung đơn cũ giao sau 2 mực in hp chính hãng, lúc nào rảnh ship cũng đc tks shop",Low,Pending
+1157,Shop Điện máy Thành Công,"   dat   5   máy in laser trắng đen giao gio hanh chinh o Đà Nẵng, xuat hoa don VAT giup e   ",Medium,Completed
+1158,C. Thảo (giao giờ HC),"đặt 30 chuột logitech mx giao tiết kiệm nha shop, không vội đâu ạ",Low,Completed
+1159,Phạm Quốc Dũng,"đơn hàng công ty: 1 máy in laser trắng đen, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1160,Trần   Văn   Bình,"cần mua 20 hub chuyển đổi Type-C 7in1 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+1161,Hồ Thị Hương,"đơn hàng công ty: 5 loa hội nghị bluetooth, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1162,Cty TNHH Sao Việt,"cần mua 2 laptop Dell Inspiron 15 dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+1163,Cty TNHH Sao Việt,"   dat   8   màn hình 24 inch FullHD giao gio hanh chinh o Hải Phòng, xuat hoa don VAT giup e   ",Medium,Completed
+1164,anh Hùng q7,"giao gappp 3 cáp HDMI 2m bọc dù nha shop oi, bao gia va ship trong ngay giup e tks",High,Completed
+1165,Shop Điện máy Thành Công,"lấy thêm 2 switch cisco 24 port để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được",Low,completed
+1166,Trần   Văn   Bình,"giao gap giup e 20 bút trình chiếu laser nha shop, khách VIP đang đợi ở Cần Thơ",High,Completed
+1167,Cty TNHH Sao Việt,"   Shop   cho   đặt 3 ổ cắm điện đa năng nhé, khi nào giao gọi trước 30p   ",Medium, Processing 
+1168,KHÁCH VIP - ANH KHOA,"mua dự trữ tháng sau 4 cáp HDMI 2m bọc dù, cứ gom đơn giao chậm cho rẻ",Medium,Processing
+1169,Cửa hàng Tin học Bách Khoa,"CAN GAP trong 2h nua: 4 chuột logitech mx, thanh toan CK ngay, goi dt truoc khi qua",High,Pending
+1170,Cửa hàng Tin học Bách Khoa,"cần mua 2 tai nghe chống ồn dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+1171,Bùi Minh Tâm,"đặt 8 bộ lưu điện UPS 1000VA giao tiết kiệm nha shop, không vội đâu ạ",Low,COMPLETED
+1172,Vũ Đức Thắng,"lấy thêm 20 chuột logitech mx để kho dự phòng, tuần sau hoặc cuối tháng giao cũng được ...",Low, Completed 
+1173,nguyen van nam,"đơn hàng công ty: 5 RAM DDR4 16GB, kèm phiếu bảo hành đầy đủ.",Medium,Completed
+1174,  김민수 / Khách Hàn,"gom chung đơn cũ giao sau 2 bàn phím cơ không dây, lúc nào rảnh ship cũng đc tks shop",LOW,Processing
+1175,Công ty CP Giải pháp Số Minh Phát,"dat 1 bút trình chiếu laser giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Processing
+1176,Đoàn Thanh Tùng,"dat 20 bút trình chiếu laser giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Processing
+1177,Cty TNHH Sao Việt,"8 router wifi 6 giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Completed
+1178,Công ty CP Giải pháp Số Minh Phát,cần 20 máy in laser trắng đen gấp hay chậm để mình báo lại sau nhé,Low,Processing
+1179,cty tnhh đại nam,"sl 5 cai mực in hp chính hãng, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+1180,khách lẻ 0908xxx,"Shop cho đặt 8 switch cisco 24 port nhé, khi nào giao gọi trước 30p",MEDIUM,Completed
+1181,Đỗ Hoàng Nam,"CAN GAP trong 2h nua: 10 ổ cứng SSD 1TB NVMe, thanh toan CK ngay, goi dt truoc khi qua",High,PROCESSING
+1182,Công ty CP Giải pháp Số Minh Phát,"đặt 4 tai nghe chống ồn giao tiết kiệm nha shop, không vội đâu ạ",Low,Processing
+1183,Cửa hàng Tin học Bách Khoa,gom đơn cuối tháng giao luôn 15 máy in laser trắng đen nhé shop...,Low,Cancelled
+1184,Lê Hoàng Phúc,"sl 2 cai mực in hp chính hãng, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+1185,Dương Khánh Vy,gom đơn cuối tháng giao luôn 10 chuột logitech mx nhé shop... ...,Low,Cancelled
+1186,KHÁCH VIP - ANH KHOA,"sl 15 cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang",Medium,Completed
+1187,anh Hùng q7,"   sl   10   cai RAM DDR4 16GB, giao trong tuan nay, thanh toan tien mat khi nhan hang   ",Medium,Processing
+1188,Cty TNHH Sao Việt,"Shop cho đặt 20 mực in hp chính hãng nhé, khi nào giao gọi trước 30p",Medium,Cancelled
+1189,Phạm Quốc Dũng,"giao gap giup e 8 bàn phím cơ không dây nha shop, khách VIP đang đợi ở Hải Phòng",HIGH,COMPLETED
+1190,Cửa hàng Tin học Bách Khoa,"dat 10 RAM DDR4 16GB giao gio hanh chinh o Hà Nội, xuat hoa don VAT giup e",Medium,Processing
+1191,Lê Hoàng Phúc,"ưu tiên xử lý gấp 2 router wifi 6 cho đối tác vip, cần nhận sáng mai sớm",High,PROCESSING
+1192,Công ty CP Giải pháp Số Minh Phát,cần 20 máy in laser trắng đen gấp hay chậm để mình báo lại sau nhé,Low,Processing
+1193,cty tnhh đại nam,"gom chung đơn cũ giao sau 1 RAM DDR4 16GB, lúc nào rảnh ship cũng đc tks shop",low,Completed
+1194,KHÁCH VIP - ANH KHOA,"mình lấy 3 ổ cứng SSD 1TB NVMe, ship tiêu chuẩn 1-2 ngày tới là được nhé shop", Medium ,Pending
+1195,Tô Minh Hiếu,gom đơn cuối tháng giao luôn 2 bàn phím cơ không dây nhé shop...,Low,  
+1196,Cửa hàng Tin học Bách Khoa,"mình lấy 2 mực in hp chính hãng, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Processing
+1197,KHÁCH VIP - ANH KHOA,gom đơn cuối tháng giao luôn 8 chuột logitech mx nhé shop... ..., Low ,Pending
+1198,Shop Điện máy Thành Công,"đặt 1 switch cisco 24 port giao tiết kiệm nha shop, không vội đâu ạ",Low,Pending
+1199,Võ Thị Lan,"mua 3 bút trình chiếu laser, check inbox zalo giúp mình",Low,Pending
+1200,ngọc anh,"ko gap dau shop oi, đặt 2 bàn phím cơ không dây lúc nào tiện đường giao cũng đc",Low,Completed
+1201,Võ Thị Lan,   GẤP!!!   cần   giao ngay 8 bộ lưu điện UPS 1000VA trong chiều nay cho kịp sự kiện công ty!   ,High,Completed
+1202,Trịnh Công Sơn,"cần mua 2 loa hội nghị bluetooth dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+1203,Trịnh Công Sơn,"3 màn hình 24 inch FullHD giao sớm được thì tốt, không thì cuối tuần cũng đc",Medium,Pending
+1204,Dương Khánh Vy,"Shop cho đặt 1 ổ cắm điện đa năng nhé, khi nào giao gọi trước 30p",Medium,Processing
+1205,Cty TNHH Sao Việt,"gom chung đơn cũ giao sau 3 cáp HDMI 2m bọc dù, lúc nào rảnh ship cũng đc tks shop",Low,Cancelled
+1206,Hoàng Anh Tuấn,"ưu tiên xử lý gấp 2 mực in hp chính hãng cho đối tác VIP, cần nhận sáng mai sớm",High,Processing
+1207,Ngô Gia Bảo,"KHÁCH VIP đặt gấp 1 router wifi 6, gửi grab ship liền giúp shop ơi!!",High,Completed
+1208,Shop Điện máy Thành Công,gom đơn cuối tháng giao luôn 10 cáp HDMI 2m bọc dù nhé shop... ...,Low,Pending
+1209,cty tnhh đại nam,"   2 cáp HDMI 2m bọc dù - giao về chi nhánh Hà Nội, thanh toán COD   ",Medium,CANCELLED
+1210,,"đặt 20 hub chuyển đổi Type-C 7in1 giao tiết kiệm nha shop, không vội đâu ạ",LOW,Completed
+1211,Công ty CP Giải pháp Số Minh Phát,cần 2 ổ cắm điện đa năng gấp hay chậm để mình báo lại sau nhé,Low,Cancelled
+1212,ngọc anh,"Shop cho đặt 10 cáp HDMI 2m bọc dù nhé, khi nào giao gọi trước 30p", High ,Completed
+1213,Cửa hàng Tin học Bách Khoa,"ko gap dau shop oi, đặt 2 RAM DDR4 16GB lúc nào tiện đường giao cũng đc",Low,Pending
+1214,Đỗ Hoàng Nam,"cần mua 20 webcam FullHD họp online dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Completed
+1215,Phan Nhật Minh,???,Medium,Processing
+1216,Công ty CP Giải pháp Số Minh Phát,"giao gap giup e 5 cáp HDMI 2m bọc dù nha shop, khách VIP đang đợi ở Bình Dương",High,Processing
+1217,Cửa hàng Tin học Bách Khoa,"Shop cho đặt 3 hub chuyển đổi Type-C 7in1 nhé, khi nào giao gọi trước 30p",Medium,Cancelled
+1218,KHÁCH VIP - ANH KHOA,"   2 mực in hp chính hãng - giao về chi nhánh Đà Nẵng, thanh toán COD   ",Medium,Processing
+1219,Hồ Thị Hương,"ko gap dau shop oi, đặt 1 mực in hp chính hãng lúc nào tiện đường giao cũng đc",Low,Completed
+1220,cty tnhh đại nam,"Shop cho đặt 4 máy in laser trắng đen nhé, khi nào giao gọi trước 30p",Medium,Pending
+1221,KHÁCH VIP - ANH KHOA,"ko gap dau shop oi, đặt 15 webcam FullHD họp online lúc nào tiện đường giao cũng đc",Medium,Completed
+1222,Hồ Thị Hương,"khẩn cấp!! hư thiết bị cần thay ngay 15 cáp HDMI 2m bọc dù ở Hải Phòng, giao hỏa tốc giúp mình",High,Completed
+1223,Cửa hàng Tin học Bách Khoa,"mình lấy 5 router wifi 6, ship tiêu chuẩn 1-2 ngày tới là được nhé shop",Medium,Completed
+1224,Công ty CP Giải pháp Số Minh Phát,"ko gap dau shop oi, đặt 2 màn hình 24 inch FullHD lúc nào tiện đường giao cũng đc",Low,  
+1225,Công ty CP Giải pháp Số Minh Phát,GẤP!!! cần giao ngay 15 mực in hp chính hãng trong chiều nay cho kịp sự kiện công ty!,High, Pending 
+1226,Công ty CP Giải pháp Số Minh Phát,"cần mua 30 bút trình chiếu laser dùng cho văn phòng, kiểm tra kỹ hàng trước khi gửi nha",Medium,Processing
+1227,Shop Điện máy Thành Công,"bổ sung kho tuần này 2 máy in laser trắng đen, đóng gói kỹ giúp mình",medium,Processing
+1228,Shop Điện máy Thành Công,"ưu tiên xử lý gấp 10 bàn phím cơ không dây cho đối tác VIP, cần nhận sáng mai sớm",High,Completed
+1229,Phòng khám Đa khoa An Khang,"gom chung đơn cũ giao sau 2 laptop Dell Inspiron 15, lúc nào rảnh ship cũng đc tks shop",Low,Completed
+1230,Cửa hàng Tin học Bách Khoa,đơn hỏa tốc 3 cáp HDMI 2m bọc dù - sếp cần gấp trước 5h chiều nay!!!,High,Pending

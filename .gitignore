@@ -1,0 +1,25 @@
+# Biến môi trường nhạy cảm (TUYỆT ĐỐI không đẩy lên Git)
+.env
+.env.local
+
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database local & Log files
+*.db
+*.sqlite
+*.sqlite3
+app.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/

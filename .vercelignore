@@ -1,0 +1,11 @@
+.env
+.env.local
+*.db
+*.sqlite
+*.sqlite3
+app.log
+__pycache__/
+*.pyc
+venv/
+.venv/
+init_pgadmin.sql

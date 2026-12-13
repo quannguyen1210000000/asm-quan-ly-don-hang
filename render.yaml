@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: quan-ly-don-hang-asm
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: SECRET_API_KEY
+        value: order-ai-secret-key-2026
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: asm-orders-db
+          property: connectionString
+
+databases:
+  - name: asm-orders-db
+    plan: free
+    databaseName: fastapi_db
+    user: asm_user
