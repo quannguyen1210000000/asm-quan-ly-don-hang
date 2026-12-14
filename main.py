@@ -16,6 +16,7 @@ from sqlalchemy import func, or_, text
 from sqlalchemy.orm import Session
 
 from database import Base, SessionLocal, engine, get_db
+from mailer import send_real_email
 from ml_model import LABELS, OrderPriorityModel, load_or_train_model, strip_accents, train_and_save_model
 from models import EmailHistory, Order, Product, User
 from schemas import (
@@ -193,7 +194,14 @@ def forgot_password(data: ForgotPasswordRequest, db: Session = Depends(get_db)):
     otp = generate_otp_code()
     u.reset_code, u.reset_expires_at = otp, datetime.now(timezone.utc) + timedelta(minutes=10)
     db.commit()
-    return {"message": f"Đã tạo mã OTP cho {u.email} (hiệu lực 10 phút).", "email": u.email, "demo_otp": otp}
+    subject = "[Order Management] Mã OTP khôi phục mật khẩu"
+    body = f"Xin chào {u.full_name},\n\nMã OTP đặt lại mật khẩu của bạn là: {otp}\nMã có hiệu lực trong 10 phút.\n\nNếu bạn không yêu cầu, vui lòng bỏ qua email này."
+    sent, info = send_real_email(u.email, subject, body)
+    db.add(EmailHistory(recipient_name=u.full_name, recipient_email=u.email, subject=subject, body=body, status="Đã gửi" if sent else "Lưu mẫu"))
+    db.commit()
+    if sent:
+        return {"message": f"Đã gửi mã OTP tới hộp thư {u.email} (hiệu lực 10 phút).", "email": u.email, "sent": True}
+    return {"message": f"Đã tạo mã OTP cho {u.email} ({info}).", "email": u.email, "sent": False, "demo_otp": otp}
 
 @app.post("/api/auth/reset-password")
 def reset_password(data: ResetPasswordRequest, db: Session = Depends(get_db)):
@@ -457,11 +465,17 @@ def get_emails(search: Optional[str] = None, status: Optional[str] = None, db: S
 
 @app.post("/api/emails", status_code=201)
 def create_email(data: EmailCreate, db: Session = Depends(get_db), _: Dict = Depends(verify_access)):
-    e = EmailHistory(order_id=data.order_id, recipient_name=data.recipient_name.strip(), recipient_email=data.recipient_email.strip(), subject=data.subject.strip(), body=data.body.strip(), status=data.status.strip() or "Đã gửi")
+    want_send = (data.status.strip() or "Đã gửi") == "Đã gửi"
+    final_status, note = data.status.strip() or "Đã gửi", "Đã lưu bản nháp."
+    if want_send:
+        sent, info = send_real_email(data.recipient_email.strip(), data.subject.strip(), data.body.strip())
+        final_status = "Đã gửi" if sent else ("Lưu mẫu" if "Chưa cấu hình" in info else "Gửi lỗi")
+        note = info
+    e = EmailHistory(order_id=data.order_id, recipient_name=data.recipient_name.strip(), recipient_email=data.recipient_email.strip(), subject=data.subject.strip(), body=data.body.strip(), status=final_status)
     db.add(e)
     db.commit()
     db.refresh(e)
-    return e
+    return {"email_id": e.email_id, "status": e.status, "message": note}
 
 @app.delete("/api/emails/{email_id}")
 def delete_email(email_id: int, db: Session = Depends(get_db), _: Dict = Depends(verify_access)):

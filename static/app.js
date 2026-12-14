@@ -81,7 +81,8 @@ async function onForgotStep1(e) {
     const r = await callApi("/api/auth/forgot-password", "POST", { identifier: val("forgotIdent") });
     $("forgotStep2").classList.remove("hidden");
     $("resetOtp").value = r.demo_otp || "";
-    setAuthAlert("info", `${esc(r.message)}<br>Mã OTP (demo): <strong>${esc(r.demo_otp)}</strong>`);
+    const extra = r.demo_otp ? `<br>Mã OTP (demo): <strong>${esc(r.demo_otp)}</strong>` : "<br>Vui lòng kiểm tra hộp thư đến (hoặc mục Spam) để lấy mã 6 số.";
+    setAuthAlert("info", `${esc(r.message)}${extra}`);
   } catch (err) { setAuthAlert("err", esc(err.message)); }
 }
 
@@ -469,7 +470,7 @@ async function loadEmails() {
     setRows("emailTableBody", d.items, 7, (e) => `<tr>
       <td>#${e.email_id}</td><td>${e.order_id ? "#" + e.order_id : "-"}</td>
       <td><strong>${esc(e.recipient_name)}</strong><br><span class="muted">${esc(e.recipient_email)}</span></td>
-      <td>${esc(e.subject)}</td><td><span class="tag ${e.status === "Đã gửi" ? "tag-ok" : "tag-low"}">${esc(e.status)}</span></td>
+      <td>${esc(e.subject)}</td><td><span class="tag ${e.status === "Đã gửi" ? "tag-ok" : e.status === "Gửi lỗi" ? "tag-out" : "tag-low"}">${esc(e.status)}</span></td>
       <td class="muted">${fmtDate(e.created_at)}</td>
       <td style="white-space:nowrap;"><button class="btn btn-sm" onclick="viewEmail(${e.email_id})">Xem</button> <button class="btn btn-red btn-sm" onclick="deleteEmail(${e.email_id})">Xóa</button></td></tr>`, "Chưa có lịch sử email.");
   } catch (err) { showNotice("Lỗi tải email: " + err.message); }
@@ -479,10 +480,11 @@ function onSendEmail(e) {
   e.preventDefault();
   const oid = parseInt($("emOrderId").value, 10);
   run(async () => {
-    await callApi("/api/emails", "POST", { order_id: isNaN(oid) ? null : oid, recipient_name: val("emName"), recipient_email: val("emAddr"), subject: val("emSubj"), body: val("emBody"), status: $("emStatus").value });
+    const r = await callApi("/api/emails", "POST", { order_id: isNaN(oid) ? null : oid, recipient_name: val("emName"), recipient_email: val("emAddr"), subject: val("emSubj"), body: val("emBody"), status: $("emStatus").value });
     $("emailForm").reset();
+    showNotice(r.message || "Đã lưu email.");
     loadEmails();
-  }, "Đã lưu email vào lịch sử.");
+  });
 }
 
 function viewEmail(id) {
